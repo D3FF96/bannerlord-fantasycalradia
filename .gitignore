@@ -1,0 +1,30 @@
+# Local build artifacts and dependency checkouts
+**/bin/
+**/obj/
+**/__pycache__/
+*.pyc
+*.dll
+*.exe
+*.pdb
+*.zip
+*.7z
+*.rar
+*.gz
+output/
+output-core/
+build-env/
+editor-free-sdk/
+retinues-source/
+**/fc-*-build-*/
+
+# Local configuration and logs
+*.log
+*.sav
+*.key
+.env
+.env.*
+.vs/
+.idea/
+.vscode/
+Thumbs.db
+Desktop.ini
