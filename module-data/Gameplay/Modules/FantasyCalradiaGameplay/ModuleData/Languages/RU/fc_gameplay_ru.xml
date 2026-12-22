@@ -1,0 +1,331 @@
+<?xml version='1.0' encoding='utf-8'?>
+<base type="string">
+  <strings>
+    <string id="fc_battania_rare_gold" text="Не хватает динаров." />
+    <string id="fc_battania_rare_space" text="В отряде нет места." />
+    <string id="fc_invasion_ash_acolyte" text="Послушник разлома" />
+    <string id="fc_invasion_ash_archer" text="Лучница углей" />
+    <string id="fc_invasion_ash_blight" text="Пеплопад" />
+    <string id="fc_invasion_ash_brief" text="Пламя мерцает там, где порвалась завеса. У Пепельного легиона {FC_COUNT} бойцов. За разгром его армии обещаны {FC_BOUNTY} динаров и две реликвии." />
+    <string id="fc_invasion_ash_clan" text="Пепельный легион" />
+    <string id="fc_invasion_ash_clear" text="Разлом Пепельного легиона запечатан." />
+    <string id="fc_invasion_ash_cleaver" text="Клинок расселины" />
+    <string id="fc_invasion_ash_executioner" text="Палач разлома" />
+    <string id="fc_invasion_ash_guard" text="Щитоносец разлома" />
+    <string id="fc_invasion_ash_hexer" text="Заклинатель углей" />
+    <string id="fc_invasion_ash_marksman" text="Чёрная искра" />
+    <string id="fc_invasion_ash_marshal" text="Пепельный маршал" />
+    <string id="fc_invasion_ash_party" text="Отряд Пепельного легиона" />
+    <string id="fc_invasion_ash_pike" text="Копейщик углей" />
+    <string id="fc_invasion_ash_sentry" text="Дозорная разлома" />
+    <string id="fc_invasion_ash_site" text="Разлом Пепельного легиона" />
+    <string id="fc_invasion_ash_start" text="Разведчики заметили разлом Пепельного легиона близ {FC_TOWN}. Его отряды уже вышли в окрестности." />
+    <string id="fc_invasion_ash_successor" text="Хранитель Сломанной Печати" />
+    <string id="fc_invasion_ash_thrall" text="Пепельный прислужник" />
+    <string id="fc_invasion_ash_warder" text="Пепельный страж" />
+    <string id="fc_invasion_assault" text="Вызвать армию вторжения на бой ({FC_COUNT} бойцов)" />
+    <string id="fc_invasion_assault_disabled" text="Для боя нужно быть на ногах и иметь хотя бы одного здорового бойца в отряде." />
+    <string id="fc_invasion_bone_column" text="Могильное воинство • Погребальная процессия" />
+    <string id="fc_invasion_broken" text="Печать разрушена. Награда за победу выросла на 1 200 динаров." />
+    <string id="fc_invasion_caldera" text="Пепельный круг. Чтобы разрушить печать, продержитесь четыре секунды в шести шагах от огненного солнца. За каждую разрушенную печать при победе вы получите ещё 1 200 динаров." />
+    <string id="fc_invasion_cloister" text="Безмолвная обитель. Чтобы разрушить печать, продержитесь четыре секунды в шести шагах от бледной звезды. За каждую разрушенную печать при победе вы получите ещё 1 200 динаров." />
+    <string id="fc_invasion_commander_accept" text="По эту сторону завесы я наслушался обещаний. Принимаю твоё предложение и вступаю в твой отряд." />
+    <string id="fc_invasion_commander_conduct" text="Я гарантирую безопасность тебе и всем, кто сложит оружие. Даю слово. (Обаяние 70)" />
+    <string id="fc_invasion_commander_conduct_reply" text="Я знаю цену клятве. Запомню, что ты дал мне слово." />
+    <string id="fc_invasion_commander_greet" text="Ты пришёл на условиях перемирия. Говори, пока оно действует." />
+    <string id="fc_invasion_commander_leave" text="Переговоры окончены." />
+    <string id="fc_invasion_commander_offer" text="Оставь это воинство и присоединяйся к моему отряду." />
+    <string id="fc_invasion_commander_refuse" text="Заслужи моё доверие (20 отношений) и приготовь 4 500 динаров на безопасный переход. В твоём отряде для меня должно найтись место." />
+    <string id="fc_invasion_commander_terms" text="Что могло бы убедить тебя оставить воинство?" />
+    <string id="fc_invasion_dead_archer" text="Бледный лучник" />
+    <string id="fc_invasion_dead_blade" text="Клинок гробницы" />
+    <string id="fc_invasion_dead_bone_reader" text="Гадатель по костям" />
+    <string id="fc_invasion_dead_brief" text="Из-под земли доносится колокольный звон. У Могильного воинства {FC_COUNT} бойцов. За разгром его армии обещаны {FC_BOUNTY} динаров и две реликвии." />
+    <string id="fc_invasion_dead_clan" text="Могильное воинство" />
+    <string id="fc_invasion_dead_clear" text="Могильный маяк погас." />
+    <string id="fc_invasion_dead_headsman" text="Палач склепа" />
+    <string id="fc_invasion_dead_husk" text="Костяной остов" />
+    <string id="fc_invasion_dead_marksman" text="Стрелок кургана" />
+    <string id="fc_invasion_dead_party" text="Отряд могильного воинства" />
+    <string id="fc_invasion_dead_pike" text="Копейщик склепа" />
+    <string id="fc_invasion_dead_reaver" text="Безымянный секач" />
+    <string id="fc_invasion_dead_scribe" text="Писец последнего звона" />
+    <string id="fc_invasion_dead_seneschal" text="Хранитель последнего звона" />
+    <string id="fc_invasion_dead_shield" text="Могильный щитоносец" />
+    <string id="fc_invasion_dead_site" text="Могильный маяк" />
+    <string id="fc_invasion_dead_start" text="Близ {FC_TOWN} восстали мёртвые. Могильный маяк собирает отряды нежити." />
+    <string id="fc_invasion_dead_successor" text="Хранитель Безмолвного Склепа" />
+    <string id="fc_invasion_dead_take" text="Могильное воинство захватило {FC_FIEF}. Погребальный звон сеет страх в деревнях. Отбейте владение или погасите маяк." />
+    <string id="fc_invasion_dead_ward" text="Страж усыпальницы" />
+    <string id="fc_invasion_dead_watcher" text="Безмолвный дозорный" />
+    <string id="fc_invasion_defection_news" text="Командир вторжения, {FC_COMMANDER}, покинул своё воинство. Теперь он в отряде, которым командует {FC_PLAYER}." />
+    <string id="fc_invasion_east" text="на восток" />
+    <string id="fc_invasion_fade" text="Источник вторжения угас." />
+    <string id="fc_invasion_fire_column" text="Пепельный легион • Шествие углей" />
+    <string id="fc_invasion_fire_take" text="Пепельный легион захватил {FC_FIEF}. Окрестные деревни засыпает пеплом. Отбейте владение или запечатайте разлом." />
+    <string id="fc_invasion_front_report" text="Цель ритуала — {FC_TARGET}. Завершено {FC_PROGRESS}%. Осквернённые владения и степень порчи — {FC_CURSED}." />
+    <string id="fc_invasion_grave_blight" text="Погребальный звон" />
+    <string id="fc_invasion_holding" text="Не отходите. Печать даёт трещину." />
+    <string id="fc_invasion_liberated" text="Проклятие снято с владения «{FC_FIEF}» и его деревень. Начинается восстановление." />
+    <string id="fc_invasion_lord_maresh" text="Мареш Последнего Звона" />
+    <string id="fc_invasion_lord_zarek" text="Зарек Сломанной Печати" />
+    <string id="fc_invasion_magic_gold" text="У вас недостаточно динаров." />
+    <string id="fc_invasion_magic_hire" text="Нанять боевого мага ({FC_MAGE}) за {FC_MAGE_PRICE} динаров" />
+    <string id="fc_invasion_magic_intro" text="Изучить первые заклинания ({FC_LESSON_PRICE} динаров)" />
+    <string id="fc_invasion_magic_learned" text="Первые заклинания изучены. Выберите их в книге и подтвердите набор. В бою удерживайте Q для открытия колеса или переключайте заклинания клавишами Page Up и Page Down." />
+    <string id="fc_invasion_magic_need_slots" text="Чтобы переключать заклинания, назначьте хотя бы два в книге заклинаний." />
+    <string id="fc_invasion_magic_regional" text="Изучить заклинание «{FC_REGIONAL_SPELL}» за {FC_REGIONAL_PRICE} динаров" />
+    <string id="fc_invasion_magic_regional_learned" text="Вы изучили заклинание «{FC_SPELL}». Его можно назначить в книге заклинаний." />
+    <string id="fc_invasion_magic_regional_relation" text="Нужны отношения не ниже {FC_RELATION} хотя бы с одним влиятельным жителем этого города." />
+    <string id="fc_invasion_magic_regional_skill" text="Сначала получите начальную ступень владения магией." />
+    <string id="fc_invasion_magic_selected" text="Выбрано заклинание «{FC_SPELL}»." />
+    <string id="fc_invasion_magic_space" text="В вашем отряде нет места." />
+    <string id="fc_invasion_march" text="Цель ритуального шествия — {FC_FIEF}. Перехватите отряд, оставьте в крепости лорда с отрядом или уничтожьте источник вторжения до падения ворот." />
+    <string id="fc_invasion_north" text="на север" />
+    <string id="fc_invasion_northeast" text="на северо-восток" />
+    <string id="fc_invasion_northwest" text="на северо-запад" />
+    <string id="fc_invasion_open_book" text="Открыть книгу заклинаний" />
+    <string id="fc_invasion_parley" text="Попросить перемирия для переговоров с командиром ({FC_COMMANDER})" />
+    <string id="fc_invasion_read_report" text="Прочитать донесение разведчиков о вторжении" />
+    <string id="fc_invasion_reinforced" text="К очагу «{FC_SITE}» подошло подкрепление. Награду увеличили до {FC_BOUNTY} динаров." />
+    <string id="fc_invasion_repelled" text="Ритуал сорван. Защитники удержали владение «{FC_FIEF}»." />
+    <string id="fc_invasion_report" text="Разведчики обнаружили очаг «{FC_SITE}». Направление от города {FC_TOWN} — {FC_BEARING}. Под знаменем фракции «{FC_HOST}» выступает {FC_LEADER}. В армии {FC_COUNT} боеспособных бойцов. Очаг может оставаться активным ещё до {FC_DAYS} дн. Текущая награда — {FC_BOUNTY} динаров и две реликвии. {FC_FRONT}" />
+    <string id="fc_invasion_report_leave" text="Вернуться в город" />
+    <string id="fc_invasion_report_stale" text="У разведчиков пока нет свежих сведений." />
+    <string id="fc_invasion_south" text="на юг" />
+    <string id="fc_invasion_southeast" text="на юго-восток" />
+    <string id="fc_invasion_southwest" text="на юго-запад" />
+    <string id="fc_invasion_west" text="на запад" />
+    <string id="fc_kaneron_first_name" text="Канэрон" />
+    <string id="fc_kaneron_full_name" text="Канэрон Рассекающий Тьму" />
+    <string id="fc_kaneron_heard" text="Игрок упомянул Канэрона. Я знаю это с его слов." />
+    <string id="fc_kaneron_heard_elf" text="По словам игрока, Канэрон — эльф." />
+    <string id="fc_kaneron_heard_reclusive" text="По словам игрока, Канэрон избегает публичности." />
+    <string id="fc_kaneron_heard_title" text="Игрок назвал его Рассекающим Тьму." />
+    <string id="fc_kaneron_lead" text="Чтобы найти Канэрона, расспросите о сопротивлении двух местных влиятельных людей." />
+    <string id="fc_kingdom_war_active" text="Текущие войны между государствами" />
+    <string id="fc_kingdom_war_entry" text="{ATTACKER} → {DEFENDER} ({DAYS} дн. назад)" />
+    <string id="fc_kingdom_war_none" text="Нет" />
+    <string id="fc_kingdom_war_notice" text="{ATTACKER} объявляет войну государству {DEFENDER}." />
+    <string id="fc_kingdom_war_recent" text="Недавние объявления войны" />
+    <string id="fc_network_beastman_first" text="У каждого колодца отложена щербатая чаша. Из неё чужак может напиться бесплатно." />
+    <string id="fc_network_beastman_given" text="Рахан" />
+    <string id="fc_network_beastman_mandate" text="Я возглавляю сопротивление зверолюдей. Дома цистерн требуют самоуправления и меры воды каждому путнику. Гостя сужу по тому, кому он первому подаст чашу." />
+    <string id="fc_network_beastman_name" text="Рахан Глиняная Чаша" />
+    <string id="fc_network_beastman_past" text="Я облицовывал цистерны к югу от Аскара. В долгую засуху сорвал замок с собственного колодца и расплатился семью годами работ." />
+    <string id="fc_network_beastman_second" text="Первую вылепил Рахан Глиняная Чаша. Смотрители колодцев пойдут за ним даже в засуху." />
+    <string id="fc_network_dwarf_first" text="У девятого колокола нет языка. За каждую неоплаченную смену вдовы вяжут к нему кожаный шнурок." />
+    <string id="fc_network_dwarf_given" text="Хедра" />
+    <string id="fc_network_dwarf_mandate" text="Я веду гномьи артели Оловянных ворот и Железного акведука к независимости. Хозяева задолжали вдовам плату за девять лет. Ключи от казны должны хранить выборные старшины." />
+    <string id="fc_network_dwarf_name" text="Хедра Девять Колоколов" />
+    <string id="fc_network_dwarf_past" text="Я отливала колокола, по которым сменяются артели. Левое ухо оглохло, но трещину в отливке я и сейчас узнаю по звону." />
+    <string id="fc_network_dwarf_second" text="Счёт вдов ведёт Хедра Девять Колоколов. Даже северные плавильни присылают ей свои списки." />
+    <string id="fc_network_elf_first" text="Каждую весну кто-то до рассвета чинит мостки у брода. Семьи, которые он спас, оставляют там зелёную застёжку." />
+    <string id="fc_network_elf_given" text="Канэрон" />
+    <string id="fc_network_elf_mandate" text="Я руководил сопротивлением Гланиса и Ард-Кейлина из тени и написал обращение за независимость. Свой род и дар я держал в тайне. Баттанцы, приютившие нас, должны сохранить свои дома." />
+    <string id="fc_network_elf_name" text="Канэрон Рассекающий Тьму" />
+    <string id="fc_network_elf_past" text="Я из древнего лесного рода. Меня учили владеть мечом и магией дикой природы. Своё прозвище я заслужил у брода через Тиваль, когда вывел последние семьи из окружения в темноте." />
+    <string id="fc_network_elf_second" text="Застёжка для Канэрона Рассекающего Тьму. Он читает каждое прошение лесных семей, даже если на нём нет печати." />
+    <string id="fc_network_fc_amber_demon_first" text="Стеклодувы оставляют жёлтую лампу в окне каждой закрытой мастерской." />
+    <string id="fc_network_fc_amber_demon_given" text="Завир" />
+    <string id="fc_network_fc_amber_demon_mandate" text="Я веду сопротивление янтарных демонов на Янтарной дороге. Хочу независимого совета мастерских. Демонам, пришедшим с вторжением, я не служу." />
+    <string id="fc_network_fc_amber_demon_name" text="Завир Последней печи" />
+    <string id="fc_network_fc_amber_demon_past" text="Я обжигаю янтарное стекло. Мастерская матери сгорела, когда сборщик велел опечатать горячую печь. До сих пор делаю её маленькие жёлтые лампы." />
+    <string id="fc_network_fc_amber_demon_second" text="Эти лампы выдувает Завир Последней печи. Мастера доверили ему свои печати." />
+    <string id="fc_network_fc_dark_elf_first" text="Судья нашёл на изнанке своей лучшей мантии имя девушки, вышитое нитью цвета индиго." />
+    <string id="fc_network_fc_dark_elf_given" text="Нерет" />
+    <string id="fc_network_fc_dark_elf_mandate" text="Я возглавляю сопротивление тёмных эльфов. Наш Двор индиго должен сам выбирать судей. Чужого семейного имени без разрешения я не назову." />
+    <string id="fc_network_fc_dark_elf_name" text="Нерет Индиговая Нить" />
+    <string id="fc_network_fc_dark_elf_past" text="Я красила придворные мантии. Дочь лишилась права торговать, когда писец отказался внести её имя в книгу. Я вышила его на подоле судейской мантии." />
+    <string id="fc_network_fc_dark_elf_second" text="Нерет Индиговая Нить помнит всех, кого не вписали в книгу. Красильщики просили её говорить за них." />
+    <string id="fc_network_fc_high_elf_first" text="Одна переписчица платит серебром за обломки белого воска с половинкой печати." />
+    <string id="fc_network_fc_high_elf_given" text="Илира" />
+    <string id="fc_network_fc_high_elf_mandate" text="Я координирую сопротивление высших эльфов на западе и во Дворах рассвета. Добиваюсь хартии независимости при свидетелях от гильдий. Настаиваю на открытых слушаниях." />
+    <string id="fc_network_fc_high_elf_name" text="Илира Воскового двора" />
+    <string id="fc_network_fc_high_elf_past" text="Я переписывала договоры Белокаменных причалов. Одна страница пропала по дороге от моего стола до суда. С тех пор храню даже бледные первые оттиски." />
+    <string id="fc_network_fc_high_elf_second" text="Илира Воскового двора сложила обе половины. Гильдии поручили ей вернуть пропавшую хартию." />
+    <string id="fc_network_fc_northern_orc_first" text="Видишь синее весло над причалом? Оно с последней почтовой лодки, прошедшей сквозь льды." />
+    <string id="fc_network_fc_northern_orc_given" text="Вейра" />
+    <string id="fc_network_fc_northern_orc_mandate" text="Я говорю от имени сопротивления северных орков. Капитаны хотят вольную гавань, где терпящему бедствие судну дадут причал под любым флагом. Королю я пристань не продам." />
+    <string id="fc_network_fc_northern_orc_name" text="Вейра Ледяной След" />
+    <string id="fc_network_fc_northern_orc_past" text="Я водила зимнюю почтовую лодку. Однажды начальник гавани не пустил наши суда к внутреннему причалу. Сестру я похоронила на льду." />
+    <string id="fc_network_fc_northern_orc_second" text="Весло оставила Вейра Ледяной След. Когда капитаны спорят о портовом праве, последнее слово за ней." />
+    <string id="fc_network_goblin_first" text="На недоуздке жеребёнка пастухи вяжут два узла. Спросишь зачем, смеются про сборщика пошлин." />
+    <string id="fc_network_goblin_given" text="Тиррек" />
+    <string id="fc_network_goblin_mandate" text="Я веду сопротивление гоблинов. Стойбища требуют вернуть пастбища и дать голос каждому очагу, даже тому, где нет ни одной лошади." />
+    <string id="fc_network_goblin_name" text="Тиррек Два Узла" />
+    <string id="fc_network_goblin_past" text="Я возил вести между камышовыми стойбищами. Научился считать узлами, потому что сборщики пошлин всегда считали наших жеребят дважды." />
+    <string id="fc_network_goblin_second" text="Тиррек Два Узла помнит все старые границы выпасов. Стойбища выбрали его своим голосом." />
+    <string id="fc_network_lizard_first" text="Каждую весну речники по-прежнему пускают пустые корзины к старым заводям." />
+    <string id="fc_network_lizard_given" text="Сесса" />
+    <string id="fc_network_lizard_mandate" text="Я веду сопротивление ящеров. Наш вольный совет должен каждую весну охранять заводи. Рыбака я выслушаю раньше землевладельца." />
+    <string id="fc_network_lizard_name" text="Сесса Голос Камыша" />
+    <string id="fc_network_lizard_past" text="Я отмечала проходы в Зелёных отмелях. Когда закрыли выводковые заводи, я унесла последние корзины с яйцами вверх по реке." />
+    <string id="fc_network_lizard_second" text="Корзины собирает Сесса Голос Камыша. Каждое селение на мелководье прислало к ней посланника." />
+    <string id="fc_network_orc_first" text="В банях кто-то читает имена павших. Иной раз на своё имя откликается живой." />
+    <string id="fc_network_orc_given" text="Ордан" />
+    <string id="fc_network_orc_mandate" text="Я возглавляю сопротивление имперских орков. Ветераны хотят вольный город и права на обещанные за службу наделы. К почестям я отношусь с недоверием." />
+    <string id="fc_network_orc_name" text="Ордан Медная Длань" />
+    <string id="fc_network_orc_past" text="Я вёл списки Бронзовой когорты. Брат вернулся на костылях, а казначей вычеркнул его как погибшего." />
+    <string id="fc_network_orc_second" text="Второй список ведёт Ордан Медная Длань. Спроси у тех, кто вернулся со службы без земли." />
+    <string id="fc_races_contract_askar" text="Нанять претендентку Клятвы миража ({FC_RACE_OATH_PRICE} ден.)" />
+    <string id="fc_races_contract_hafsvar" text="Нанять претендентку Штормовой клятвы ({FC_RACE_OATH_PRICE} ден.)" />
+    <string id="fc_races_contract_tyal" text="Нанять претендентку Клятвы глубоких кузен ({FC_RACE_OATH_PRICE} ден.)" />
+    <string id="fc_roads_accept" text="Взяться за поручение мастера" />
+    <string id="fc_roads_accepted" text="Обоз с Ольховой дороги. Сначала сверьте метки на заготовках в Роще Литриг." />
+    <string id="fc_roads_all_notes" text="Записи сходятся. Вернитесь в мастерскую Гланиса-на-Тивале." />
+    <string id="fc_roads_aster_note" text="Дозор Астера записал, где обоз свернул. Возчики последовали за старым смотрителем по своей воле." />
+    <string id="fc_roads_aster_report" text="Прочитать донесение дорожного дозора" />
+    <string id="fc_roads_back" text="Вернуться в город" />
+    <string id="fc_roads_bandit_surge" text="Дорожный дозор сообщает: в округе поселения {FC_ROADS_TOWN} разбойничьи отряды пополнились." />
+    <string id="fc_roads_end_market" text="Тис дошёл до мастерских. Мастер заплатил вам, а долг за ремонт дороги остался в ведомости." />
+    <string id="fc_roads_end_split" text="В Литриг оставили тис для ремонта дороги. Мастерские забрали остаток груза и внесли разницу в дорожную казну." />
+    <string id="fc_roads_end_watch" text="Дозор получил копии книги долгов. Мастер отпустил возчиков, пока идёт разбирательство." />
+    <string id="fc_roads_inspect" text="Сверить метки на заготовках" />
+    <string id="fc_roads_intro" text="Столяр из Гланиса заплатил за воз тиса, но поставка так и не пришла. Эльфийская дозорная просит сверить метки в Литриг, пока дорогу не закрыли." />
+    <string id="fc_roads_lithrig_note" text="Судя по меткам, тис предназначался для ремонта дороги. Один из возчиков помнит печать Пендрайка. Дозорные Астера видели, где обоз свернул." />
+    <string id="fc_roads_market" text="Отправить тис в мастерские по первоначальному договору" />
+    <string id="fc_roads_next_castles" text="Сопоставьте донесение Дозора Астера с ведомостью выдачи печатей во Вратах Пендрайка." />
+    <string id="fc_roads_next_lithrig" text="Проследите путь обоза до Рощи Литриг и сверьте метки на заготовках." />
+    <string id="fc_roads_open" text="Расспросить о пропавшем обозе с тисом" />
+    <string id="fc_roads_pendraic_note" text="Печать выдали старому смотрителю под расписку. Он трижды подавал ведомость о долге за ремонт дороги." />
+    <string id="fc_roads_pendraic_record" text="Сверить записи о выдаче печатей" />
+    <string id="fc_roads_relief" text="Раздать жителям зерно ({FC_RELIEF_GRAIN} мешков)" />
+    <string id="fc_roads_relief_done" text="Зерно раздали жителям. Лояльность города выросла на 3." />
+    <string id="fc_roads_relief_missing" text="Город близок к восстанию. Для раздачи жителям нужно привезти зерно." />
+    <string id="fc_roads_resolution" text="Возчики целы. Старый смотритель свернул с дороги, чтобы погасить долг за зимний ремонт. Он оставил расчёты по обоим договорам. Столяр готов рассчитаться сегодня, если вы решите, кому достанутся тис и книга долгов." />
+    <string id="fc_roads_split" text="Разделить груз и оплатить ремонт дороги" />
+    <string id="fc_roads_watch" text="Передать книгу долгов дорожному дозору" />
+    <string id="fc_secession_absent" text="Сейчас встреча невозможна." />
+    <string id="fc_secession_account" text="{FC_WITNESS} говорит: «{FC_QUOTE}»&#10;&#10;{FC_TRAIL}" />
+    <string id="fc_secession_ally_accepted" text="Даю слово. Как закончим разговор, моя дружина выступит к Гланису." />
+    <string id="fc_secession_ally_aster_house" text="Дружина Пепельного Брода" />
+    <string id="fc_secession_ally_aster_name" text="Эйрвен из Пепельного Брода" />
+    <string id="fc_secession_ally_aster_terms" text="Мои ветераны не раз видели, как обещания кончаются у закрытых ворот. Докажи, что сумеешь прокормить дружину, или оплати запас припасов сейчас." />
+    <string id="fc_secession_ally_check" text="Нужен навык «{FC_SKILL}» {FC_THRESHOLD} или доверие {FC_TRUST}." />
+    <string id="fc_secession_ally_fund" text="Возьмите {FC_PRICE} динаров на припасы и приведите дружину к Гланису." />
+    <string id="fc_secession_ally_lapsed" text="Дружина больше не может выступить на этих условиях." />
+    <string id="fc_secession_ally_lithrig_house" text="Стражи Литриг" />
+    <string id="fc_secession_ally_lithrig_name" text="Маэлин из Литриг" />
+    <string id="fc_secession_ally_lithrig_terms" text="Мои лучницы встанут на речной дороге, если совет обещает дать кров семьям обоих народов. Мне нужно знать, что твоему слову можно верить." />
+    <string id="fc_secession_ally_log" text="У поселения {FC_SITE} ждёт нейтральная эльфийская дружина. Поговорите с её предводителем {FC_CAPTAIN} и убедите дружину защитить Гланис, пока она не ушла." />
+    <string id="fc_secession_ally_log_joined" text="{FC_CAPTAIN} выставляет на защиту Гланиса дружину из {FC_STRENGTH} бойцов." />
+    <string id="fc_secession_ally_lost" text="Гланис пал. Совет больше не может призвать эту дружину." />
+    <string id="fc_secession_ally_memory" text="После разговора с игроком я отправил свою дружину защищать Гланис. Мои бойцы служат совету." />
+    <string id="fc_secession_ally_need_gold" text="Не хватает динаров на припасы для дружины." />
+    <string id="fc_secession_ally_negotiate" text="Встаньте на сторону Гланиса. Выслушайте, что я могу обещать вашим людям." />
+    <string id="fc_secession_ally_news" text="Возле Гланиса собрались эльфийские дружины. Совет просит заручиться поддержкой их предводителей. Подробности в журнале заданий." />
+    <string id="fc_secession_ally_peace_check" text="Для переговоров предводитель должен быть на свободе, а ваш клан должен быть в мире с дружиной и советом." />
+    <string id="fc_secession_ally_refused" text="На этих условиях я не поведу дружину в бой." />
+    <string id="fc_secession_ally_terms_ask" text="Что нужно, чтобы ваша дружина встала на защиту Гланиса?" />
+    <string id="fc_secession_ally_title" text="Привлечь сторонников · {FC_CAPTAIN}" />
+    <string id="fc_secession_ally_tywal_house" text="Щиты Тивала" />
+    <string id="fc_secession_ally_tywal_name" text="Таврен Ольховый Щит" />
+    <string id="fc_secession_ally_tywal_terms" text="Мои щиты удержат переправу. Кто сменит дозор и куда нам отходить, если нас прижмут? Покажи, что ты это продумал, или помоги припасами и подводами." />
+    <string id="fc_secession_ally_unavailable" text="Предводитель больше не может вести эту дружину." />
+    <string id="fc_secession_already" text="Движение уже организовано в городе {FC_TOWN}." />
+    <string id="fc_secession_arm_memory" text="Игрок вступил в войну против государства {FC_ENEMY} на стороне совета." />
+    <string id="fc_secession_audience" text="Попросить аудиенцию ({FC_COUNCIL_LEADER})" />
+    <string id="fc_secession_audience_arm" text="Я буду сражаться на вашей стороне. Мой клан объявляет войну государству {FC_ENEMY}." />
+    <string id="fc_secession_audience_arm_accepted" text="Совет принимает ваше предложение. После аудиенции ваш клан вступит в войну против государства {FC_ENEMY}." />
+    <string id="fc_secession_audience_arm_lapsed" text="Условия для вступления в войну на стороне совета изменились." />
+    <string id="fc_secession_audience_armed" text="Ваш клан вступил в войну против государства {FC_ENEMY} на стороне совета." />
+    <string id="fc_secession_audience_cannot_arm" text="Вступить в войну на стороне совета может только клан, свободный от службы другому государству." />
+    <string id="fc_secession_audience_cannot_join" text="Присягу может принять правитель провозглашённого государства. Ваш клан должен быть не ниже второго уровня, не служить другому правителю и не воевать с нами." />
+    <string id="fc_secession_audience_greet" text="Вы просили встречи с советом. Я говорю от его имени. Что вы предлагаете?" />
+    <string id="fc_secession_audience_join" text="Присягаю вам. Примите мой клан в вассалы." />
+    <string id="fc_secession_audience_join_lapsed" text="Условия для присяги изменились. Попросите у совета новую аудиенцию." />
+    <string id="fc_secession_audience_oath" text="Я принимаю вашу присягу. Ваш клан присоединится к нам после аудиенции." />
+    <string id="fc_secession_audience_pledge" text="Я принимаю обещание поддержать наш совет." />
+    <string id="fc_secession_audience_support" text="Я обещаю поддержать совет." />
+    <string id="fc_secession_begin" text="Начать движение за независимость" />
+    <string id="fc_secession_bio_default_secret" text="{FC_PAST} Доверительно: {FC_MANDATE}" />
+    <string id="fc_secession_call" text="Оплатить публичное обращение совета (750 динаров)" />
+    <string id="fc_secession_call_wait" text="Обращение стоит 750 динаров. Его можно выпустить раз в семь дней, пока лояльность выше 45." />
+    <string id="fc_secession_called_off" text="Совет отложил выступление. Прежний приказ к восстанию отозван." />
+    <string id="fc_secession_cancel" text="Отложить этот замысел" />
+    <string id="fc_secession_conditions" text="Нужны два действующих сторонника, хотя бы один из местной расы, и лояльность города не выше 45." />
+    <string id="fc_secession_control_lost" text="Совет отозвал сигнал, потому что город {FC_TOWN} перешёл под другую власть." />
+    <string id="fc_secession_council_gate_pact" text="Присоединиться к обороне совета" />
+    <string id="fc_secession_defense_accept" text="Я этим займусь." />
+    <string id="fc_secession_defense_accepted" text="Хорошо. Возвращайтесь сюда, когда закончите." />
+    <string id="fc_secession_defense_already" text="Бойцы, которых вы помогли собрать, уже защищают город." />
+    <string id="fc_secession_defense_armorer" text="Оружейник Даэрен" />
+    <string id="fc_secession_defense_ask" text="Какая помощь вам нужна?" />
+    <string id="fc_secession_defense_blocked" text="Сейчас город не может созвать бойцов." />
+    <string id="fc_secession_defense_cancelled" text="Совет потерял Гланис. Задание по обороне отменено." />
+    <string id="fc_secession_defense_finish" text="Я всё сделал. Город может созвать бойцов." />
+    <string id="fc_secession_defense_goodbye" text="Мне пора." />
+    <string id="fc_secession_defense_grain_brief" text="Принесите 35 мешков зерна интенданту Маэрле в штаб обороны Гланиса. Запасов хватит на 65 новых бойцов гарнизона и 40 ополченцев." />
+    <string id="fc_secession_defense_grain_title" text="Хлеб для дозоров" />
+    <string id="fc_secession_defense_greet" text="Вы пришли помочь с обороной Гланиса? Чем я могу вам помочь?" />
+    <string id="fc_secession_defense_leave" text="Вернуться в город" />
+    <string id="fc_secession_defense_marshal" text="Начальница дозоров Селвин" />
+    <string id="fc_secession_defense_menu" text="Посетить штаб обороны" />
+    <string id="fc_secession_defense_need_supply" text="Нужны припасы «{FC_SUPPLY}» в количестве {FC_AMOUNT} ед." />
+    <string id="fc_secession_defense_quartermaster" text="Интендант Маэрла" />
+    <string id="fc_secession_defense_reward" text="Гланис получил {FC_GARRISON} бойцов гарнизона и {FC_MILITIA} ополченцев." />
+    <string id="fc_secession_defense_scene" text="Городской совет набирает бойцов и готовит Гланис к обороне." />
+    <string id="fc_secession_defense_success" text="Бойцы уже расходятся по постам. Город вам благодарен." />
+    <string id="fc_secession_defense_watch_brief" text="Войдите в любые две из трёх отмеченных деревень и передайте призыв Селвин. Вернитесь в штаб обороны Гланиса, чтобы собрать 80 бойцов гарнизона и 70 ополченцев." />
+    <string id="fc_secession_defense_watch_check" text="Сначала посетите две деревни. Откликнулись дозоры — {FC_WATCHES}/{FC_REQUIRED}." />
+    <string id="fc_secession_defense_watch_log" text="Дозор в деревне {FC_VILLAGE} согласился прислать бойцов. Откликнулись дозоры — {FC_WATCHES}/{FC_REQUIRED}." />
+    <string id="fc_secession_defense_watch_title" text="Созвать сельские дозоры" />
+    <string id="fc_secession_defense_wood_brief" text="Принесите 24 связки древесины оружейнику Даэрену в штаб обороны Гланиса. Мастерские снарядят 95 бойцов гарнизона и 40 ополченцев." />
+    <string id="fc_secession_defense_wood_title" text="Щиты для стен" />
+    <string id="fc_secession_delayed" text="Совет отозвал сигнал в городе {FC_TOWN}. Проверьте обстановку в городе и кто из сторонников сейчас может выступить." />
+    <string id="fc_secession_different_town" text="Текущее движение действует в городе {FC_TOWN}. Распоряжение о другом городе не выполнено." />
+    <string id="fc_secession_finance_blocked" text="Оплата не списана. Для обращения нужны два сторонника, включая одного из местной расы, 750 динаров, лояльность выше 45 и семь дней с момента предыдущего обращения." />
+    <string id="fc_secession_financed" text="Совет в городе {FC_TOWN} получил 750 динаров на обращение. Лояльность города теперь {FC_LOYALTY}." />
+    <string id="fc_secession_found" text="Свидетели назвали имя — {FC_NAME}. Место тайной встречи — {FC_TOWN}." />
+    <string id="fc_secession_founded" text="Совет провозгласил независимость города {FC_TOWN}." />
+    <string id="fc_secession_gate_accept" text="Выступить на стороне совета" />
+    <string id="fc_secession_gate_already" text="Ваш клан уже выступил на стороне совета в этой войне." />
+    <string id="fc_secession_gate_bound" text="Ваш клан служит другому правителю. Присоединиться к обороне можно после выхода из его государства." />
+    <string id="fc_secession_gate_confirm" text="Ваш клан будет сражаться на стороне совета против государства {FC_ENEMY}. Если между вами мир, это объявит войну." />
+    <string id="fc_secession_gate_hostile" text="Ваш клан воюет с советом." />
+    <string id="fc_secession_greeting" text="Вот мы и встретились. Прежде чем продолжить, скажи, что для тебя значит свобода." />
+    <string id="fc_secession_history" text="Образовалось после восстания за независимость в городе {FC_TOWN}." />
+    <string id="fc_secession_holding" text="Повстанцы удерживают город {FC_TOWN}. Если они переживут период восстания, то смогут основать свободное государство." />
+    <string id="fc_secession_holding_limit" text="{FC_STATUS}&#10;Пока длится восстание, прежние правители могут снабжать осадный лагерь численностью до {FC_LIMIT} бойцов." />
+    <string id="fc_secession_intro" text="Организуйте движение в городе {FC_TOWN} и добейтесь открытого согласия сторонников в личных разговорах." />
+    <string id="fc_secession_mustered" text="Совет в городе {FC_TOWN} собрал резерв и пополнил запасы." />
+    <string id="fc_secession_no_plan" text="Сначала нужно организовать движение за независимость." />
+    <string id="fc_secession_not_member" text="Передайте это поручение организатору или одному из сторонников движения." />
+    <string id="fc_secession_oath_accepted" text="{FC_PATRON} принимает вашу личную присягу." />
+    <string id="fc_secession_oath_already" text="Ваша присяга персонажу {FC_PATRON} уже действует." />
+    <string id="fc_secession_oath_denied" text="Личную присягу может принять глава клана, который поддержал движение. Присягнуть можно, если у вас нет живого сюзерена." />
+    <string id="fc_secession_oath_memory" text="Я принял личную присягу игрока, когда мы вместе добивались независимости города {FC_TOWN}." />
+    <string id="fc_secession_open" text="Совет независимости" />
+    <string id="fc_secession_plan_memory" text="Я тайно согласился организовать вместе с игроком движение за независимость города {FC_TOWN}. Теперь нам нужно заручиться поддержкой." />
+    <string id="fc_secession_plan_success" text="Движение в городе {FC_TOWN} организовано. Теперь можно заручиться поддержкой в разговорах." />
+    <string id="fc_secession_pledge" text="Я пообещал игроку в частном разговоре поддержать независимость города {FC_TOWN}." />
+    <string id="fc_secession_private" text="Тайная встреча ({FC_CONTACT_NAME})" />
+    <string id="fc_secession_queued" text="Совет принял сигнал. Покиньте город {FC_TOWN} и вернитесь на карту." />
+    <string id="fc_secession_return" text="Вернуться в город" />
+    <string id="fc_secession_rise" text="Дать сигнал к восстанию после вашего отъезда" />
+    <string id="fc_secession_risen" text="Восстание началось. Повстанцы взяли город {FC_TOWN}." />
+    <string id="fc_secession_rumours" text="Слухи о сопротивлении" />
+    <string id="fc_secession_seek" text="Поддержишь наш совет в борьбе за независимость города {FC_CAUSE}?" />
+    <string id="fc_secession_siege_supply" text="Армия под городом {FC_TOWN} не смогла снабжать такой большой осадный лагерь и сняла осаду. Меньшие отряды всё ещё могут напасть." />
+    <string id="fc_secession_signal_blocked" text="Сигнал не подан. Проверьте прежние распоряжения, поддержку, лояльность и принадлежность города." />
+    <string id="fc_secession_start_failed" text="Восстание в городе {FC_TOWN} не началось. Совет снял сигнал." />
+    <string id="fc_secession_started" text="Город уже восстал. Отменить выступление больше нельзя." />
+    <string id="fc_secession_state" text="Свободное государство {FC_TOWN}" />
+    <string id="fc_secession_status" text="Поддержка в городе {FC_TOWN} — {FC_COUNT} из 2, из местной расы — {FC_LOCAL}. Лояльность города — {FC_LOYALTY}. Поговорите о независимости с влиятельными жителями, местными знакомыми или дружественными чужеземными лордами." />
+    <string id="fc_secession_status_with_oath" text="{FC_STATUS}&#10;Ваш сюзерен — {FC_PATRON}." />
+    <string id="fc_secession_town_missing" text="Назовите город, где можно организовать движение за независимость." />
+    <string id="fc_secession_trail" text="Расспросите о сопротивлении двух разных влиятельных жителей. Собрано свидетельств — {FC_COUNT}/2." />
+    <string id="fc_secession_trust_needed" text="Нужен житель города или дружественный чужеземный лорд, который доверяет вам достаточно, чтобы организовать движение." />
+    <string id="fc_secession_wait_word" text="Пока я не могу дать слово. Мы должны доверять друг другу, а совет должен принять моё обязательство." />
+    <string id="fc_secession_witness" text="Поговорить с глазу на глаз ({FC_WITNESS})" />
+    <string id="fc_secession_word" text="Даю слово. И отвечу за него перед советом." />
+    <string id="fc_warmage_aserai" text="Учёный углей" />
+    <string id="fc_warmage_battania" text="Хранительница рощи" />
+    <string id="fc_warmage_empire" text="Адепт Светоча" />
+    <string id="fc_warmage_khuzait" text="Чтица небес" />
+    <string id="fc_warmage_nord" text="Вестник шквала" />
+    <string id="fc_warmage_sturgia" text="Хранительница железных рун" />
+    <string id="fc_warmage_vlandia" text="Полевая хранительница" />
+  </strings>
+</base>

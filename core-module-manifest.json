@@ -1,0 +1,60 @@
+{
+  "Gameplay": {
+    "published_archive": "FantasyCalradia-Gameplay-0.9.0.zip",
+    "dll_members": [
+      "Modules/FantasyCalradiaCommonerDialogues/bin/Win64_Shipping_Client/FantasyCalradia.CommonerDialogues.dll",
+      "Modules/FantasyCalradiaGameplay/bin/Win64_Shipping_Client/FantasyCalradia.Battania.dll"
+    ],
+    "data_sha256": {
+      "Modules/FantasyCalradiaCommonerDialogues/ModuleData/Languages/RU/fc_commoner_dialogues_ru.xml": "ae9b53817184d338ed01125b3a1009ec59682866960d84d38b32d3ab09e20b41",
+      "Modules/FantasyCalradiaCommonerDialogues/ModuleData/Languages/RU/language_data.xml": "fd04680ea85fbbe14e9a90d97c48c720138db89bcf93c78e40364d8898964ba6",
+      "Modules/FantasyCalradiaCommonerDialogues/SubModule.xml": "053e8f168dc2f6004bbc8109d753b7e8abccbab277ae300eaa0fb466b7b3a358",
+      "Modules/FantasyCalradiaFaiths/ModuleData/faiths_extra.xml": "5dd9e44c5ef1be9764da6bcce904a40328aef9ddf5c3eb72ccd47e2b93b96fbb",
+      "Modules/FantasyCalradiaFaiths/ModuleData/Languages/RU/fc_faiths_ru.xml": "acbdb5484fc246c73c37d49653a8fa1a48f6ed941a5e857c57506ee5111af170",
+      "Modules/FantasyCalradiaFaiths/ModuleData/Languages/RU/language_data.xml": "073cf80061995c1bb4910bc772b3b1d39d5276245a2732e808412936f2caab9a",
+      "Modules/FantasyCalradiaFaiths/SubModule.xml": "2c0820b15511506a1218297279612de57f0aa281cf853e8fb245eeaf32bc7a48",
+      "Modules/FantasyCalradiaGameplay/ModuleData/fc_invasion_units.xml": "ea38268c80b36e87047f9845e86473f3bcda2c032136534d5b9ca21da83b70c3",
+      "Modules/FantasyCalradiaGameplay/ModuleData/Languages/RU/fc_gameplay_ru.xml": "28ea0aca2781d2c7bbf63a9243ae7ebfa66e8833a6488cd47cf0b3e78be584d1",
+      "Modules/FantasyCalradiaGameplay/ModuleData/Languages/RU/language_data.xml": "a1fe44d05d1c583e57feafae423d8c31b1320818481039d59702dc359c6ad2cc",
+      "Modules/FantasyCalradiaGameplay/SubModule.xml": "908407dc40d43de199f2c7f56c40d90d780a2ffb936d60f544889602275f4947"
+    }
+  },
+  "Compatibility": {
+    "published_archive": "FantasyCalradia-Compatibility-0.9.0.zip",
+    "dll_members": [
+      "Modules/FantasyCalradiaCompatibility/bin/Win64_Shipping_Client/FantasyCalradia.Compatibility.dll"
+    ],
+    "data_sha256": {
+      "Modules/FantasyCalradiaCompatibility/ModuleData/Languages/RU/fc_compatibility_ru.xml": "fcdb19a510fd0120dfa0b45dc58a3d3303fa9e46f9cbf0936074842f9d3d4bcf",
+      "Modules/FantasyCalradiaCompatibility/ModuleData/Languages/RU/language_data.xml": "2abc68553a4067a76cc44be948eecbc028a0daeac9218f7fc387df959b72ffc1",
+      "Modules/FantasyCalradiaCompatibility/SubModule.xml": "b2c1a46c25fe0346fe93e4f7f50c0072157af2b1f5831613f42859f411848f8f"
+    }
+  },
+  "AI": {
+    "published_archive": "FantasyCalradia-AI-0.9.0-BETA.zip",
+    "dll_members": [
+      "Modules/FantasyCalradiaAI/bin/Win64_Shipping_Client/FantasyCalradia.AI.dll"
+    ],
+    "data_sha256": {
+      "Modules/FantasyCalradiaAI/ModuleData/Languages/RU/fc_ai_ru.xml": "0f25c2ed22a4b347d140fbb25e23a66b0c4ee7f01d810ec5419c88cd3816098e",
+      "Modules/FantasyCalradiaAI/ModuleData/Languages/RU/language_data.xml": "8e85e28ef9d475c77972db9ae25a60f83beebaffa5a36de6f008ade2b9413f2d",
+      "Modules/FantasyCalradiaAI/ModuleData/Lore/cultural_traditions.json": "71dd649531941514a8d14c138fb8b419587f878d52281420efcb5319e6e9e5e2",
+      "Modules/FantasyCalradiaAI/ModuleData/Lore/post_history_instructions.txt": "64bf85f0944d001ea995170feebe9e5250257e16bff488996085ea3cb60ea3b2",
+      "Modules/FantasyCalradiaAI/ModuleData/Lore/races.json": "042c82db00220400cedacf2f66fce67b0476d40bd71ffd90f3dc9fa3cc3bf12a",
+      "Modules/FantasyCalradiaAI/ModuleData/Lore/world.txt": "36d30522bac92776dec8ccd4a3f36f9526d4cd620f6fa2dfcf0a84bdad2ee2fd",
+      "Modules/FantasyCalradiaAI/SubModule.xml": "96201f6d22c1f7f20d8aa7ead058ec0061115ad36b64434db4728d5b650121e7"
+    }
+  },
+  "CustomCampaign": {
+    "published_archive": "FantasyCalradia-Campaign-0.9.0.zip",
+    "dll_members": [
+      "Modules/FantasyCalradia.CustomCampaign/bin/Win64_Shipping_Client/FantasyCalradia.CustomCampaign.dll"
+    ],
+    "data_sha256": {
+      "Modules/FantasyCalradia.CustomCampaign/ModuleData/fc_open_roads_characters.xml": "b33df121b07ceeb4b2dc2ebe8caa20a13f85eff160356a9dd4c7849dd4284271",
+      "Modules/FantasyCalradia.CustomCampaign/ModuleData/Languages/RU/fc_open_roads_ru.xml": "6e720f097ac7c36018b0e8d383ea8136fd4a8fbbb841b88f3808212c0c724d9c",
+      "Modules/FantasyCalradia.CustomCampaign/ModuleData/Languages/RU/language_data.xml": "af5788e928c5405da03884204072fe2f425e1939e0a8c189ab28d88889384879",
+      "Modules/FantasyCalradia.CustomCampaign/SubModule.xml": "6f2222eb0551ce4cbaa8542161eff9eb91ebfbf4ba3937b88d37f8e5c447ca35"
+    }
+  }
+}

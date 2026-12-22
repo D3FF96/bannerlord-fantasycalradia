@@ -1,0 +1,379 @@
+{
+  "build_all.py": {
+    "sha256": "58e918e0140f90ad1617bb0c6bc1aaff07c61e3951c123b39f7fc098329ee8be",
+    "size": 1646,
+    "source": "review/nexus-77399/original/build_all.py"
+  },
+  "build_new_race_local.py": {
+    "sha256": "4038a45a3f9125d30dbd97b9970ceb0cc9813cb309d258c93defdadb8359fcec",
+    "size": 9592,
+    "source": "local-build-tools/build_new_race_local.py"
+  },
+  "build_race_palettes.py": {
+    "sha256": "f9ddc59bc96d6c85084724db02ac5499ca4d9cc8a4723ed658c9328b07aadb81",
+    "size": 8005,
+    "source": "local-build-tools/build_race_palettes.py"
+  },
+  "build_races.py": {
+    "sha256": "9ab8ae20fc4cedc633c9b809e98d560f0b3a7008c1de381a92986ee3001cac7c",
+    "size": 4015,
+    "source": "review/nexus-77399/original/build_races.py"
+  },
+  "build_retinues.py": {
+    "sha256": "88d5177d3f36af7b941c22e30eb2e3ec8a81828ce18db24d8171293c1a8d4716",
+    "size": 4888,
+    "source": "local-build-tools/build_retinues.py"
+  },
+  "build_sotor.py": {
+    "sha256": "6033c404344713099e8f3fd0e8127fe9b67163a382cb3c96bbe796150007f8fa",
+    "size": 5475,
+    "source": "local-build-tools/build_sotor.py"
+  },
+  "build_world.py": {
+    "sha256": "e9ada5425089963014389f7bd479d37c9eab0f95a769c37315f4c3fae00f80fd",
+    "size": 5365,
+    "source": "review/nexus-77399/original/build_world.py"
+  },
+  "expected-races-members.json": {
+    "sha256": "2da20509ce5cf08bbcae71c515a8072e0da247cc3e944bc3d9869d9505f91247",
+    "size": 3785,
+    "source": "local-build-tools/expected-races-members.json"
+  },
+  "expected-sotor-files.json": {
+    "sha256": "4231b075ac435f7a58b2fec6359ad5551ae5d959fee76f474856da05c32a0129",
+    "size": 2849,
+    "source": "local-build-tools/expected-sotor-files.json"
+  },
+  "expected-world-members.json": {
+    "sha256": "43bb0bf743bb19843d717e406b3b7767161607aa6b38451df3cbfc49ef5cd152",
+    "size": 2250,
+    "source": "local-build-tools/expected-world-members.json"
+  },
+  "Install.bat": {
+    "sha256": "5e935cd2c915a74bb640ff18a8d702c7e476c3e32797970414a8c277c5327666",
+    "size": 511,
+    "source": "review/nexus-77399/original/Install.bat"
+  },
+  "install.py": {
+    "sha256": "47e4fca1daf4245388742df80c730c6a73dd2aefd8e0c4b8cc360c56f1bec41c",
+    "size": 25382,
+    "source": "review/nexus-77399/original/install.py"
+  },
+  "northern_orc_materials.py": {
+    "sha256": "241a9731d99528b5bbc4dcd1ab0cf24371033bb044672fd88d08c45726e68667",
+    "size": 5567,
+    "source": "local-build-tools/northern_orc_materials.py"
+  },
+  "races-support/Modules/FantasyCalradiaHeraldry/AssetPackages/fc_heraldry.tpac": {
+    "sha256": "8071dff139f09fbcae32d6ce2adf17cf7da4a088754380572b741dca07afbeb3",
+    "size": 8914184,
+    "source": "local-build-tools/races-support/Modules/FantasyCalradiaHeraldry/AssetPackages/fc_heraldry.tpac"
+  },
+  "races-support/Modules/FantasyCalradiaHeraldry/GUI/FantasyCalradiaHeraldrySpriteData.xml": {
+    "sha256": "87675bf01b2f91342f6241b6e27d5a805322aa385fec053fbd688504979088c9",
+    "size": 5981,
+    "source": "local-build-tools/races-support/Modules/FantasyCalradiaHeraldry/GUI/FantasyCalradiaHeraldrySpriteData.xml"
+  },
+  "races-support/Modules/FantasyCalradiaHeraldry/ModuleData/banner_icons.xml": {
+    "sha256": "2e9c9c629987d140a15a7a0beb76cf2d6ccfdf8ec0ebeb615854dfd82c070812",
+    "size": 4390,
+    "source": "local-build-tools/races-support/Modules/FantasyCalradiaHeraldry/ModuleData/banner_icons.xml"
+  },
+  "races-support/Modules/FantasyCalradiaHeraldry/ModuleData/Languages/RU/fc_heraldry_ru.xml": {
+    "sha256": "f4c0d21b211c7e0e3631bfaf19eaf7d27a1ec8b10c93fc4dffebf82a8dd51c58",
+    "size": 178,
+    "source": "local-build-tools/races-support/Modules/FantasyCalradiaHeraldry/ModuleData/Languages/RU/fc_heraldry_ru.xml"
+  },
+  "races-support/Modules/FantasyCalradiaHeraldry/ModuleData/Languages/RU/language_data.xml": {
+    "sha256": "ee59f6f42ee914bb927fa6ca7e923d1b2bed20146177cd34327b4edaa142a1b1",
+    "size": 192,
+    "source": "local-build-tools/races-support/Modules/FantasyCalradiaHeraldry/ModuleData/Languages/RU/language_data.xml"
+  },
+  "races-support/Modules/FantasyCalradiaHeraldry/SubModule.xml": {
+    "sha256": "f586e2c92d2fca1022e56a737381b09536905e2961db6ff5f56958100bfea1bb",
+    "size": 559,
+    "source": "local-build-tools/races-support/Modules/FantasyCalradiaHeraldry/SubModule.xml"
+  },
+  "races-support/Modules/FantasyCalradiaRaces/bin/Win64_Shipping_Client/FantasyCalradia.Races.dll": {
+    "sha256": "093ea07efff03393fd981bf6544f47621f9bafa8a246b5d8cd97e64951362805",
+    "size": 1895424,
+    "source": "local-build-tools/authored-source/Races",
+    "compiled_release_file": "Nexus file 77399"
+  },
+  "races-support/Modules/FantasyCalradiaRaces/ModuleData/fc_battania_bandit_clan.xml": {
+    "sha256": "b11a4091920cc84f4cbf31a73eaeaa4c403d317e3a3a9fd7ed82b5aa12a93cb8",
+    "size": 490,
+    "source": "local-build-tools/races-support/Modules/FantasyCalradiaRaces/ModuleData/fc_battania_bandit_clan.xml"
+  },
+  "races-support/Modules/FantasyCalradiaRaces/ModuleData/fc_battania_bandit_culture.xml": {
+    "sha256": "4dc879c43da89543c5fa7e11b1b7a5e1fce1c3a1d215e4a66003360dce548bfc",
+    "size": 989,
+    "source": "local-build-tools/races-support/Modules/FantasyCalradiaRaces/ModuleData/fc_battania_bandit_culture.xml"
+  },
+  "races-support/Modules/FantasyCalradiaRaces/ModuleData/fc_battania_bandit_parties.xml": {
+    "sha256": "ee7f6865a6ebc30cd6f716c99a1c49f8dc75f7d76ccc2115cb6d90fb79589180",
+    "size": 15984,
+    "source": "local-build-tools/races-support/Modules/FantasyCalradiaRaces/ModuleData/fc_battania_bandit_parties.xml"
+  },
+  "races-support/Modules/FantasyCalradiaRaces/ModuleData/fc_battania_units.xml": {
+    "sha256": "bca6483d66dd3dc9b1a3746e338c9fc4a577d7e30fb84fa017cfa1771b64797c",
+    "size": 1317983,
+    "source": "local-build-tools/races-support/Modules/FantasyCalradiaRaces/ModuleData/fc_battania_units.xml"
+  },
+  "races-support/Modules/FantasyCalradiaRaces/ModuleData/Languages/RU/fc_races_ru.xml": {
+    "sha256": "a27e0722bc5932d5265ed8b137952c4991908c7ee5fb422b5378d4c69c982542",
+    "size": 172605,
+    "source": "local-build-tools/races-support/Modules/FantasyCalradiaRaces/ModuleData/Languages/RU/fc_races_ru.xml"
+  },
+  "races-support/Modules/FantasyCalradiaRaces/ModuleData/Languages/RU/language_data.xml": {
+    "sha256": "653c03f8a87ea6b8a422914ced25950e4c27a0d4de015d856fb6f76cfd307b98",
+    "size": 340,
+    "source": "local-build-tools/races-support/Modules/FantasyCalradiaRaces/ModuleData/Languages/RU/language_data.xml"
+  },
+  "races-support/Modules/FantasyCalradiaRaces/ModuleData/XSLT/fc_battania_district.xslt": {
+    "sha256": "6631504bec8a518d391e9e1245e938762185a252eff1943b71fba639caa66833",
+    "size": 10854,
+    "source": "local-build-tools/races-support/Modules/FantasyCalradiaRaces/ModuleData/XSLT/fc_battania_district.xslt"
+  },
+  "races-support/Modules/FantasyCalradiaRaces/ModuleData/XSLT/fc_battania_nobility.xslt": {
+    "sha256": "1a570adcdb1d927992dfc2d1dd326e33bd0ed019facd6ab891ab21bd15a47b29",
+    "size": 94157,
+    "source": "local-build-tools/races-support/Modules/FantasyCalradiaRaces/ModuleData/XSLT/fc_battania_nobility.xslt"
+  },
+  "races-support/Modules/FantasyCalradiaRaces/SubModule.xml": {
+    "sha256": "082947b20069059f6447395774117a9497c6ac77285877dd12fb0e5b6ad17c0c",
+    "size": 3419,
+    "source": "local-build-tools/races-support/Modules/FantasyCalradiaRaces/SubModule.xml"
+  },
+  "races-support/Modules/FantasyCalradiaTroopArmory/ModuleData/fc_battania_swords.xml": {
+    "sha256": "0aa76b7680e349dd2b4375da2ecff6f9057993a8d78dfe54ba7ecd220669495e",
+    "size": 1023,
+    "source": "local-build-tools/races-support/Modules/FantasyCalradiaTroopArmory/ModuleData/fc_battania_swords.xml"
+  },
+  "races-support/Modules/FantasyCalradiaTroopArmory/ModuleData/Languages/RU/fc_battania_swords_ru.xml": {
+    "sha256": "c3264dc4edb1f41530047e8f64021d45112ab9d73ca8819756dcb6322a696c84",
+    "size": 333,
+    "source": "local-build-tools/races-support/Modules/FantasyCalradiaTroopArmory/ModuleData/Languages/RU/fc_battania_swords_ru.xml"
+  },
+  "races-support/Modules/FantasyCalradiaTroopArmory/ModuleData/Languages/RU/language_data.xml": {
+    "sha256": "58c18361d4b4f322ad47535f35766fad24c5357241f1c0679d63bdaf0465f2a3",
+    "size": 148,
+    "source": "local-build-tools/races-support/Modules/FantasyCalradiaTroopArmory/ModuleData/Languages/RU/language_data.xml"
+  },
+  "races-support/Modules/FantasyCalradiaTroopArmory/ModuleData/XSLT/armor_fit.xslt": {
+    "sha256": "58fde8c4416f87055965236825fa1a17eaf673563f6b2e9e7eb77c3a0c18f8da",
+    "size": 1302,
+    "source": "local-build-tools/races-support/Modules/FantasyCalradiaTroopArmory/ModuleData/XSLT/armor_fit.xslt"
+  },
+  "races-support/Modules/FantasyCalradiaTroopArmory/ModuleData/XSLT/troop_armor.xslt": {
+    "sha256": "c971d8b5d1fb3014c77a5b94878af985c89a793fc2b414f092a90c871db20c63",
+    "size": 150788,
+    "source": "local-build-tools/races-support/Modules/FantasyCalradiaTroopArmory/ModuleData/XSLT/troop_armor.xslt"
+  },
+  "races-support/Modules/FantasyCalradiaTroopArmory/SubModule.xml": {
+    "sha256": "c6169dd4e2f4e62f10c5ac770cbe328f46289a7198ff72070fcfd71f4a5ad786",
+    "size": 2834,
+    "source": "local-build-tools/races-support/Modules/FantasyCalradiaTroopArmory/SubModule.xml"
+  },
+  "README.md": {
+    "sha256": "037a7287711fd3873e4ab696da033b5e5613dcd6a3be415d35b9a0a82129cfd5",
+    "size": 4246,
+    "source": "review/nexus-77399/original/README.md"
+  },
+  "requirements-world.txt": {
+    "sha256": "d6d3503030da5b402a7e8d115b2b4407a00dd7b0a0d87e3819d2333362b3dcec",
+    "size": 99,
+    "source": "local-build-tools/requirements-world.txt"
+  },
+  "sotor-source/adornian_ru.py": {
+    "sha256": "4dfd89179b8c14f070f051093b633e168dd4c2ca0c21e5abd0e1c8161e3928c2",
+    "size": 1702,
+    "source": "local-build-tools/sotor-source/adornian_ru.py"
+  },
+  "sotor-source/balance.py": {
+    "sha256": "32a8dc05ffa5146095347bef8d316803ace5fb975d89abb52ff0c2e1098e91f5",
+    "size": 5062,
+    "source": "local-build-tools/sotor-source/balance.py"
+  },
+  "sotor-source/build_local_edits.py": {
+    "sha256": "1349a2d2506c8363c20c1e373700319cf6e7a0c0da01582162e913f9e6327d41",
+    "size": 12462,
+    "source": "local-build-tools/sotor-source/build_local_edits.py"
+  },
+  "sotor-source/female_troops_ru.py": {
+    "sha256": "f3475447a6871e6cad67793d02a01841e12ca722ca2de92e939cdf6411239a9c",
+    "size": 28121,
+    "source": "local-build-tools/sotor-source/female_troops_ru.py"
+  },
+  "sotor-source/managed/AutoTrader.cs": {
+    "sha256": "951b9c451e93fa389d571fc7b76b575615dcf90c2e6ec02ee7afa5ee0105f9f6",
+    "size": 3968,
+    "source": "local-build-tools/sotor-source/managed/AutoTrader.cs"
+  },
+  "sotor-source/managed/BannerSlideDefaults.cs": {
+    "sha256": "45684186938fefe04219909383900157641f4649394666699d77c72dd99283d2",
+    "size": 4321,
+    "source": "local-build-tools/sotor-source/managed/BannerSlideDefaults.cs"
+  },
+  "sotor-source/managed/ChampionsLog.cs": {
+    "sha256": "90f9f3b26b0ad7976da5c951b00a8deecb92e133cd562e084d792f84d1c243e2",
+    "size": 4013,
+    "source": "local-build-tools/sotor-source/managed/ChampionsLog.cs"
+  },
+  "sotor-source/managed/FaceRetouch.cs": {
+    "sha256": "eee6cb3cb9d37c591771c0de5fc4c96f52756a016f93e77f5547afa508b0bdd1",
+    "size": 5617,
+    "source": "local-build-tools/sotor-source/managed/FaceRetouch.cs"
+  },
+  "sotor-source/managed/HarmonyPatchType.cs": {
+    "sha256": "498297a90f893e6512707771624d45fb47bfcc4202d02f0e7a24f33577b3e925",
+    "size": 2084,
+    "source": "local-build-tools/sotor-source/managed/HarmonyPatchType.cs"
+  },
+  "sotor-source/managed/HomesteadCulture.cs": {
+    "sha256": "5ce005eaeedac42fe921a66465917686e2a4eec319daf287ff682c234ca6cb52",
+    "size": 3220,
+    "source": "local-build-tools/sotor-source/managed/HomesteadCulture.cs"
+  },
+  "sotor-source/managed/HotButterScenes.cs": {
+    "sha256": "81cb98cfc5f698180f3b39c68e8b13aa64412495c8b6c304b90c0088a0738b9d",
+    "size": 755,
+    "source": "local-build-tools/sotor-source/managed/HotButterScenes.cs"
+  },
+  "sotor-source/managed/ModuleCompatibility.csproj": {
+    "sha256": "d82bc12a3c237d9cf5ae7a43af002387ae7adb09cad3bba97bbf8591cff2668a",
+    "size": 534,
+    "source": "local-build-tools/sotor-source/managed/ModuleCompatibility.csproj"
+  },
+  "sotor-source/managed/MpiGovernors.cs": {
+    "sha256": "6ce715e4a1fd8a79820c7e2bbab511892ab89a7cbdccf2fad753d576563b7f8a",
+    "size": 4432,
+    "source": "local-build-tools/sotor-source/managed/MpiGovernors.cs"
+  },
+  "sotor-source/managed/Program.cs": {
+    "sha256": "d03c21e8a34fbd74497a76bcb2632c7f3e979be27e0c3f79778d46ea59e4d283",
+    "size": 14001,
+    "source": "local-build-tools/sotor-source/managed/Program.cs"
+  },
+  "sotor-source/managed/SoldierHealing.cs": {
+    "sha256": "d5cf72e0b97674318b1dd8ed963892f0e37577ed06a88e4e13be6d7f99231fdc",
+    "size": 6577,
+    "source": "local-build-tools/sotor-source/managed/SoldierHealing.cs"
+  },
+  "sotor-source/managed/sotor-loot/RelicRewards.cs": {
+    "sha256": "532a02b4180a0520ddabeadef2c33c9df0fb08c7cbabaf6496499aaa4817dc4c",
+    "size": 2578,
+    "source": "local-build-tools/sotor-source/managed/sotor-loot/RelicRewards.cs"
+  },
+  "sotor-source/managed/sotor-loot/RelicRewards.csproj": {
+    "sha256": "7c63aaf0c91f6b2f5f59f0c94c416f7f97a295d46ddb3f16ba3963dff11d0115",
+    "size": 749,
+    "source": "local-build-tools/sotor-source/managed/sotor-loot/RelicRewards.csproj"
+  },
+  "sotor-source/managed/SotorLoot.cs": {
+    "sha256": "497a2f10c61661db8e94344d7d24eaca93d079fb1bfef514483736e7492a1b0e",
+    "size": 6092,
+    "source": "local-build-tools/sotor-source/managed/SotorLoot.cs"
+  },
+  "sotor-source/master_smith_ru.py": {
+    "sha256": "168030528212832d8ecb807790ab66cb500641eca1562e61933d778119a51c5e",
+    "size": 4322,
+    "source": "local-build-tools/sotor-source/master_smith_ru.py"
+  },
+  "sotor-source/sotor_names.py": {
+    "sha256": "d1a60601f3357dec6357481bfe6b8d5b7b7ea7b9b5a2ee4b3124f6b98c648a15",
+    "size": 8371,
+    "source": "local-build-tools/sotor-source/sotor_names.py"
+  },
+  "tpac_index.py": {
+    "sha256": "4ac63f98e9859b86ccdcdd7cca95799211783a1c3e8404481b30dac57535d79e",
+    "size": 3829,
+    "source": "local-build-tools/tpac_index.py"
+  },
+  "world-expansion/build_coastal_navigation.py": {
+    "sha256": "b80561fa239b085ae2aa9da130595e6c6414aed5c8467473f6ba3041dfaeb278",
+    "size": 8850,
+    "source": "local-build-tools/world-expansion/build_coastal_navigation.py"
+  },
+  "world-expansion/build_experimental.py": {
+    "sha256": "eb3ab555630e403d37d6a437ea98f08ed05f84b5ff75bf0fb4a4b72c0e2c2e76",
+    "size": 6663,
+    "source": "local-build-tools/world-expansion/build_experimental.py"
+  },
+  "world-expansion/build_island_landscape.py": {
+    "sha256": "2a42ee05354543c3e2b1f43b874c7ab8e61bacb32aefad4fe54435a61af632ca",
+    "size": 17333,
+    "source": "local-build-tools/world-expansion/build_island_landscape.py"
+  },
+  "world-expansion/build_island_prototype.py": {
+    "sha256": "2f2b5dde1144facb4de4ffd8cb02fd065a5ca33cff43cf265a21e7d1cdd3eeda",
+    "size": 13799,
+    "source": "local-build-tools/world-expansion/build_island_prototype.py"
+  },
+  "world-expansion/build_navigation_probe.py": {
+    "sha256": "e9cec4fdc4a591e73328b2cdf16ba82f7c55eb267d1eb8ba254a182f5af5f015",
+    "size": 11586,
+    "source": "local-build-tools/world-expansion/build_navigation_probe.py"
+  },
+  "world-expansion/build_regional_navigation.py": {
+    "sha256": "7637fb13530311c8bf3b8dc04ab45eaddddcc94235bb18610e16738fc2c10bb8",
+    "size": 21932,
+    "source": "local-build-tools/world-expansion/build_regional_navigation.py"
+  },
+  "world-expansion/build_seam_audit.py": {
+    "sha256": "ba6e6f0840f4cc4619454a990d712e1444f8b89826345b5cc449e39b827bfd52",
+    "size": 9853,
+    "source": "local-build-tools/world-expansion/build_seam_audit.py"
+  },
+  "world-expansion/build_seam_navigation.py": {
+    "sha256": "80fb8da02b4cce91e06f74a4913f6a1d6faf4c43d08d9b32c96dc3f5048b24d3",
+    "size": 21586,
+    "source": "local-build-tools/world-expansion/build_seam_navigation.py"
+  },
+  "world-expansion/build_vlandian_islands.py": {
+    "sha256": "266bd0a68309d4dd8e250676b3aa2509c3c5eb6129a9e03ef67c03e09ab17084",
+    "size": 27285,
+    "source": "local-build-tools/world-expansion/build_vlandian_islands.py"
+  },
+  "world-expansion/build_western_navigation.py": {
+    "sha256": "233d2060a61506f8661ff56bed94b049ee5fcac10a82bc797d69a8ddd52d18c7",
+    "size": 13662,
+    "source": "local-build-tools/world-expansion/build_western_navigation.py"
+  },
+  "world-expansion/experimental/Modules/FantasyCalradiaWorldExpansion/SubModule.xml": {
+    "sha256": "4c7f420535e616107e33000cc3c34ee9f15e44594063e55baa9d3b0f02c6515c",
+    "size": 863,
+    "source": "local-build-tools/world-expansion/experimental/Modules/FantasyCalradiaWorldExpansion/SubModule.xml"
+  },
+  "world-expansion/survey_navigation.py": {
+    "sha256": "d20ef9296f328527cbc73e6f38279318e4f9492aba98a2035b750b1bc1d4512b",
+    "size": 9620,
+    "source": "local-build-tools/world-expansion/survey_navigation.py"
+  },
+  "world-support/Modules/FantasyCalradiaNavigationTools/bin/Win64_Shipping_Client/FantasyCalradia.NavigationTools.dll": {
+    "sha256": "26af13a54053c138bbe2bcc92abeed0257a9b8e53be1b5313c736ac21dbdeb6e",
+    "size": 10240,
+    "source": "local-build-tools/authored-source/NavigationTools",
+    "compiled_release_file": "Nexus file 77399"
+  },
+  "world-support/Modules/FantasyCalradiaNavigationTools/SubModule.xml": {
+    "sha256": "358aabb1175131868259bdd0d22b27e5d63a244a446dc89433117a9f7db5ced7",
+    "size": 874,
+    "source": "local-build-tools/world-support/Modules/FantasyCalradiaNavigationTools/SubModule.xml"
+  },
+  "world-support/Modules/FantasyCalradiaWSEToponymsRU/ModuleData/Languages/RU/language_data.xml": {
+    "sha256": "a74b92587487dab8927c70cba3d8c18565668578c8148cdc476c2d1f0f20c913",
+    "size": 346,
+    "source": "local-build-tools/world-support/Modules/FantasyCalradiaWSEToponymsRU/ModuleData/Languages/RU/language_data.xml"
+  },
+  "world-support/Modules/FantasyCalradiaWSEToponymsRU/ModuleData/Languages/RU/wse_toponyms_rus.xml": {
+    "sha256": "260cb6b8188382a3375ab4393b395c10b10019233911b2f5b34893e9eda77233",
+    "size": 13144,
+    "source": "local-build-tools/world-support/Modules/FantasyCalradiaWSEToponymsRU/ModuleData/Languages/RU/wse_toponyms_rus.xml"
+  },
+  "world-support/Modules/FantasyCalradiaWSEToponymsRU/SubModule.xml": {
+    "sha256": "ed4a839b66066a4044129d959aade8f11d59f87dd3939d53e1e64d1018f3b7ae",
+    "size": 641,
+    "source": "local-build-tools/world-support/Modules/FantasyCalradiaWSEToponymsRU/SubModule.xml"
+  }
+}

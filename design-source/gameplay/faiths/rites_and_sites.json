@@ -1,0 +1,93 @@
+{
+  "rites": {
+    "divine_arenicos": {
+      "name": ["The Rite of the Ancestor Lamps", "Обряд Ламп Предков"],
+      "description": ["The southern houses keep one lamp for each named ancestor. In the schools kept by high elven and human families, a new lamp is lit from the oldest before the new keeper takes an oath. Arenicos has a lamp among the ancestors of the realm.", "Южные дома берегут по лампе для каждого предка, чьё имя сохранилось. В школах людей и высших эльфов новую лампу зажигают от самой старой, прежде чем новый хранитель произнесёт клятву. Лампа Ареникоса горит среди ламп предков всей державы."]
+    },
+    "old_rite": {
+      "name": ["The Rite of the Stone Register", "Обряд Каменной Книги"],
+      "description": ["In the north the names of the dead are cut into stone. Dwarven workshops keep a second copy of the register so a fire or siege cannot take all the names in one night.", "На севере имена умерших высекают в камне. Гномьи мастерские хранят вторую книгу, чтобы пожар или осада не унесли все имена за одну ночь."]
+    },
+    "unconquered": {
+      "name": ["The Rite of the Sealed Eagles", "Обряд Запечатанных Орлов"],
+      "description": ["Western garrisons set the Seal on the eagle before opening the gates for a march. Human and orc soldiers strike their own marks around it, so the standard can name the whole company when only one bearer returns.", "Западные гарнизоны ставят Печать на орла, прежде чем открыть ворота для похода. Люди и орки оставляют вокруг неё собственные метки. Если домой вернётся один знаменосец, штандарт назовёт всю роту."]
+    }
+  },
+  "sites": {
+    "town_B2": {
+      "name": ["The Crown Root of Glanys", "Коронный Корень Гланиса"],
+      "relic": ["The Crown Stone of the First Grove", "Камень Короны Первой Рощи"],
+      "description": ["A living root divides the crown stone on the slope above Llyn Tywal. The keepers of Glanys say Queen Glanys spoke her oath there and the tree held it when the stone cracked. Those who come to pledge bring a seed for the shore.", "Живой корень разделяет коронный камень на склоне над Ллин-Тивалом. Хранители Гланиса говорят, что королева Гланис принесла здесь клятву. Когда камень треснул, слово удержало дерево. Пришедший дать клятву приносит семя для берега."]
+    },
+    "town_B4": {
+      "name": ["Algana's Grove of Echoes", "Роща Эха Алганы"],
+      "relic": ["Algana's Veil of Leaves", "Лиственное Покрывало Алганы"],
+      "description": ["Algana sang for the dead at the dark water of the Tywal. Under the old boughs the keepers still repeat the names at dusk, so the living forest will carry them to the far shore.", "Алгана пела об умерших над тёмной водой Тивала. Под старыми ветвями хранители и теперь повторяют имена на закате, чтобы живой лес донёс их до дальнего берега."]
+    },
+    "town_EW4": {
+      "name": ["The Sanctuary of Three Lights", "Святилище Трёх Огней"],
+      "relic": ["The Eagle of the Three Lights", "Орёл Трёх Огней"],
+      "description": ["At Ortysia an imperial lamp, a coast banner and a cup from the desert stand under the same eagle. Three priesthoods tell three stories of how the eagle survived the burning of the city.", "В Ортисии под одним орлом стоят имперская лампа, прибрежное знамя и чаша из пустыни. У трёх жречеств три истории о том, как орёл уцелел при пожаре города."]
+    },
+    "town_S5": {
+      "name": ["The Rune Cairn of Tyal", "Рунный Каирн Тьяла"],
+      "relic": ["The Cairn Stone of Iltan", "Камень Каирна Илтана"],
+      "description": ["Three peoples climb to the cairn below Mount Iltan. Dwarves read the thunder rune, northern crews leave sail thread, and steppe pilgrims lay a bone token so the Star Herd will find the pass.", "К каирну под горой Илтана поднимаются три народа. Гномы читают руну грома, северные команды оставляют парусную нить, а степные паломники кладут костяную метку, чтобы Звёздный Табун нашёл перевал."]
+    },
+    "town_ES4": {
+      "name": ["The Silver Table of the Seal", "Серебряный Стол Печати"],
+      "relic": ["The Tablet of the Silver Pact", "Табличка Серебряного Договора"],
+      "description": ["On the rock above the mines the southern priests warm the silver tablet over ancestor lamps. Pilgrims come here to swear they will honour a bargain after the other party dies.", "На скале над рудниками южные жрецы греют серебряную табличку над лампами предков. Паломники клянутся здесь исполнить договор даже после смерти того, с кем его заключили."]
+    },
+    "town_S3": {
+      "name": ["The Thunder Oak of Omor", "Громовой Дуб Омора"],
+      "relic": ["The Rune Heart of the Oak", "Рунное Сердце Дуба"],
+      "description": ["Beneath the burned oak of Omor, stone cutters keep the first rune. When the river floods, they read its marks aloud so the names on the moorings will not wash away.", "Под обгорелым дубом Омора камнерезы хранят первую руну. Когда река разливается, они читают её вслух, чтобы вода не смыла имена с причальных свай."]
+    },
+    "town_EN2": {
+      "name": ["The First Stone Register", "Первая Каменная Книга"],
+      "relic": ["The Seal of the Divine Decree", "Печать Божественного Указа"],
+      "description": ["The keepers of Diathma cut a new line in the register whenever a family makes good on an old oath. Even the smallest name receives a line of its own.", "Хранители Диатмы высекают новую строку в книге, когда семья исполняет давнюю клятву. Даже самому незнатному имени отводят отдельную строку."]
+    },
+    "town_EN3": {
+      "name": ["The Mirror Shore of Saneopa", "Зеркальный Берег Санеопы"],
+      "relic": ["The Mirror of the Lake Witnesses", "Зеркало Озёрных Свидетелей"],
+      "description": ["Imperial priests bring a lamp to the lakeshore. Keepers of the First Roots bring a seed. On a still night both are said to cast the same reflection.", "Имперские жрецы приносят к озеру лампу. Хранители Первокорней приносят семя. Говорят, в безветренную ночь оба дара отбрасывают одно отражение."]
+    },
+    "town_ES2": {
+      "name": ["The Sun Gate of Vostrum", "Солнечные Врата Вострума"],
+      "relic": ["The Ring of Archacos", "Кольцо Аркакоса"],
+      "description": ["At sunrise a ring of beaten gold shines from the gate of the old god-king. The lamp keepers say its shadow still circles any oath sworn on the threshold.", "На рассвете из врат старого бога-царя блестит кольцо кованого золота. Хранители ламп говорят, что его тень всё ещё обводит любую клятву, данную на пороге."]
+    },
+    "town_EW5": {
+      "name": ["The Court of the Witness Stone", "Суд Камня-Свидетеля"],
+      "relic": ["The Black Stone of Verdicts", "Чёрный Камень Приговоров"],
+      "description": ["Those who swear at the stone of Zeonica must name a living witness. Garrison priests say that the first tyrant who tried to swear by the dead heard his own sentence in the stone.", "Кто клянётся у камня Зеоники, должен назвать живого свидетеля. Гарнизонные жрецы говорят, что первый тиран, попытавшийся поклясться мёртвыми, услышал в камне собственный приговор."]
+    },
+    "town_V3": {
+      "name": ["The Dawn Court of Pravend", "Двор Рассвета Правенда"],
+      "relic": ["The Bridle of the Dawn Mare", "Уздечка Кобылицы Рассвета"],
+      "description": ["A silver rein hangs beneath the Mare's banner. Riders going to an unknown coast pass under it before they leave the city gates.", "Под знаменем Кобылицы висит серебряный повод. Всадники, направляющиеся к незнакомому берегу, проходят под ним перед выездом из города."]
+    },
+    "town_A8": {
+      "name": ["Eshora's Well of Seven Lights", "Колодец Семи Огней Эшоры"],
+      "relic": ["Eshora's Water Star", "Водяная Звезда Эшоры"],
+      "description": ["Eshora bound a jinn in the caves above the well. Travellers leave a cup at its mouth and wait for the seven reflections before drawing their own water.", "Эшора заточила джинна в пещерах над колодцем. Путники оставляют чашу у входа и ждут семи отражений, прежде чем набрать воду для себя."]
+    },
+    "town_K1": {
+      "name": ["The Cairn of the First Hoofprints", "Каирн Первых Следов"],
+      "relic": ["Iltan's Saddle of the Night Road", "Седло Ночной Дороги Илтана"],
+      "description": ["Pilgrims from Baltakhand claim the first hoofprints of the Star Herd were found here. A rider leaves a bone marker at the cairn and carries another for someone lost on the road.", "Паломники из Балтаханда говорят, что здесь нашли первые следы Звёздного Табуна. Всадник оставляет у каирна костяную метку и берёт с собой ещё одну для того, кто собьётся с дороги."]
+    },
+    "town_N3": {
+      "name": ["The Polar Watch Hall", "Чертог Полярной Вахты"],
+      "relic": ["The Horn of the First Thaw", "Рог Первой Оттепели"],
+      "description": ["At Thronderlag the old crews hang an iced sail above the winter fire. The horn sounds at the first thaw, one note for each ship that made it home.", "В Трондерлаге старые команды вешают обледенелый парус над зимним огнём. В первую оттепель звучит рог. Он даёт по одному гласу за каждый корабль, вернувшийся домой."]
+    },
+    "town_V6": {
+      "name": ["The Hearth of the Three Forges", "Очаг Трёх Горнов"],
+      "relic": ["The Tongs of the First Assembly", "Клещи Первого Собрания"],
+      "description": ["The keepers of Galend set a set of black iron tongs in the common hearth. No single house may carry them out. Each assembly begins with an oath spoken while all three doors are open.", "Хранители Галенда кладут чёрные железные клещи в общий очаг. Ни один дом не вправе их унести. Каждое собрание начинается с клятвы, которую произносят при трёх открытых дверях."]
+    }
+  }
+}

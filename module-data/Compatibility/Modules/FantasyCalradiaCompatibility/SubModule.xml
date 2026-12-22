@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Module>
+  <Name value="Fantasy Calradia - Compatibility" />
+  <Id value="FantasyCalradiaCompatibility" />
+  <Version value="v0.9.0" />
+  <SingleplayerModule value="true" />
+  <MultiplayerModule value="false" />
+  <DependedModules>
+    <DependedModule Id="Bannerlord.Harmony" />
+    <DependedModule Id="Native" />
+    <DependedModule Id="SandBoxCore" />
+    <DependedModule Id="Sandbox" />
+    <DependedModule Id="NavalDLC" />
+    <DependedModule Id="FantasyCalradiaRaces" />
+    <DependedModule Id="FantasyCalradiaGameplay" />
+    <DependedModule Id="SOTOR" />
+  </DependedModules>
+  <DependedModuleMetadatas>
+    <DependedModuleMetadata id="Bannerlord.Harmony" order="LoadBeforeThis" />
+    <DependedModuleMetadata id="Native" order="LoadBeforeThis" />
+    <DependedModuleMetadata id="SandBoxCore" order="LoadBeforeThis" />
+    <DependedModuleMetadata id="Sandbox" order="LoadBeforeThis" />
+    <DependedModuleMetadata id="NavalDLC" order="LoadBeforeThis" />
+    <DependedModuleMetadata id="FantasyCalradiaRaces" order="LoadBeforeThis" />
+    <DependedModuleMetadata id="FantasyCalradiaGameplay" order="LoadBeforeThis" />
+    <DependedModuleMetadata id="SOTOR" order="LoadBeforeThis" />
+    <DependedModuleMetadata id="AkimboMode" order="LoadBeforeThis" optional="true" />
+    <DependedModuleMetadata id="ArtOfWar" order="LoadBeforeThis" optional="true" />
+    <DependedModuleMetadata id="AutoTrader" order="LoadBeforeThis" optional="true" />
+    <DependedModuleMetadata id="BannerSlide" order="LoadBeforeThis" optional="true" />
+    <DependedModuleMetadata id="Bannerlord.ButterLib" order="LoadBeforeThis" optional="true" />
+    <DependedModuleMetadata id="Bannerlord.Diplomacy" order="LoadBeforeThis" optional="true" />
+    <DependedModuleMetadata id="Bannerlord.EncyclopediaExtender" order="LoadBeforeThis" optional="true" />
+    <DependedModuleMetadata id="Bannerlord.EncyclopediaFilters" order="LoadBeforeThis" optional="true" />
+    <DependedModuleMetadata id="Bannerlord.MBOptionScreen" order="LoadBeforeThis" optional="true" />
+    <DependedModuleMetadata id="Bannerlord.UIExtenderEx" order="LoadBeforeThis" optional="true" />
+    <DependedModuleMetadata id="BannerlordExpanded.ChildrenExpanded" order="LoadBeforeThis" optional="true" />
+    <DependedModuleMetadata id="BannerlordExpanded.CompanionExpanded" order="LoadBeforeThis" optional="true" />
+    <DependedModuleMetadata id="BannerlordExpanded.SettlementInteractions" order="LoadBeforeThis" optional="true" />
+    <DependedModuleMetadata id="BannerlordExpanded.SpousesExpanded" order="LoadBeforeThis" optional="true" />
+    <DependedModuleMetadata id="BetterExceptionWindow" order="LoadBeforeThis" optional="true" />
+    <DependedModuleMetadata id="CalradiaRemembers" order="LoadBeforeThis" optional="true" />
+    <DependedModuleMetadata id="ChampionsRelics" order="LoadBeforeThis" optional="true" />
+    <DependedModuleMetadata id="ChancelleryRemembers" order="LoadBeforeThis" optional="true" />
+    <DependedModuleMetadata id="DontGetCaughtHarmony" order="LoadBeforeThis" optional="true" />
+    <DependedModuleMetadata id="Dramalord" order="LoadBeforeThis" optional="true" />
+    <DependedModuleMetadata id="Education" order="LoadBeforeThis" optional="true" />
+    <DependedModuleMetadata id="FantasyCalradiaAI" order="LoadBeforeThis" optional="true" />
+    <DependedModuleMetadata id="FantasyCalradiaTroopArmory" order="LoadBeforeThis" optional="true" />
+    <DependedModuleMetadata id="FemaleTroopsAndBandits" order="LoadBeforeThis" optional="true" />
+    <DependedModuleMetadata id="Fourberie" order="LoadBeforeThis" optional="true" />
+    <DependedModuleMetadata id="GovernorsHandleIssues" order="LoadBeforeThis" optional="true" />
+    <DependedModuleMetadata id="HomesteadsAIAware" order="LoadBeforeThis" optional="true" />
+    <DependedModuleMetadata id="HomesteadsReloaded" order="LoadBeforeThis" optional="true" />
+    <DependedModuleMetadata id="Hyarti_weapons" order="LoadBeforeThis" optional="true" />
+    <DependedModuleMetadata id="ICanFixHer" order="LoadBeforeThis" optional="true" />
+    <DependedModuleMetadata id="ImmersiveTaverns" order="LoadBeforeThis" optional="true" />
+    <DependedModuleMetadata id="ImmersiveTowns" order="LoadBeforeThis" optional="true" />
+    <DependedModuleMetadata id="MasterSmith" order="LoadBeforeThis" optional="true" />
+    <DependedModuleMetadata id="MorePersonalInteractions" order="LoadBeforeThis" optional="true" />
+    <DependedModuleMetadata id="OpenSourceWeaponry" order="LoadBeforeThis" optional="true" />
+    <DependedModuleMetadata id="RCM" order="LoadBeforeThis" optional="true" />
+    <DependedModuleMetadata id="RegardStanding" order="LoadBeforeThis" optional="true" />
+    <DependedModuleMetadata id="Retinues" order="LoadBeforeThis" optional="true" />
+    <DependedModuleMetadata id="SasRemembersBridge" order="LoadBeforeThis" optional="true" />
+    <DependedModuleMetadata id="ServeAsSoldier" order="LoadBeforeThis" optional="true" />
+    <DependedModuleMetadata id="adornian_armory" order="LoadBeforeThis" optional="true" />
+    <DependedModuleMetadata id="zzCharacterCreation" order="LoadBeforeThis" optional="true" />
+  </DependedModuleMetadatas>
+  <SubModules>
+    <SubModule>
+      <Name value="FantasyCalradia.Compatibility.SubModule" />
+      <DLLName value="FantasyCalradia.Compatibility.dll" />
+      <SubModuleClassType value="FantasyCalradia.Compatibility.SubModule" />
+      <Tags>
+        <Tag key="DedicatedServerType" value="none" />
+        <Tag key="IsNoRenderModeElement" value="false" />
+      </Tags>
+    </SubModule>
+    <SubModule>
+      <Name value="FantasyCalradia.AkimboBridge.SubModule" />
+      <DLLName value="FantasyCalradia.Compatibility.dll" />
+      <SubModuleClassType value="FantasyCalradia.AkimboBridge.SubModule" />
+      <Tags>
+        <Tag key="DedicatedServerType" value="none" />
+        <Tag key="IsNoRenderModeElement" value="false" />
+      </Tags>
+    </SubModule>
+  </SubModules>
+  <Xmls />
+</Module>

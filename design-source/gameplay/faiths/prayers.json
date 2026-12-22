@@ -1,0 +1,66 @@
+{
+  "four": [
+    ["I have a strip of wool for the Mare. It will do.", "У меня есть полоска шерсти для Кобылицы. Этого хватит."],
+    ["Let the Lantern mind the road tonight. I cannot see a step ahead.", "Пусть Фонарь бережёт дорогу этой ночью. Я дальше шага ничего не вижу."],
+    ["Furrow, spare a little grain for the next house along the road.", "Борозда, сбереги немного зерна для соседнего дома у дороги."],
+    ["Sworn, hear the promise I made while there was still bread to share.", "Хранитель Клятв, услышь обещание, которое я дал, пока ещё было чем делиться."],
+    ["At dawn I will retie each banner. Let my debts be as plain to see as the knots.", "На рассвете я перезавяжу каждое знамя. Пусть долги мои будут видны так же ясно, как эти узлы."],
+    ["Mare of the dawn, bring the last rider home. Lantern, stay lit until then.", "Кобылица Рассвета, приведи домой последнего всадника. Фонарь, гори, пока он в пути."]
+  ],
+  "three": [
+    ["We only need one hearth tonight. The other two can wait.", "На эту ночь хватит одного очага. Остальные два подождут."],
+    ["I can hold the tongs while you speak.", "Я подержу клещи, пока ты говоришь."],
+    ["Keep the road gate open for the one who has no hearth of their own.", "Оставь ворота у дороги открытыми для того, у кого нет своего очага."],
+    ["One spark for the house, one for the road, one for the assembly.", "Искра дому, искра дороге, искра общине."],
+    ["The village gave me fire when my own roof fell. I owe that flame to the next house.", "Деревня дала мне огонь, когда обрушилась моя крыша. Теперь я должен передать его следующему дому."],
+    ["Sworn, let all three doors stand open when we take this oath.", "Хранитель Клятв, пусть все три двери будут открыты, пока мы даём слово."]
+  ],
+  "heavens": [
+    ["I will light the lamp. Someone else can read the register.", "Я зажгу лампу. Пусть книгу читает кто-нибудь другой."],
+    ["The mark is still on my sword belt. I suppose that counts.", "Знак ещё на перевязи. Полагаю, это считается."],
+    ["Ancestors, let my name one day stand beside a promise I kept.", "Предки, пусть однажды рядом с моим именем запишут исполненную клятву."],
+    ["An eagle has room for one more mark. Give us a hand steady enough to strike it.", "На орле есть место ещё для одной метки. Дайте нам твёрдую руку, чтобы её поставить."],
+    ["Seal of the falling stars, keep the names that fire and rulers would erase.", "Печать падающих звёзд, сохрани имена, которые захотят стереть огонь и властители."],
+    ["By the lamp of the last witness, let us repair the oath with what we do today.", "Именем лампы последнего свидетеля, сегодня загладим нарушенную клятву делом."]
+  ],
+  "old_ways": [
+    ["I have one seed left. Is this ground deep enough?", "У меня осталось одно семя. Здесь достаточно глубокая почва?"],
+    ["I remember the tune. You say the names first.", "Напев я помню. Сначала назови имена."],
+    ["First Roots, shelter the young growth from our passing feet.", "Первокорни, уберегите поросль от наших шагов."],
+    ["Speak the names towards the water. The grove will carry them to the other shore.", "Назови имена над водой. Роща донесёт их до другого берега."],
+    ["I return what I can to the grove. Let it keep the rest of the names until we learn them.", "Я возвращаю роще что могу. Пусть она хранит остальные имена, пока мы их не выучим."],
+    ["As the Crown Root held Glanys's word when the stone broke, may we hold the word of those who fall.", "Как Коронный Корень удержал слово Гланис, когда треснул камень, так и мы сбережём слово павших."]
+  ],
+  "eternal_sky": [
+    ["The horses are restless. Leave a bone at the cairn and we can go.", "Кони беспокоятся. Оставим кость у каирна и поедем."],
+    ["I know that star. It is the one we follow when the dust hides the ridge.", "Я знаю эту звезду. По ней едем, когда пыль скрывает гряду."],
+    ["Iltan, walk with the scouts and hear what we cannot hear from the saddle.", "Илтан, иди с разведчиками и услышь то, чего нам не слышно в седле."],
+    ["May the Star Herd leave prints that the last rider can still find.", "Пусть Звёздный Табун оставит следы, которые найдёт и последний всадник."],
+    ["I mark the night road for those to come. Herd of the Sky, send them to water.", "Я отмечаю ночную дорогу для тех, кто идёт следом. Небесный Табун, выведи их к воде."],
+    ["When the Black Wolf runs, keep us on the road the small feet found before the hooves.", "Когда Чёрный Волк побежит, удержи нас на тропе, которую маленькие ноги нашли раньше копыт."]
+  ],
+  "wells_stars": [
+    ["A full cup for the road. I can remember that much.", "Полная чаша для путника. Уж это я запомню."],
+    ["I only see one star in the well. Shall we wait for the others?", "В колодце вижу только одну звезду. Остальных подождём?"],
+    ["Seven Lights, keep the markers clear when the wind takes our footprints.", "Семь Огней, сберегите метки, когда ветер заметёт наши следы."],
+    ["Let the next traveller find water with enough strength to draw it.", "Пусть у следующего путника хватит сил набрать воду, когда он найдёт колодец."],
+    ["Eshora, keep the cave closed. We leave the jinn no share of a stranger's cup.", "Эшора, удержи пещеру запертой. Мы не отдадим джинну ни капли из чаши путника."],
+    ["The first cup is for the one behind us. May the seven reflections show them the road.", "Первая чаша для того, кто идёт за нами. Пусть семь отражений покажут ему дорогу."]
+  ],
+  "thunder_root": [
+    ["I can cut the rune if you remind me where the stroke begins.", "Я вырежу руну, если напомнишь, откуда начать черту."],
+    ["Leave a mark on the mooring. The river is rising again.", "Оставь метку на свае. Река опять поднимается."],
+    ["Thunder, give us a clear stroke. Stone, hold the name we put there.", "Гром, дай нам верный удар. Камень, удержи высеченное имя."],
+    ["Vodar, let this name stay on the post. There are witnesses enough.", "Водар, оставь это имя на свае. У него довольно свидетелей."],
+    ["The first hammer struck before we had words. May this stone keep ours when our voices fail.", "Первый молот ударил прежде, чем у нас появились слова. Пусть этот камень сбережёт наши слова, когда умолкнут голоса."],
+    ["We cut one name for the hold and one for the river. Let neither people forget the other.", "Мы высекаем имя и для крепости, и для реки. Пусть ни один народ не забудет другой."]
+  ],
+  "north": [
+    ["Pass me the rope and I can say the short oath.", "Подай мне канат, и я произнесу короткую клятву."],
+    ["I will put some wood on the fire. That is my part of the watch.", "Подброшу дров в огонь. Это моя часть вахты."],
+    ["Polar Flame, keep a coal for each crew at sea tonight.", "Полярное Пламя, сбереги уголёк для каждой команды, что этой ночью в море."],
+    ["Keep our hands on the line until the last of us is aboard.", "Удержи наши руки на канате, пока последний не поднимется на борт."],
+    ["Sky-Father, mark our prow with the first thaw and do not let the living vanish into the ice.", "Небесный Отец, отметь наш нос первой талой водой и не дай живым сгинуть во льдах."],
+    ["When the horn names the ships that came home, let the hall remember those that did not.", "Когда рог назовёт корабли, что пришли домой, пусть чертог вспомнит и те, что не вернулись."]
+  ]
+}

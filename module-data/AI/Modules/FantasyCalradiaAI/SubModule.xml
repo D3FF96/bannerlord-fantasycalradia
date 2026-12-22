@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Module>
+  <Name value="Fantasy Calradia - AI" />
+  <Id value="FantasyCalradiaAI" />
+  <Version value="v0.9.0" />
+  <SingleplayerModule value="true" />
+  <MultiplayerModule value="false" />
+  <DependedModules>
+    <DependedModule Id="Bannerlord.Harmony" />
+    <DependedModule Id="Native" />
+    <DependedModule Id="SandBoxCore" />
+    <DependedModule Id="Sandbox" />
+    <DependedModule Id="NavalDLC" />
+    <DependedModule Id="FantasyCalradiaRaces" />
+    <DependedModule Id="FantasyCalradiaGameplay" />
+    <DependedModule Id="CalradiaRemembers" />
+    <DependedModule Id="Bannerlord.UIExtenderEx" />
+  </DependedModules>
+  <DependedModuleMetadatas>
+    <DependedModuleMetadata id="Bannerlord.Harmony" order="LoadBeforeThis" />
+    <DependedModuleMetadata id="Native" order="LoadBeforeThis" />
+    <DependedModuleMetadata id="SandBoxCore" order="LoadBeforeThis" />
+    <DependedModuleMetadata id="Sandbox" order="LoadBeforeThis" />
+    <DependedModuleMetadata id="NavalDLC" order="LoadBeforeThis" />
+    <DependedModuleMetadata id="FantasyCalradiaRaces" order="LoadBeforeThis" />
+    <DependedModuleMetadata id="FantasyCalradiaGameplay" order="LoadBeforeThis" />
+    <DependedModuleMetadata id="CalradiaRemembers" order="LoadBeforeThis" />
+    <DependedModuleMetadata id="Bannerlord.UIExtenderEx" order="LoadBeforeThis" />
+    <DependedModuleMetadata id="Fourberie" order="LoadBeforeThis" optional="true" />
+  </DependedModuleMetadatas>
+  <SubModules>
+    <SubModule>
+      <Name value="FantasyCalradia.AI.SubModule" />
+      <DLLName value="FantasyCalradia.AI.dll" />
+      <SubModuleClassType value="FantasyCalradia.AI.SubModule" />
+      <Tags>
+        <Tag key="DedicatedServerType" value="none" />
+        <Tag key="IsNoRenderModeElement" value="false" />
+      </Tags>
+    </SubModule>
+  </SubModules>
+  <Xmls />
+</Module>

@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8'?>
+<base type="string">
+  <strings>
+    <string id="fc_contacts_greet" text="Ты хотел со мной увидеться. О чём поговорим?" />
+    <string id="fc_contacts_heading" text="Ваши контакты. Назначить встречу можно в указанном городе." />
+    <string id="fc_contacts_heard_role" text="В разговоре упоминалось занятие: {FC_ROLE}." />
+    <string id="fc_contacts_lead" text="Новый контакт: {FC_CONTACT}. Встречу можно назначить в городе {FC_TOWN}." />
+    <string id="fc_contacts_meet" text="Встретиться с персонажем {FC_CONTACT} в городе {FC_TOWN}" />
+    <string id="fc_contacts_missing_template" text="Сейчас этого персонажа не удалось создать." />
+    <string id="fc_contacts_next" text="Другие контакты" />
+    <string id="fc_contacts_npc_memory" text="В разговоре с игроком было названо имя {FC_CONTACT}. Игрок услышал его от меня." />
+    <string id="fc_contacts_open" text="Контакты из разговоров" />
+    <string id="fc_contacts_player_memory" text="Игрок назвал имя {FC_CONTACT}. Я знаю об этом с его слов." />
+    <string id="fc_contacts_previous" text="Предыдущие контакты" />
+    <string id="fc_contacts_return" text="Вернуться в город" />
+    <string id="fc_contacts_role_artisan" text="ремесленник" />
+    <string id="fc_contacts_role_courier" text="связной" />
+    <string id="fc_contacts_role_healer" text="лекарь" />
+    <string id="fc_contacts_role_merchant" text="торговец" />
+    <string id="fc_contacts_role_scout" text="разведчик" />
+    <string id="fc_contacts_role_scribe" text="писарь" />
+    <string id="fc_contacts_role_veteran" text="ветеран" />
+    <string id="fc_contacts_self_memory" text="Я согласился встретиться с игроком в городе {FC_TOWN} и выслушать, зачем меня искали." />
+    <string id="fc_contacts_self_role" text="Моё занятие: {FC_ROLE}." />
+    <string id="fc_contacts_unavailable" text="Для встречи нужно находиться в городе, где этот персонаж может вас принять." />
+    <string id="fc_qmem_alley" text="Игрок взял под контроль переулок «{FC_ALLEY}» в городе {FC_TOWN}. Раньше его контролировал {FC_PERSON}." />
+    <string id="fc_qmem_betrayal" text="предательством закончилось задание" />
+    <string id="fc_qmem_blackmail" text="Игрок шантажировал персонажа {FC_PERSON}." />
+    <string id="fc_qmem_cancel" text="отменено задание" />
+    <string id="fc_qmem_contract_murder" text="Игрок выполнил заказ, целью которого был {FC_PERSON}." />
+    <string id="fc_qmem_contract_scheme" text="Игрок выполнил заказ по подрыву влияния персонажа {FC_PERSON}." />
+    <string id="fc_qmem_escape" text="Игрок помог персонажу {FC_PERSON} сбежать из плена." />
+    <string id="fc_qmem_failed" text="провалено задание" />
+    <string id="fc_qmem_kidnap" text="Игрок организовал похищение. Целью был {FC_PERSON}." />
+    <string id="fc_qmem_mention" text="В журнале отмечено, что {FC_PHASE} «{FC_QUEST}». В записи упомянуто твоё имя, {FC_PERSON}. Ты знаешь об этом по журналу." />
+    <string id="fc_qmem_murder" text="Игрок осуществил покушение. Его цель — {FC_PERSON}." />
+    <string id="fc_qmem_poison" text="Игрок осуществил заговор с отравлением. Целью был {FC_PERSON}." />
+    <string id="fc_qmem_progress" text="игрок продвинулся в задании" />
+    <string id="fc_qmem_quest" text="В журнале отмечено, что {FC_PHASE} «{FC_QUEST}». Упомянутые люди — {FC_NAMES}." />
+    <string id="fc_qmem_scandal" text="Игрок распространил обвинения в адрес персонажа {FC_PERSON}." />
+    <string id="fc_qmem_success" text="игрок завершил задание" />
+    <string id="fc_qmem_timeout" text="истёк срок задания" />
+    <string id="fc_secession_bio_button" text="Изменить биографию для ИИ" />
+    <string id="fc_secession_bio_cancel" text="Отмена" />
+    <string id="fc_secession_bio_edit" text="Опишите прошлое персонажа и укажите, какие факты он держит в тайне. До 1000 знаков. Очистите поле, чтобы вернуть исходную биографию." />
+    <string id="fc_secession_bio_map" text="Сначала вернитесь на карту кампании и завершите разговор." />
+    <string id="fc_secession_bio_save" text="Сохранить биографию" />
+    <string id="fc_secession_bio_saved" text="Биография обновлена. Начните новый разговор, чтобы применить её, и сохраните кампанию, чтобы оставить изменения." />
+    <string id="fc_secession_bio_search" text="Укажите точное имя NPC или идентификатор героя." />
+    <string id="fc_secession_bio_title" text="Биография для ИИ — {FC_NAME}" />
+  </strings>
+</base>

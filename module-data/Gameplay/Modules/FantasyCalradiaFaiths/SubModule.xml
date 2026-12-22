@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Module>
+  <Name value="Fantasy Calradia - Faiths of the Realms" />
+  <Id value="FantasyCalradiaFaiths" />
+  <Version value="v0.1.0" />
+  <SingleplayerModule value="true" />
+  <MultiplayerModule value="false" />
+  <ModuleCategory value="Singleplayer" />
+  <DependedModules>
+    <DependedModule Id="FaithsOfCalradia" />
+  </DependedModules>
+  <DependedModuleMetadatas>
+    <DependedModuleMetadata id="FaithsOfCalradia" order="LoadBeforeThis" />
+  </DependedModuleMetadatas>
+  <SubModules />
+  <Xmls />
+</Module>

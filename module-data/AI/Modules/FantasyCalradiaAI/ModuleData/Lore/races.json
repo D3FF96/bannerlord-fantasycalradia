@@ -1,0 +1,59 @@
+{
+  "races": {
+    "elf": {
+      "noun": "wood elf",
+      "line": "The ears are long and pointed."
+    },
+    "fc_high_elf": {
+      "noun": "high elf",
+      "line": "The ears are long and pointed."
+    },
+    "fc_dark_elf": {
+      "noun": "dark elf",
+      "omit": ["skin"],
+      "line": "The ears are pointed and the skin has a muted ash or violet cast."
+    },
+    "dwarf": {
+      "noun": "dwarf",
+      "omit": ["height", "build"],
+      "line": "Short and broad in stature."
+    },
+    "orc": {
+      "noun": "orc",
+      "omit": ["skin"],
+      "line": "Green-toned skin and lower tusks distinguish this orc."
+    },
+    "fc_northern_orc": {
+      "noun": "northern orc",
+      "omit": ["skin"],
+      "line": "The skin is pale with a cold blue undertone, and short tusks rise from the lower jaw."
+    },
+    "goblin": {
+      "noun": "goblin",
+      "omit": ["skin", "height"],
+      "line": "The ears taper to points, and the face and frame are small."
+    },
+    "beastman": {
+      "noun": "beastfolk",
+      "male": "beastfolk man",
+      "female": "beastfolk woman",
+      "omit": ["skin", "beard"]
+    },
+    "lizard": {
+      "noun": "lizardfolk",
+      "male": "lizardfolk man",
+      "female": "lizardfolk woman",
+      "omit": ["skin", "hair", "beard"],
+      "line": "Scales follow the contours of the face."
+    },
+    "demon": {
+      "noun": "demon",
+      "omit": ["skin"]
+    },
+    "fc_amber_demon": {
+      "noun": "amber demon",
+      "omit": ["skin"],
+      "line": "The complexion ranges from ochre to deep amber."
+    }
+  }
+}

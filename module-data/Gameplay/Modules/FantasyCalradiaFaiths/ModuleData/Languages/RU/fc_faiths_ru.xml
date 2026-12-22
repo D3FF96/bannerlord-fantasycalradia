@@ -1,0 +1,219 @@
+<?xml version='1.0' encoding='utf-8'?>
+<base type="string">
+  <strings>
+    <string id="fc_faith_four_name" text="Четыре Знамени Рассвета" />
+    <string id="fc_faith_four_clergy" text="хранитель знамени" />
+    <string id="fc_faith_four_place" text="Палата знамён" />
+    <string id="fc_faith_four_place_minor" text="Знамя у дороги" />
+    <string id="fc_faith_four_place_holy" text="Святилище Знамён Рассвета" />
+    <string id="fc_faith_four_priest_name" text="Хранитель знамени {NAME}" />
+    <string id="fc_faith_four_priest_name_female" text="Хранительница знамени {NAME}" />
+    <string id="fc_faith_four_realm_name" text="Знамёна Рассвета · {REALM}" />
+    <string id="fc_faith_four_tenet" text="Клятва укрывает слабых и связывает сильных." />
+    <string id="fc_faith_four_description" text="Четыре знамени усмиряют ветры. Кобылица ведёт всадников домой, Борозда бережёт зерно, Фонарь указывает путь морякам, а Хранитель Клятв следит за данным словом. Прибрежные дома высших эльфов вплетают в знамёна серебряную нить. Рыцари и земледельцы привязывают к тем же полотнищам простую шерсть, когда обещают безопасную дорогу, честную жатву или возврат долга." />
+    <string id="fc_faith_four_pray_lukewarm_1" text="У меня есть полоска шерсти для Кобылицы. Этого хватит." />
+    <string id="fc_faith_four_pray_lukewarm_2" text="Пусть Фонарь бережёт дорогу этой ночью. Я дальше шага ничего не вижу." />
+    <string id="fc_faith_four_pray_practising_1" text="Борозда, сбереги немного зерна для соседнего дома у дороги." />
+    <string id="fc_faith_four_pray_practising_2" text="Хранитель Клятв, услышь обещание, которое я дал, пока ещё было чем делиться." />
+    <string id="fc_faith_four_pray_devout_1" text="На рассвете я перезавяжу каждое знамя. Пусть долги мои будут видны так же ясно, как эти узлы." />
+    <string id="fc_faith_four_pray_devout_2" text="Кобылица Рассвета, приведи домой последнего всадника. Фонарь, гори, пока он в пути." />
+    <string id="fc_faith_three_name" text="Союз Трёх Горнов" />
+    <string id="fc_faith_three_clergy" text="хранитель горна" />
+    <string id="fc_faith_three_place" text="Палата Трёх Горнов" />
+    <string id="fc_faith_three_place_minor" text="Алтарь очага" />
+    <string id="fc_faith_three_place_holy" text="Собрание Первого Горна" />
+    <string id="fc_faith_three_priest_name" text="Хранитель горна {NAME}" />
+    <string id="fc_faith_three_priest_name_female" text="Хранительница горна {NAME}" />
+    <string id="fc_faith_three_realm_name" text="Три Горна · {REALM}" />
+    <string id="fc_faith_three_description" text="У дороги, дома и общины есть по горну. Хранитель Клятв дал всем трём одну искру, и ни один владыка не может присвоить весь огонь. В деревнях клянутся, кладя железные клещи на голый камень. Путник может попроситься на ночлег у очага именем любого из Трёх." />
+    <string id="fc_faith_three_pray_lukewarm_1" text="На эту ночь хватит одного очага. Остальные два подождут." />
+    <string id="fc_faith_three_pray_lukewarm_2" text="Я подержу клещи, пока ты говоришь." />
+    <string id="fc_faith_three_pray_practising_1" text="Оставь ворота у дороги открытыми для того, у кого нет своего очага." />
+    <string id="fc_faith_three_pray_practising_2" text="Искра дому, искра дороге, искра общине." />
+    <string id="fc_faith_three_pray_devout_1" text="Деревня дала мне огонь, когда обрушилась моя крыша. Теперь я должен передать его следующему дому." />
+    <string id="fc_faith_three_pray_devout_2" text="Хранитель Клятв, пусть все три двери будут открыты, пока мы даём слово." />
+    <string id="fc_faith_heavens_name" text="Небесная Печать" />
+    <string id="fc_faith_heavens_clergy" text="жрец Печати" />
+    <string id="fc_faith_heavens_place" text="Храм Печати" />
+    <string id="fc_faith_heavens_place_minor" text="Светильник Свидетелей" />
+    <string id="fc_faith_heavens_place_holy" text="Святилище Небесной Печати" />
+    <string id="fc_faith_heavens_priest_name" text="{NAME}, хранитель Печати в поселении {TOWN}" />
+    <string id="fc_faith_heavens_priest_name_female" text="{NAME}, хранительница Печати в поселении {TOWN}" />
+    <string id="fc_faith_heavens_realm_name" text="Небесная Печать · {REALM}" />
+    <string id="fc_faith_heavens_profane_label" text="Перенести святыни в храм Печати" />
+    <string id="fc_faith_heavens_profane_line" text="{BY} велел перенести святыни места «{SITE}» в поселении {TOWN} в храм Печати. Жрецы сбили с серебра прежние знаки." />
+    <string id="fc_faith_heavens_profane_fallen" text="{BY} унёс святыни {AGO}. На них стёрли прежние знаки и поставили Печать." />
+    <string id="fc_faith_heavens_description" text="Боги поставили Печать в ночь, когда с неба падали звёзды. Три державы Империи обновляют её по-своему. На севере имена умерших высекают в каменных книгах, на юге дома зажигают лампы для предков, на западе легионы ставят знак на штандартах перед походом. Нарушенная клятва оставляет трещину в Печати, и загладить её можно только делом." />
+    <string id="fc_faith_rite_divine_arenicos_name" text="Обряд Ламп Предков" />
+    <string id="fc_faith_rite_divine_arenicos_description" text="Южные дома берегут по лампе для каждого предка, чьё имя сохранилось. В школах людей и высших эльфов новую лампу зажигают от самой старой, прежде чем новый хранитель произнесёт клятву. Лампа Ареникоса горит среди ламп предков всей державы." />
+    <string id="fc_faith_rite_old_rite_name" text="Обряд Каменной Книги" />
+    <string id="fc_faith_rite_old_rite_description" text="На севере имена умерших высекают в камне. Гномьи мастерские хранят вторую книгу, чтобы пожар или осада не унесли все имена за одну ночь." />
+    <string id="fc_faith_rite_unconquered_name" text="Обряд Запечатанных Орлов" />
+    <string id="fc_faith_rite_unconquered_description" text="Западные гарнизоны ставят Печать на орла, прежде чем открыть ворота для похода. Люди и орки оставляют вокруг неё собственные метки. Если домой вернётся один знаменосец, штандарт назовёт всю роту." />
+    <string id="fc_faith_heavens_pray_lukewarm_1" text="Я зажгу лампу. Пусть книгу читает кто-нибудь другой." />
+    <string id="fc_faith_heavens_pray_lukewarm_2" text="Знак ещё на перевязи. Полагаю, это считается." />
+    <string id="fc_faith_heavens_pray_practising_1" text="Предки, пусть однажды рядом с моим именем запишут исполненную клятву." />
+    <string id="fc_faith_heavens_pray_practising_2" text="На орле есть место ещё для одной метки. Дайте нам твёрдую руку, чтобы её поставить." />
+    <string id="fc_faith_heavens_pray_devout_1" text="Печать падающих звёзд, сохрани имена, которые захотят стереть огонь и властители." />
+    <string id="fc_faith_heavens_pray_devout_2" text="Именем лампы последнего свидетеля, сегодня загладим нарушенную клятву делом." />
+    <string id="fc_faith_old_ways_name" text="Завет Первокорней" />
+    <string id="fc_faith_old_ways_clergy" text="хранитель корней" />
+    <string id="fc_faith_old_ways_place" text="Роща Завета" />
+    <string id="fc_faith_old_ways_place_minor" text="Святилище корней" />
+    <string id="fc_faith_old_ways_place_holy" text="Роща Первокорней" />
+    <string id="fc_faith_old_ways_priest_name" text="Хранитель корней {NAME}" />
+    <string id="fc_faith_old_ways_priest_name_female" text="Хранительница корней {NAME}" />
+    <string id="fc_faith_old_ways_realm_name" text="Рощи Завета · {REALM}" />
+    <string id="fc_faith_old_ways_tenet" text="Верни роще то, что роща дала тебе." />
+    <string id="fc_faith_old_ways_description" text="Лес хранит память в корнях. Когда ломается ветвь, старшие деревья передают память о ней под землёй. В Гланисе лесные эльфы приносят семена на берег Ллин-Тивала и произносят над ними имена умерших. Люди-лесники хранят завет теми же словами. За добычу охотник должен оставить роще семена и сберечь укрытия для зверей." />
+    <string id="fc_faith_old_ways_pray_lukewarm_1" text="У меня осталось одно семя. Здесь достаточно глубокая почва?" />
+    <string id="fc_faith_old_ways_pray_lukewarm_2" text="Напев я помню. Сначала назови имена." />
+    <string id="fc_faith_old_ways_pray_practising_1" text="Первокорни, уберегите поросль от наших шагов." />
+    <string id="fc_faith_old_ways_pray_practising_2" text="Назови имена над водой. Роща донесёт их до другого берега." />
+    <string id="fc_faith_old_ways_pray_devout_1" text="Я возвращаю роще что могу. Пусть она хранит остальные имена, пока мы их не выучим." />
+    <string id="fc_faith_old_ways_pray_devout_2" text="Как Коронный Корень удержал слово Гланис, когда треснул камень, так и мы сбережём слово павших." />
+    <string id="fc_faith_eternal_sky_name" text="Путь Звёздного Табуна" />
+    <string id="fc_faith_eternal_sky_clergy" text="звёздный шаман" />
+    <string id="fc_faith_eternal_sky_place" text="Алтарь Звёздного Табуна" />
+    <string id="fc_faith_eternal_sky_place_minor" text="Каирн Ночной Дороги" />
+    <string id="fc_faith_eternal_sky_place_holy" text="Святилище Звёздного Табуна" />
+    <string id="fc_faith_eternal_sky_priest_name" text="Звёздный шаман {NAME}" />
+    <string id="fc_faith_eternal_sky_priest_name_female" text="Звёздная шаманка {NAME}" />
+    <string id="fc_faith_eternal_sky_realm_name" text="Звёздные дороги · {REALM}" />
+    <string id="fc_faith_eternal_sky_description" text="Яркие звёзды — следы первого табуна. Ориентируясь по ним, степные гоблины-разведчики и хузаитские всадники оставляют костяные метки у колодцев и перевалов, чтобы идущие следом нашли дорогу. Шаманы выбирают зимовье по тому, как заходят звёзды. Считается, что Илтан идёт за табуном пешком и слышит то, что заглушает топот копыт." />
+    <string id="fc_faith_eternal_sky_pray_lukewarm_1" text="Кони беспокоятся. Оставим кость у каирна и поедем." />
+    <string id="fc_faith_eternal_sky_pray_lukewarm_2" text="Я знаю эту звезду. По ней едем, когда пыль скрывает гряду." />
+    <string id="fc_faith_eternal_sky_pray_practising_1" text="Илтан, иди с разведчиками и услышь то, чего нам не слышно в седле." />
+    <string id="fc_faith_eternal_sky_pray_practising_2" text="Пусть Звёздный Табун оставит следы, которые найдёт и последний всадник." />
+    <string id="fc_faith_eternal_sky_pray_devout_1" text="Я отмечаю ночную дорогу для тех, кто идёт следом. Небесный Табун, выведи их к воде." />
+    <string id="fc_faith_eternal_sky_pray_devout_2" text="Когда Чёрный Волк побежит, удержи нас на тропе, которую маленькие ноги нашли раньше копыт." />
+    <string id="fc_faith_wells_stars_name" text="Семь Звёзд Живой Воды" />
+    <string id="fc_faith_wells_stars_clergy" text="провидец колодцев" />
+    <string id="fc_faith_wells_stars_place" text="Храм Живой Воды" />
+    <string id="fc_faith_wells_stars_place_minor" text="Святилище Общей Чаши" />
+    <string id="fc_faith_wells_stars_place_holy" text="Колодец Семи Звёзд" />
+    <string id="fc_faith_wells_stars_priest_name" text="Провидец колодцев {NAME}" />
+    <string id="fc_faith_wells_stars_priest_name_female" text="Провидица колодцев {NAME}" />
+    <string id="fc_faith_wells_stars_realm_name" text="Колодцы Живой Воды · {REALM}" />
+    <string id="fc_faith_wells_stars_tenet" text="Первый ковш набери для того, кто придёт следом." />
+    <string id="fc_faith_wells_stars_description" text="Семь звёзд оставили отражения в колодцах пустыни. Люди и зверолюди сухих земель отмечают каждый колодец своей звездой. Вместе метки складываются в карту, по которой караван найдёт путь даже в песчаной буре. В новолуние провидцы льют семь капель на камни и оставляют полную чашу для путника." />
+    <string id="fc_faith_wells_stars_pray_lukewarm_1" text="Полная чаша для путника. Уж это я запомню." />
+    <string id="fc_faith_wells_stars_pray_lukewarm_2" text="В колодце вижу только одну звезду. Остальных подождём?" />
+    <string id="fc_faith_wells_stars_pray_practising_1" text="Семь Огней, сберегите метки, когда ветер заметёт наши следы." />
+    <string id="fc_faith_wells_stars_pray_practising_2" text="Пусть у следующего путника хватит сил набрать воду, когда он найдёт колодец." />
+    <string id="fc_faith_wells_stars_pray_devout_1" text="Эшора, удержи пещеру запертой. Мы не отдадим джинну ни капли из чаши путника." />
+    <string id="fc_faith_wells_stars_pray_devout_2" text="Первая чаша для того, кто идёт за нами. Пусть семь отражений покажут ему дорогу." />
+    <string id="fc_faith_thunder_root_name" text="Камень и Гром" />
+    <string id="fc_faith_thunder_root_clergy" text="хранитель рун" />
+    <string id="fc_faith_thunder_root_place" text="Палата Камня Клятв" />
+    <string id="fc_faith_thunder_root_place_minor" text="Рунный очаг" />
+    <string id="fc_faith_thunder_root_place_holy" text="Чертог Камня и Грома" />
+    <string id="fc_faith_thunder_root_priest_name" text="Хранитель рун {NAME}" />
+    <string id="fc_faith_thunder_root_priest_name_female" text="Хранительница рун {NAME}" />
+    <string id="fc_faith_thunder_root_realm_name" text="Громовые чертоги · {REALM}" />
+    <string id="fc_faith_thunder_root_description" text="Гром научил гору первой руне. Гномы говорят, что она прозвучала как удар молота по камню. Память об умерших они высекают на столпах крепостей, а люди-речники режут те же руны на причальных сваях. Водар, владыка рек, уносит имена, высеченные без свидетелей." />
+    <string id="fc_faith_thunder_root_pray_lukewarm_1" text="Я вырежу руну, если напомнишь, откуда начать черту." />
+    <string id="fc_faith_thunder_root_pray_lukewarm_2" text="Оставь метку на свае. Река опять поднимается." />
+    <string id="fc_faith_thunder_root_pray_practising_1" text="Гром, дай нам верный удар. Камень, удержи высеченное имя." />
+    <string id="fc_faith_thunder_root_pray_practising_2" text="Водар, оставь это имя на свае. У него довольно свидетелей." />
+    <string id="fc_faith_thunder_root_pray_devout_1" text="Первый молот ударил прежде, чем у нас появились слова. Пусть этот камень сбережёт наши слова, когда умолкнут голоса." />
+    <string id="fc_faith_thunder_root_pray_devout_2" text="Мы высекаем имя и для крепости, и для реки. Пусть ни один народ не забудет другой." />
+    <string id="fc_faith_north_name" text="Клятва Ледяных Парусов" />
+    <string id="fc_faith_north_clergy" text="хранитель вахты" />
+    <string id="fc_faith_north_place" text="Чертог Морской Вахты" />
+    <string id="fc_faith_north_place_minor" text="Алтарь Ледяного Паруса" />
+    <string id="fc_faith_north_place_holy" text="Чертог Полярного Пламени" />
+    <string id="fc_faith_north_priest_name" text="{NAME}, хранитель вахты" />
+    <string id="fc_faith_north_priest_name_female" text="{NAME}, хранительница вахты" />
+    <string id="fc_faith_north_realm_name" text="Ледяные Паруса · {REALM}" />
+    <string id="fc_faith_north_tenet" text="Никто не отпускает канат, пока за него держится товарищ." />
+    <string id="fc_faith_north_description" text="Команды северных орков и людей верят, что Небесный Отец высек огонь из первой зимней звезды. На переломе года они вешают над очагом обледенелый парус. Талую воду берегут до весеннего спуска корабля. Ею метят нос и клянутся довезти живых домой." />
+    <string id="fc_faith_north_pray_lukewarm_1" text="Подай мне канат, и я произнесу короткую клятву." />
+    <string id="fc_faith_north_pray_lukewarm_2" text="Подброшу дров в огонь. Это моя часть вахты." />
+    <string id="fc_faith_north_pray_practising_1" text="Полярное Пламя, сбереги уголёк для каждой команды, что этой ночью в море." />
+    <string id="fc_faith_north_pray_practising_2" text="Удержи наши руки на канате, пока последний не поднимется на борт." />
+    <string id="fc_faith_north_pray_devout_1" text="Небесный Отец, отметь наш нос первой талой водой и не дай живым сгинуть во льдах." />
+    <string id="fc_faith_north_pray_devout_2" text="Когда рог назовёт корабли, что пришли домой, пусть чертог вспомнит и те, что не вернулись." />
+    <string id="fc_faith_ember_vigil_name" text="Дозор Несгоревшей Короны" />
+    <string id="fc_faith_ember_vigil_clergy" text="хранитель угля" />
+    <string id="fc_faith_ember_vigil_description" text="У пустого престола Сыны Пламени берегут уголёк для Дарусоса. Они верят, что корона поднимется из огня, когда хранитель назовёт каждую обиду, причинённую её именем." />
+    <string id="fc_faith_standards_name" text="Легион Говорящих Штандартов" />
+    <string id="fc_faith_standards_clergy" text="знаменосец" />
+    <string id="fc_faith_standards_description" text="Преданный легион слышит приказы в дребезге орлиных штандартов. Перед походом воины зачитывают список погибшей когорты и отзываются на него собственными именами." />
+    <string id="fc_faith_hidden_well_name" text="Колодец Под Звёздами" />
+    <string id="fc_faith_hidden_well_clergy" text="провидец тайного колодца" />
+    <string id="fc_faith_hidden_well_description" text="Ученики Проповедника ищут под песком восьмую звезду. В видениях им является колодец, у которого мёртвые успевают указать ложную дорогу прежде, чем по ней пойдут живые." />
+    <string id="fc_faith_tent_stones_name" text="Семь Кочующих Камней" />
+    <string id="fc_faith_tent_stones_clergy" text="хранитель камней" />
+    <string id="fc_faith_tent_stones_description" text="Джавваль возят с собой камни из семи утраченных колодцев. На ночь их кладут у растяжек шатра. Снимаясь с места, кочевники ставят чашу там, где лежали камни." />
+    <string id="fc_faith_clean_fire_name" text="Белый Огонь Истины" />
+    <string id="fc_faith_clean_fire_clergy" text="жрец огня" />
+    <string id="fc_faith_clean_fire_description" text="Даршийские хранители клятв дают слово перед белым огнём. Считается, что он запоминает голос каждого, кто клялся, и повторяет ложь при следующем свидетеле." />
+    <string id="fc_faith_wolfs_way_name" text="Тропа Костяного Волка" />
+    <string id="fc_faith_wolfs_way_clergy" text="волчий призыватель" />
+    <string id="fc_faith_wolfs_way_description" text="Волчьи шкуры идут за белым волком, который, по их вере, ходит между живым лесом и костяными рощами. На развилке они оставляют первый зуб добычи и уходят той тропой, на которую раньше ляжет иней." />
+    <string id="fc_faith_hidden_groves_name" text="Сокрытые Корни" />
+    <string id="fc_faith_hidden_groves_clergy" text="тайный хранитель рощи" />
+    <string id="fc_faith_hidden_groves_description" text="Лесное Братство верит, что изгнанные корни проходят под всеми межевыми камнями. Братчики строят маленькие святилища под низкими ветвями, отворачивая вход от дорог и башен." />
+    <string id="fc_faith_black_wolf_name" text="Чёрный Волк Затмения" />
+    <string id="fc_faith_black_wolf_clergy" text="шаман затмения" />
+    <string id="fc_faith_black_wolf_description" text="Говорят, Чёрный Волк охотится на Звёздный Табун, когда меркнет свет. Карахузаиты бьют в бубны во время затмения, чтобы волк взял след врагов и пропустил их собственный." />
+    <string id="fc_faith_chosen_name" text="Отмеченные Падающей Звездой" />
+    <string id="fc_faith_chosen_clergy" text="меченый звездой" />
+    <string id="fc_faith_chosen_description" text="Избранные верят, что падающая звезда перед угасанием называет чьё-то имя. Они ищут её знак на новорождённых жеребятах и отдают таких коней всадникам, которым предстоит исполнить опасную клятву." />
+    <string id="fc_faith_burning_wood_name" text="Круг Угольных Семян" />
+    <string id="fc_faith_burning_wood_clergy" text="хранитель семенного огня" />
+    <string id="fc_faith_burning_wood_description" text="Ваккены всю зиму держат семена в тёплой золе. Они верят, что лес научился возрождаться от уголька, который так и не остыл. Новую рощу всегда высаживают вокруг последнего обгоревшего ствола." />
+    <string id="fc_faith_vodar_alone_name" text="Водар Затопленных Чертогов" />
+    <string id="fc_faith_vodar_alone_clergy" text="голос глубин" />
+    <string id="fc_faith_vodar_alone_description" text="Озёрные Щуки считают, что Водар хранит затонувшие уговоры в чертоге под рекой. Каждая доля, брошенная в течение, даёт ещё одного свидетеля имени дарителя." />
+    <string id="fc_faith_shield_oath_name" text="Клятва Несломленных Щитов" />
+    <string id="fc_faith_shield_oath_clergy" text="хранитель щитовой клятвы" />
+    <string id="fc_faith_shield_oath_description" text="Первый щит раскололся в море, и его обломки передали следующей команде. Скольдербротва обновляет клятву на осколках старых щитов, и имена павших переходят к новым владельцам." />
+    <string id="fc_faith_site_town_B2_name" text="Коронный Корень Гланиса" />
+    <string id="fc_faith_site_town_B2_relic" text="Камень Короны Первой Рощи" />
+    <string id="fc_faith_site_town_B2_description" text="Живой корень разделяет коронный камень на склоне над Ллин-Тивалом. Хранители Гланиса говорят, что королева Гланис принесла здесь клятву. Когда камень треснул, слово удержало дерево. Пришедший дать клятву приносит семя для берега." />
+    <string id="fc_faith_site_town_B4_name" text="Роща Эха Алганы" />
+    <string id="fc_faith_site_town_B4_relic" text="Лиственное Покрывало Алганы" />
+    <string id="fc_faith_site_town_B4_description" text="Алгана пела об умерших над тёмной водой Тивала. Под старыми ветвями хранители и теперь повторяют имена на закате, чтобы живой лес донёс их до дальнего берега." />
+    <string id="fc_faith_site_town_EW4_name" text="Святилище Трёх Огней" />
+    <string id="fc_faith_site_town_EW4_relic" text="Орёл Трёх Огней" />
+    <string id="fc_faith_site_town_EW4_description" text="В Ортисии под одним орлом стоят имперская лампа, прибрежное знамя и чаша из пустыни. У трёх жречеств три истории о том, как орёл уцелел при пожаре города." />
+    <string id="fc_faith_site_town_S5_name" text="Рунный Каирн Тьяла" />
+    <string id="fc_faith_site_town_S5_relic" text="Камень Каирна Илтана" />
+    <string id="fc_faith_site_town_S5_description" text="К каирну под горой Илтана поднимаются три народа. Гномы читают руну грома, северные команды оставляют парусную нить, а степные паломники кладут костяную метку, чтобы Звёздный Табун нашёл перевал." />
+    <string id="fc_faith_site_town_ES4_name" text="Серебряный Стол Печати" />
+    <string id="fc_faith_site_town_ES4_relic" text="Табличка Серебряного Договора" />
+    <string id="fc_faith_site_town_ES4_description" text="На скале над рудниками южные жрецы греют серебряную табличку над лампами предков. Паломники клянутся здесь исполнить договор даже после смерти того, с кем его заключили." />
+    <string id="fc_faith_site_town_S3_name" text="Громовой Дуб Омора" />
+    <string id="fc_faith_site_town_S3_relic" text="Рунное Сердце Дуба" />
+    <string id="fc_faith_site_town_S3_description" text="Под обгорелым дубом Омора камнерезы хранят первую руну. Когда река разливается, они читают её вслух, чтобы вода не смыла имена с причальных свай." />
+    <string id="fc_faith_site_town_EN2_name" text="Первая Каменная Книга" />
+    <string id="fc_faith_site_town_EN2_relic" text="Печать Божественного Указа" />
+    <string id="fc_faith_site_town_EN2_description" text="Хранители Диатмы высекают новую строку в книге, когда семья исполняет давнюю клятву. Даже самому незнатному имени отводят отдельную строку." />
+    <string id="fc_faith_site_town_EN3_name" text="Зеркальный Берег Санеопы" />
+    <string id="fc_faith_site_town_EN3_relic" text="Зеркало Озёрных Свидетелей" />
+    <string id="fc_faith_site_town_EN3_description" text="Имперские жрецы приносят к озеру лампу. Хранители Первокорней приносят семя. Говорят, в безветренную ночь оба дара отбрасывают одно отражение." />
+    <string id="fc_faith_site_town_ES2_name" text="Солнечные Врата Вострума" />
+    <string id="fc_faith_site_town_ES2_relic" text="Кольцо Аркакоса" />
+    <string id="fc_faith_site_town_ES2_description" text="На рассвете из врат старого бога-царя блестит кольцо кованого золота. Хранители ламп говорят, что его тень всё ещё обводит любую клятву, данную на пороге." />
+    <string id="fc_faith_site_town_EW5_name" text="Суд Камня-Свидетеля" />
+    <string id="fc_faith_site_town_EW5_relic" text="Чёрный Камень Приговоров" />
+    <string id="fc_faith_site_town_EW5_description" text="Кто клянётся у камня Зеоники, должен назвать живого свидетеля. Гарнизонные жрецы говорят, что первый тиран, попытавшийся поклясться мёртвыми, услышал в камне собственный приговор." />
+    <string id="fc_faith_site_town_V3_name" text="Двор Рассвета Правенда" />
+    <string id="fc_faith_site_town_V3_relic" text="Уздечка Кобылицы Рассвета" />
+    <string id="fc_faith_site_town_V3_description" text="Под знаменем Кобылицы висит серебряный повод. Всадники, направляющиеся к незнакомому берегу, проходят под ним перед выездом из города." />
+    <string id="fc_faith_site_town_A8_name" text="Колодец Семи Огней Эшоры" />
+    <string id="fc_faith_site_town_A8_relic" text="Водяная Звезда Эшоры" />
+    <string id="fc_faith_site_town_A8_description" text="Эшора заточила джинна в пещерах над колодцем. Путники оставляют чашу у входа и ждут семи отражений, прежде чем набрать воду для себя." />
+    <string id="fc_faith_site_town_K1_name" text="Каирн Первых Следов" />
+    <string id="fc_faith_site_town_K1_relic" text="Седло Ночной Дороги Илтана" />
+    <string id="fc_faith_site_town_K1_description" text="Паломники из Балтаханда говорят, что здесь нашли первые следы Звёздного Табуна. Всадник оставляет у каирна костяную метку и берёт с собой ещё одну для того, кто собьётся с дороги." />
+    <string id="fc_faith_site_town_N3_name" text="Чертог Полярной Вахты" />
+    <string id="fc_faith_site_town_N3_relic" text="Рог Первой Оттепели" />
+    <string id="fc_faith_site_town_N3_description" text="В Трондерлаге старые команды вешают обледенелый парус над зимним огнём. В первую оттепель звучит рог. Он даёт по одному гласу за каждый корабль, вернувшийся домой." />
+    <string id="fc_faith_site_town_V6_name" text="Очаг Трёх Горнов" />
+    <string id="fc_faith_site_town_V6_relic" text="Клещи Первого Собрания" />
+    <string id="fc_faith_site_town_V6_description" text="Хранители Галенда кладут чёрные железные клещи в общий очаг. Ни один дом не вправе их унести. Каждое собрание начинается с клятвы, которую произносят при трёх открытых дверях." />
+  </strings>
+</base>

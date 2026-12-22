@@ -1,0 +1,778 @@
+<?xml version='1.0' encoding='utf-8'?>
+<NPCCharacters>
+  <NPCCharacter id="fc_invasion_ash_thrall" race="fc_amber_demon" culture="Culture.aserai" name="{=fc_invasion_ash_thrall}Ash Thrall" occupation="Bandit" default_group="Infantry" level="11">
+    <face>
+      <face_key_template value="BodyProperty.fighter_aserai" />
+    </face>
+    <skills>
+      <skill id="OneHanded" value="45" />
+      <skill id="Athletics" value="50" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.fc_invasion_ash_pike" />
+      <upgrade_target id="NPCCharacter.fc_invasion_ash_archer" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.peasant_hatchet_1_t1" />
+        <equipment slot="Body" id="Item.heavy_gambeson_armor_plain" />
+        <equipment slot="Leg" id="Item.rough_tied_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="fc_invasion_ash_pike" race="fc_amber_demon" culture="Culture.aserai" name="{=fc_invasion_ash_pike}Cinder Spear" occupation="Bandit" default_group="Infantry" level="16">
+    <face>
+      <face_key_template value="BodyProperty.fighter_aserai" />
+    </face>
+    <skills>
+      <skill id="Polearm" value="80" />
+      <skill id="OneHanded" value="65" />
+      <skill id="Athletics" value="65" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.fc_invasion_ash_guard" />
+      <upgrade_target id="NPCCharacter.fc_invasion_ash_cleaver" />
+      <upgrade_target id="NPCCharacter.fc_invasion_ash_acolyte" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.northern_spear_2_t3" />
+        <equipment slot="Item1" id="Item.leather_bound_kite_shield" />
+        <equipment slot="Item2" id="Item.sturgia_axe_2_t2" />
+        <equipment slot="Body" id="Item.northern_leather_vest" />
+        <equipment slot="Leg" id="Item.battania_leather_boots" />
+        <equipment slot="Gloves" id="Item.highland_gloves" />
+        <equipment slot="Cape" id="Item.scarf" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="fc_invasion_ash_archer" race="fc_amber_demon" culture="Culture.aserai" name="{=fc_invasion_ash_archer}Cinder Archer" occupation="Bandit" default_group="Ranged" level="16" is_female="true">
+    <face>
+      <face_key_template value="BodyProperty.fighter_aserai" />
+    </face>
+    <skills>
+      <skill id="Bow" value="85" />
+      <skill id="OneHanded" value="55" />
+      <skill id="Athletics" value="70" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.fc_invasion_ash_sentry" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.highland_ranger_bow" />
+        <equipment slot="Item1" id="Item.barbed_arrows" />
+        <equipment slot="Item2" id="Item.battania_sword_1_t2" />
+        <equipment slot="Body" id="Item.highland_cloth" />
+        <equipment slot="Leg" id="Item.battania_leather_boots" />
+        <equipment slot="Gloves" id="Item.highland_gloves" />
+        <equipment slot="Cape" id="Item.hood" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="fc_invasion_ash_guard" race="fc_amber_demon" culture="Culture.aserai" name="{=fc_invasion_ash_guard}Breach Shield" occupation="Bandit" default_group="Infantry" level="21">
+    <face>
+      <face_key_template value="BodyProperty.fighter_aserai" />
+    </face>
+    <skills>
+      <skill id="Polearm" value="105" />
+      <skill id="OneHanded" value="95" />
+      <skill id="Athletics" value="85" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.fc_invasion_ash_warder" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.northern_spear_2_t3" />
+        <equipment slot="Item1" id="Item.reinforced_horsemans_kite_shield" />
+        <equipment slot="Item2" id="Item.sturgia_axe_3_t3" />
+        <equipment slot="Body" id="Item.sturgian_chainmale_shortsleeve" />
+        <equipment slot="Leg" id="Item.highland_boots" />
+        <equipment slot="Gloves" id="Item.highland_gloves" />
+        <equipment slot="Cape" id="Item.scarf" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="fc_invasion_ash_cleaver" race="fc_amber_demon" culture="Culture.aserai" name="{=fc_invasion_ash_cleaver}Scarblade" occupation="Bandit" default_group="Infantry" level="21">
+    <face>
+      <face_key_template value="BodyProperty.fighter_aserai" />
+    </face>
+    <skills>
+      <skill id="TwoHanded" value="115" />
+      <skill id="Athletics" value="105" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.fc_invasion_ash_executioner" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.battania_2hsword_2_t3" />
+        <equipment slot="Body" id="Item.double_belted_leather_armor" />
+        <equipment slot="Leg" id="Item.highland_boots" />
+        <equipment slot="Cape" id="Item.scarf" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="fc_invasion_ash_sentry" race="fc_amber_demon" culture="Culture.aserai" name="{=fc_invasion_ash_sentry}Rift Watcher" occupation="Bandit" default_group="Ranged" level="21" is_female="true">
+    <face>
+      <face_key_template value="BodyProperty.fighter_aserai" />
+    </face>
+    <skills>
+      <skill id="Bow" value="115" />
+      <skill id="OneHanded" value="65" />
+      <skill id="Athletics" value="90" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.fc_invasion_ash_marksman" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.lowland_longbow" />
+        <equipment slot="Item1" id="Item.barbed_arrows" />
+        <equipment slot="Item2" id="Item.battania_sword_2_t3" />
+        <equipment slot="Body" id="Item.ranger_mail" />
+        <equipment slot="Leg" id="Item.battania_leather_boots" />
+        <equipment slot="Gloves" id="Item.highland_gloves" />
+        <equipment slot="Cape" id="Item.hood" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="fc_invasion_ash_warder" race="fc_amber_demon" culture="Culture.aserai" name="{=fc_invasion_ash_warder}Ashen Warder" occupation="Bandit" default_group="Infantry" level="26">
+    <face>
+      <face_key_template value="BodyProperty.fighter_aserai" />
+    </face>
+    <skills>
+      <skill id="Polearm" value="145" />
+      <skill id="OneHanded" value="120" />
+      <skill id="Athletics" value="100" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.fc_invasion_ash_marshal" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.northern_spear_2_t3" />
+        <equipment slot="Item1" id="Item.reinforced_horsemans_kite_shield" />
+        <equipment slot="Item2" id="Item.sturgia_axe_3_t3" />
+        <equipment slot="Body" id="Item.battanian_chainmail_armor_b" />
+        <equipment slot="Leg" id="Item.highland_boots" />
+        <equipment slot="Gloves" id="Item.highland_gloves" />
+        <equipment slot="Cape" id="Item.scarf" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="fc_invasion_ash_executioner" race="fc_amber_demon" culture="Culture.aserai" name="{=fc_invasion_ash_executioner}Rift Executioner" occupation="Bandit" default_group="Infantry" level="26">
+    <face>
+      <face_key_template value="BodyProperty.fighter_aserai" />
+    </face>
+    <skills>
+      <skill id="TwoHanded" value="150" />
+      <skill id="Athletics" value="125" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.fc_invasion_ash_marshal" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.battania_2hsword_4_t4" />
+        <equipment slot="Body" id="Item.battanian_scale_armor_b" />
+        <equipment slot="Leg" id="Item.highland_boots" />
+        <equipment slot="Cape" id="Item.scarf" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="fc_invasion_ash_marksman" race="fc_amber_demon" culture="Culture.aserai" name="{=fc_invasion_ash_marksman}Black Ember" occupation="Bandit" default_group="Ranged" level="26" is_female="true">
+    <face>
+      <face_key_template value="BodyProperty.fighter_aserai" />
+    </face>
+    <skills>
+      <skill id="Bow" value="150" />
+      <skill id="OneHanded" value="85" />
+      <skill id="Athletics" value="105" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.woodland_longbow" />
+        <equipment slot="Item1" id="Item.bodkin_arrows_a" />
+        <equipment slot="Item2" id="Item.battania_sword_4_t4" />
+        <equipment slot="Body" id="Item.ranger_mail" />
+        <equipment slot="Leg" id="Item.battania_leather_boots" />
+        <equipment slot="Gloves" id="Item.highland_gloves" />
+        <equipment slot="Cape" id="Item.hood" />
+        <equipment slot="Item3" id="Item.bodkin_arrows_a" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="fc_invasion_ash_marshal" race="fc_amber_demon" culture="Culture.aserai" name="{=fc_invasion_ash_marshal}Ash Marshal" occupation="Bandit" default_group="Infantry" level="31">
+    <face>
+      <face_key_template value="BodyProperty.fighter_aserai" />
+    </face>
+    <skills>
+      <skill id="OneHanded" value="170" />
+      <skill id="Polearm" value="145" />
+      <skill id="Athletics" value="110" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.battania_sword_5_t5" />
+        <equipment slot="Item1" id="Item.reinforced_horsemans_kite_shield" />
+        <equipment slot="Item2" id="Item.northern_spear_2_t3" />
+        <equipment slot="Body" id="Item.battanian_scale_armor_b" />
+        <equipment slot="Leg" id="Item.battania_warlord_boots" />
+        <equipment slot="Cape" id="Item.scarf" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="fc_invasion_ash_acolyte" race="fc_amber_demon" culture="Culture.aserai" name="{=fc_invasion_ash_acolyte}Breach Acolyte" occupation="Bandit" default_group="Infantry" level="21">
+    <face>
+      <face_key_template value="BodyProperty.fighter_aserai" />
+    </face>
+    <skills>
+      <skill id="OneHanded" value="75" />
+      <skill id="Athletics" value="70" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.fc_invasion_ash_hexer" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.aserai_sword_2_t2" />
+        <equipment slot="Body" id="Item.heavy_gambeson_armor_plain" />
+        <equipment slot="Leg" id="Item.rough_tied_boots" />
+        <equipment slot="Cape" id="Item.scarf" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="fc_invasion_ash_hexer" race="fc_amber_demon" culture="Culture.aserai" name="{=fc_invasion_ash_hexer}Cinder Hexer" occupation="Bandit" default_group="Infantry" level="26">
+    <face>
+      <face_key_template value="BodyProperty.fighter_aserai" />
+    </face>
+    <skills>
+      <skill id="OneHanded" value="100" />
+      <skill id="Athletics" value="85" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.aserai_sword_3_t3" />
+        <equipment slot="Body" id="Item.double_belted_leather_armor" />
+        <equipment slot="Leg" id="Item.highland_boots" />
+        <equipment slot="Cape" id="Item.wrapped_scarf" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="fc_invasion_dead_husk" race="human" culture="Culture.sotor_skeleton" name="{=fc_invasion_dead_husk}Marrow Husk" occupation="Bandit" default_group="Infantry" level="11">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="OneHanded" value="50" />
+      <skill id="Athletics" value="65" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.fc_invasion_dead_pike" />
+      <upgrade_target id="NPCCharacter.fc_invasion_dead_archer" />
+      <upgrade_target id="NPCCharacter.fc_invasion_dead_blade" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.peasant_hatchet_1_t1" />
+        <equipment slot="Head" id="Item.sotor_skeleton_warrior_helmet_001" />
+        <equipment slot="Body" id="Item.sotor_skeleton_warrior_armor_003" />
+        <equipment slot="Gloves" id="Item.sotor_skeleton_warrior_bracers_001" />
+        <equipment slot="Leg" id="Item.sotor_skeleton_warrior_boots_007" />
+        <equipment slot="Cape" id="Item.sotor_skeleton_warrior_shoulder_001" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="fc_invasion_dead_pike" race="human" culture="Culture.sotor_skeleton" name="{=fc_invasion_dead_pike}Crypt Pike" occupation="Bandit" default_group="Infantry" level="16">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Polearm" value="80" />
+      <skill id="Athletics" value="70" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.fc_invasion_dead_shield" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.northern_spear_2_t3" />
+        <equipment slot="Head" id="Item.sotor_skeleton_warrior_helmet_001" />
+        <equipment slot="Body" id="Item.sotor_skeleton_warrior_armor_003" />
+        <equipment slot="Gloves" id="Item.sotor_skeleton_warrior_bracers_001" />
+        <equipment slot="Leg" id="Item.sotor_skeleton_warrior_boots_007" />
+        <equipment slot="Cape" id="Item.sotor_skeleton_warrior_shoulder_001" />
+        <equipment slot="Item1" id="Item.leather_bound_kite_shield" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="fc_invasion_dead_archer" race="human" culture="Culture.sotor_skeleton" name="{=fc_invasion_dead_archer}Pale Bowman" occupation="Bandit" default_group="Ranged" level="16">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Bow" value="80" />
+      <skill id="OneHanded" value="50" />
+      <skill id="Athletics" value="65" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.fc_invasion_dead_marksman" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.lowland_longbow" />
+        <equipment slot="Head" id="Item.sotor_skeleton_warrior_helmet_001" />
+        <equipment slot="Body" id="Item.sotor_skeleton_warrior_armor_003" />
+        <equipment slot="Gloves" id="Item.sotor_skeleton_warrior_bracers_001" />
+        <equipment slot="Leg" id="Item.sotor_skeleton_warrior_boots_007" />
+        <equipment slot="Cape" id="Item.sotor_skeleton_warrior_shoulder_001" />
+        <equipment slot="Item1" id="Item.barbed_arrows" />
+        <equipment slot="Item2" id="Item.sturgia_axe_2_t2" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="fc_invasion_dead_blade" race="human" culture="Culture.sotor_skeleton" name="{=fc_invasion_dead_blade}Tomb Blade" occupation="Bandit" default_group="Infantry" level="16">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="TwoHanded" value="90" />
+      <skill id="Athletics" value="85" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.fc_invasion_dead_reaver" />
+      <upgrade_target id="NPCCharacter.fc_invasion_dead_scribe" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.battania_2hsword_2_t3" />
+        <equipment slot="Head" id="Item.sotor_skeleton_warrior_helmet_001" />
+        <equipment slot="Body" id="Item.sotor_skeleton_warrior_armor_003" />
+        <equipment slot="Gloves" id="Item.sotor_skeleton_warrior_bracers_001" />
+        <equipment slot="Leg" id="Item.sotor_skeleton_warrior_boots_007" />
+        <equipment slot="Cape" id="Item.sotor_skeleton_warrior_shoulder_001" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="fc_invasion_dead_shield" race="human" culture="Culture.sotor_skeleton" name="{=fc_invasion_dead_shield}Grave Shield" occupation="Bandit" default_group="Infantry" level="21">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Polearm" value="115" />
+      <skill id="OneHanded" value="90" />
+      <skill id="Athletics" value="80" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.fc_invasion_dead_ward" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.northern_spear_2_t3" />
+        <equipment slot="Head" id="Item.sotor_skeleton_warrior_helmet_001" />
+        <equipment slot="Body" id="Item.sotor_skeleton_warrior_armor_003" />
+        <equipment slot="Gloves" id="Item.sotor_skeleton_warrior_bracers_001" />
+        <equipment slot="Leg" id="Item.sotor_skeleton_warrior_boots_007" />
+        <equipment slot="Cape" id="Item.sotor_skeleton_warrior_shoulder_001" />
+        <equipment slot="Item1" id="Item.reinforced_horsemans_kite_shield" />
+        <equipment slot="Item2" id="Item.sturgia_axe_3_t3" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="fc_invasion_dead_marksman" race="human" culture="Culture.sotor_skeleton" name="{=fc_invasion_dead_marksman}Barrow Marksman" occupation="Bandit" default_group="Ranged" level="21">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Bow" value="115" />
+      <skill id="OneHanded" value="70" />
+      <skill id="Athletics" value="85" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.fc_invasion_dead_watcher" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.lowland_longbow" />
+        <equipment slot="Head" id="Item.sotor_skeleton_warrior_helmet_001" />
+        <equipment slot="Body" id="Item.sotor_skeleton_warrior_armor_003" />
+        <equipment slot="Gloves" id="Item.sotor_skeleton_warrior_bracers_001" />
+        <equipment slot="Leg" id="Item.sotor_skeleton_warrior_boots_007" />
+        <equipment slot="Cape" id="Item.sotor_skeleton_warrior_shoulder_001" />
+        <equipment slot="Item1" id="Item.bodkin_arrows_a" />
+        <equipment slot="Item2" id="Item.battania_sword_4_t4" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="fc_invasion_dead_reaver" race="human" culture="Culture.sotor_skeleton" name="{=fc_invasion_dead_reaver}Oathless Reaver" occupation="Bandit" default_group="Infantry" level="21">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="TwoHanded" value="120" />
+      <skill id="Athletics" value="95" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.fc_invasion_dead_headsman" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.battania_2hsword_4_t4" />
+        <equipment slot="Head" id="Item.sotor_skeleton_warrior_helmet_001" />
+        <equipment slot="Body" id="Item.sotor_skeleton_warrior_armor_003" />
+        <equipment slot="Gloves" id="Item.sotor_skeleton_warrior_bracers_001" />
+        <equipment slot="Leg" id="Item.sotor_skeleton_warrior_boots_007" />
+        <equipment slot="Cape" id="Item.sotor_skeleton_warrior_shoulder_001" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="fc_invasion_dead_scribe" race="human" culture="Culture.sotor_skeleton" name="{=fc_invasion_dead_scribe}Scribe of the Last Bell" occupation="Bandit" default_group="Infantry" level="21">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="OneHanded" value="75" />
+      <skill id="Athletics" value="80" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.fc_invasion_dead_bone_reader" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.sturgia_axe_3_t3" />
+        <equipment slot="Head" id="Item.sotor_skeleton_warrior_helmet_001" />
+        <equipment slot="Body" id="Item.sotor_skeleton_warrior_armor_003" />
+        <equipment slot="Gloves" id="Item.sotor_skeleton_warrior_bracers_001" />
+        <equipment slot="Leg" id="Item.sotor_skeleton_warrior_boots_007" />
+        <equipment slot="Cape" id="Item.sotor_skeleton_warrior_shoulder_001" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="fc_invasion_dead_ward" race="human" culture="Culture.sotor_skeleton" name="{=fc_invasion_dead_ward}Sepulchral Ward" occupation="Bandit" default_group="Infantry" level="26">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Polearm" value="145" />
+      <skill id="OneHanded" value="120" />
+      <skill id="Athletics" value="95" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.fc_invasion_dead_seneschal" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.northern_spear_2_t3" />
+        <equipment slot="Head" id="Item.sotor_skeleton_warrior_helmet_001" />
+        <equipment slot="Body" id="Item.sotor_skeleton_warrior_armor_003" />
+        <equipment slot="Gloves" id="Item.sotor_skeleton_warrior_bracers_001" />
+        <equipment slot="Leg" id="Item.sotor_skeleton_warrior_boots_007" />
+        <equipment slot="Cape" id="Item.sotor_skeleton_warrior_shoulder_001" />
+        <equipment slot="Item1" id="Item.reinforced_horsemans_kite_shield" />
+        <equipment slot="Item2" id="Item.battania_sword_4_t4" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="fc_invasion_dead_watcher" race="human" culture="Culture.sotor_skeleton" name="{=fc_invasion_dead_watcher}Silent Watcher" occupation="Bandit" default_group="Ranged" level="26">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Bow" value="147" />
+      <skill id="OneHanded" value="85" />
+      <skill id="Athletics" value="105" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.woodland_longbow" />
+        <equipment slot="Head" id="Item.sotor_skeleton_warrior_helmet_001" />
+        <equipment slot="Body" id="Item.sotor_skeleton_warrior_armor_003" />
+        <equipment slot="Gloves" id="Item.sotor_skeleton_warrior_bracers_001" />
+        <equipment slot="Leg" id="Item.sotor_skeleton_warrior_boots_007" />
+        <equipment slot="Cape" id="Item.sotor_skeleton_warrior_shoulder_001" />
+        <equipment slot="Item1" id="Item.bodkin_arrows_a" />
+        <equipment slot="Item2" id="Item.battania_sword_4_t4" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="fc_invasion_dead_headsman" race="human" culture="Culture.sotor_skeleton" name="{=fc_invasion_dead_headsman}Crypt Headsman" occupation="Bandit" default_group="Infantry" level="26">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="TwoHanded" value="153" />
+      <skill id="Athletics" value="115" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.fc_invasion_dead_seneschal" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.battania_2hsword_4_t4" />
+        <equipment slot="Head" id="Item.sotor_skeleton_warrior_helmet_001" />
+        <equipment slot="Body" id="Item.sotor_skeleton_warrior_armor_003" />
+        <equipment slot="Gloves" id="Item.sotor_skeleton_warrior_bracers_001" />
+        <equipment slot="Leg" id="Item.sotor_skeleton_warrior_boots_007" />
+        <equipment slot="Cape" id="Item.sotor_skeleton_warrior_shoulder_001" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="fc_invasion_dead_bone_reader" race="human" culture="Culture.sotor_skeleton" name="{=fc_invasion_dead_bone_reader}Bone Reader" occupation="Bandit" default_group="Infantry" level="26">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="OneHanded" value="100" />
+      <skill id="Athletics" value="90" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.sturgia_axe_3_t3" />
+        <equipment slot="Head" id="Item.sotor_skeleton_warrior_helmet_001" />
+        <equipment slot="Body" id="Item.sotor_skeleton_warrior_armor_003" />
+        <equipment slot="Gloves" id="Item.sotor_skeleton_warrior_bracers_001" />
+        <equipment slot="Leg" id="Item.sotor_skeleton_warrior_boots_007" />
+        <equipment slot="Cape" id="Item.sotor_skeleton_warrior_shoulder_001" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="fc_invasion_dead_seneschal" race="human" culture="Culture.sotor_skeleton" name="{=fc_invasion_dead_seneschal}Keeper of the Last Bell" occupation="Bandit" default_group="Infantry" level="31">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="OneHanded" value="175" />
+      <skill id="Athletics" value="125" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.battania_sword_5_t5" />
+        <equipment slot="Head" id="Item.sotor_skeleton_warrior_helmet_001" />
+        <equipment slot="Body" id="Item.sotor_skeleton_warrior_armor_003" />
+        <equipment slot="Gloves" id="Item.sotor_skeleton_warrior_bracers_001" />
+        <equipment slot="Leg" id="Item.sotor_skeleton_warrior_boots_007" />
+        <equipment slot="Cape" id="Item.sotor_skeleton_warrior_shoulder_001" />
+        <equipment slot="Item1" id="Item.reinforced_horsemans_kite_shield" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="fc_warmage_aserai" race="human" culture="Culture.aserai" name="{=fc_warmage_aserai}Ember Scholar" occupation="Soldier" default_group="Infantry" level="21">
+    <face>
+      <face_key_template value="BodyProperty.fighter_aserai" />
+    </face>
+    <skills>
+      <skill id="OneHanded" value="80" />
+      <skill id="Athletics" value="80" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.aserai_sword_2_t2" />
+        <equipment slot="Body" id="Item.heavy_gambeson_armor_plain" />
+        <equipment slot="Leg" id="Item.rough_tied_boots" />
+        <equipment slot="Cape" id="Item.scarf" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="fc_warmage_battania" race="elf" culture="Culture.battania" name="{=fc_warmage_battania}Grove Warden" occupation="Soldier" default_group="Infantry" level="21" is_female="true">
+    <face>
+      <hair_tags>
+        <hair_tag name="BraidedInBack" />
+        <hair_tag name="BraidedAboveEars" />
+        <hair_tag name="TiedLongOverShoulder" />
+        <hair_tag name="RestingOnShoulders" />
+        <hair_tag name="LongOvershoulder" />
+      </hair_tags>
+      <BodyProperties version="4" age="21.29" weight="0.24" build="0.37" key="00000002000000000160000000114151100771100000100021111101800101000050600305111101000000000000000000000000000000000000000000A00002" />
+      <BodyPropertiesMax version="4" age="40.57" weight="0.52" build="0.62" key="0008C8079E003A5CFF9FEEFFF98EEEFEF9FF8EF8EFF7FFFFFEEFEFEE97FCFD6D00F8B0030FEEEFEE000000000000000000000000000000000000000001F89105" />
+      <beard_tags>
+        <beard_tag name="Cleanshaven" />
+        <beard_tag name="MustacheAndPatch" />
+        <beard_tag name="MediumMustache" />
+        <beard_tag name="MediumMustache" />
+        <beard_tag name="WaxedMustache" />
+        <beard_tag name="WaxedMustache" />
+        <beard_tag name="DroopyMustache" />
+        <beard_tag name="DroopyMustache" />
+        <beard_tag name="Sideburns" />
+        <beard_tag name="MediumDutch" />
+        <beard_tag name="Stubble" />
+        <beard_tag name="LampshedeMustache" />
+        <beard_tag name="LampshedeMustache" />
+        <beard_tag name="ChevronMustache" />
+        <beard_tag name="WalrusMustache" />
+        <beard_tag name="WaxedMustache" />
+      </beard_tags>
+      <tattoo_tags>
+        <tattoo_tag name="Cleanface" />
+        <tattoo_tag name="Scar2" />
+        <tattoo_tag name="Cleanface" />
+        <tattoo_tag name="Scar4" />
+        <tattoo_tag name="Scar5" />
+        <tattoo_tag name="Scar7" />
+        <tattoo_tag name="Scar10" />
+        <tattoo_tag name="Scar11" />
+        <tattoo_tag name="Cleanface" />
+        <tattoo_tag name="Cleanface" />
+        <tattoo_tag name="Cleanface" />
+        <tattoo_tag name="Cleanface" />
+        <tattoo_tag name="Scar15" />
+        <tattoo_tag name="Scar15" />
+        <tattoo_tag name="Scar15" />
+      </tattoo_tags>
+    </face>
+    <skills>
+      <skill id="OneHanded" value="80" />
+      <skill id="Athletics" value="80" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.battania_sword_2_t3" />
+        <equipment slot="Body" id="Item.battania_woodland_outfit" />
+        <equipment slot="Leg" id="Item.rough_tied_boots" />
+        <equipment slot="Cape" id="Item.scarf" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="fc_warmage_empire" race="human" culture="Culture.empire" name="{=fc_warmage_empire}Lantern Adept" occupation="Soldier" default_group="Infantry" level="21">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="OneHanded" value="80" />
+      <skill id="Athletics" value="80" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.empire_sword_2_t3" />
+        <equipment slot="Body" id="Item.double_belted_leather_armor" />
+        <equipment slot="Leg" id="Item.rough_tied_boots" />
+        <equipment slot="Cape" id="Item.scarf" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="fc_warmage_khuzait" race="human" culture="Culture.khuzait" name="{=fc_warmage_khuzait}Sky Reader" occupation="Soldier" default_group="Infantry" level="21" is_female="true">
+    <face>
+      <face_key_template value="BodyProperty.fighter_khuzait" />
+    </face>
+    <skills>
+      <skill id="OneHanded" value="80" />
+      <skill id="Athletics" value="80" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.khuzait_sword_1_t2" />
+        <equipment slot="Body" id="Item.heavy_gambeson_armor_plain" />
+        <equipment slot="Leg" id="Item.rough_tied_boots" />
+        <equipment slot="Cape" id="Item.scarf" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="fc_warmage_nord" race="fc_northern_orc" culture="Culture.nord" name="{=fc_warmage_nord}Gale Speaker" occupation="Soldier" default_group="Infantry" level="21">
+    <face>
+      <face_key_template value="BodyProperty.fighter_nord" />
+    </face>
+    <skills>
+      <skill id="OneHanded" value="80" />
+      <skill id="Athletics" value="80" />
+    </skills>
+    <Traits>
+      <Trait id="NavalSoldier" value="1" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.sturgia_axe_2_t2" />
+        <equipment slot="Body" id="Item.northern_leather_vest" />
+        <equipment slot="Leg" id="Item.rough_tied_boots" />
+        <equipment slot="Cape" id="Item.scarf" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="fc_warmage_sturgia" race="dwarf" culture="Culture.sturgia" name="{=fc_warmage_sturgia}Iron Rune Keeper" occupation="Soldier" default_group="Infantry" level="21" is_female="true">
+    <face>
+      <face_key_template value="BodyProperty.fighter_sturgia" />
+    </face>
+    <skills>
+      <skill id="OneHanded" value="80" />
+      <skill id="Athletics" value="80" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.sturgia_axe_2_t2" />
+        <equipment slot="Body" id="Item.double_belted_leather_armor" />
+        <equipment slot="Leg" id="Item.rough_tied_boots" />
+        <equipment slot="Cape" id="Item.scarf" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="fc_warmage_vlandia" race="human" culture="Culture.vlandia" name="{=fc_warmage_vlandia}Field Warden" occupation="Soldier" default_group="Infantry" level="21" is_female="true">
+    <face>
+      <face_key_template value="BodyProperty.fighter_vlandia" />
+    </face>
+    <skills>
+      <skill id="OneHanded" value="80" />
+      <skill id="Athletics" value="80" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.battania_sword_2_t3" />
+        <equipment slot="Body" id="Item.heavy_gambeson_armor_plain" />
+        <equipment slot="Leg" id="Item.rough_tied_boots" />
+        <equipment slot="Cape" id="Item.scarf" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="fc_invasion_lord_zarek" race="fc_amber_demon" culture="Culture.aserai" name="{=fc_invasion_lord_zarek}Zarek of the Broken Seal" occupation="Lord" default_group="Infantry" level="31" is_template="true" age="38">
+    <face>
+      <face_key_template value="BodyProperty.fighter_aserai" />
+    </face>
+    <skills>
+      <skill id="OneHanded" value="130" />
+      <skill id="Athletics" value="95" />
+      <skill id="Leadership" value="145" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.battania_sword_5_t5" />
+        <equipment slot="Item1" id="Item.reinforced_horsemans_kite_shield" />
+        <equipment slot="Item2" id="Item.northern_spear_2_t3" />
+        <equipment slot="Body" id="Item.battanian_scale_armor_b" />
+        <equipment slot="Leg" id="Item.battania_warlord_boots" />
+        <equipment slot="Cape" id="Item.scarf" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.battanian_scale_armor_b" />
+        <equipment slot="Leg" id="Item.battania_warlord_boots" />
+        <equipment slot="Cape" id="Item.scarf" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="fc_invasion_lord_maresh" race="human" culture="Culture.empire" name="{=fc_invasion_lord_maresh}Maresh of the Last Bell" occupation="Lord" default_group="Infantry" level="31" is_template="true" age="38">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="OneHanded" value="130" />
+      <skill id="Athletics" value="105" />
+      <skill id="Leadership" value="135" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.battania_sword_5_t5" />
+        <equipment slot="Head" id="Item.sotor_skeleton_warrior_helmet_001" />
+        <equipment slot="Body" id="Item.sotor_skeleton_warrior_armor_003" />
+        <equipment slot="Gloves" id="Item.sotor_skeleton_warrior_bracers_001" />
+        <equipment slot="Leg" id="Item.sotor_skeleton_warrior_boots_007" />
+        <equipment slot="Cape" id="Item.sotor_skeleton_warrior_shoulder_001" />
+        <equipment slot="Item1" id="Item.reinforced_horsemans_kite_shield" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sotor_skeleton_warrior_armor_003" />
+        <equipment slot="Gloves" id="Item.sotor_skeleton_warrior_bracers_001" />
+        <equipment slot="Leg" id="Item.sotor_skeleton_warrior_boots_007" />
+        <equipment slot="Cape" id="Item.sotor_skeleton_warrior_shoulder_001" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+</NPCCharacters>

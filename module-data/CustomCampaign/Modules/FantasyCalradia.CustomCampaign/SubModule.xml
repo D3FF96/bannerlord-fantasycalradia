@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Module>
+  <Name value="Fantasy Calradia - The Open Roads" />
+  <Id value="FantasyCalradia.CustomCampaign" />
+  <Version value="v0.1.2" />
+  <SingleplayerModule value="true" />
+  <MultiplayerModule value="false" />
+  <DependedModules>
+    <DependedModule Id="Bannerlord.Harmony" />
+    <DependedModule Id="Native" />
+    <DependedModule Id="SandBoxCore" />
+    <DependedModule Id="Sandbox" />
+    <DependedModule Id="StoryMode" />
+    <DependedModule Id="NavalDLC" />
+    <DependedModule Id="New_Race" />
+    <DependedModule Id="WarSailsExpanded" />
+    <DependedModule Id="FantasyCalradiaRaces" />
+    <DependedModule Id="FantasyCalradiaGameplay" />
+  </DependedModules>
+  <DependedModuleMetadatas>
+    <DependedModuleMetadata id="Bannerlord.Harmony" order="LoadBeforeThis" />
+    <DependedModuleMetadata id="Native" order="LoadBeforeThis" />
+    <DependedModuleMetadata id="SandBoxCore" order="LoadBeforeThis" />
+    <DependedModuleMetadata id="Sandbox" order="LoadBeforeThis" />
+    <DependedModuleMetadata id="StoryMode" order="LoadBeforeThis" />
+    <DependedModuleMetadata id="NavalDLC" order="LoadBeforeThis" />
+    <DependedModuleMetadata id="New_Race" order="LoadBeforeThis" />
+    <DependedModuleMetadata id="WarSailsExpanded" order="LoadBeforeThis" />
+    <DependedModuleMetadata id="FantasyCalradiaRaces" order="LoadBeforeThis" />
+    <DependedModuleMetadata id="FantasyCalradiaGameplay" order="LoadBeforeThis" />
+  </DependedModuleMetadatas>
+  <SubModules>
+    <SubModule>
+      <Name value="FantasyCalradia.CustomCampaign" />
+      <DLLName value="FantasyCalradia.CustomCampaign.dll" />
+      <SubModuleClassType value="FantasyCalradia.CustomCampaign.SubModule" />
+      <Tags />
+    </SubModule>
+  </SubModules>
+  <Xmls>
+    <XmlNode>
+      <XmlName id="NPCCharacters" path="fc_open_roads_characters" />
+      <IncludedGameTypes>
+        <GameType value="CampaignStoryMode" />
+      </IncludedGameTypes>
+    </XmlNode>
+  </Xmls>
+</Module>

@@ -1,0 +1,157 @@
+{
+  "four": {
+    "name": ["The Four Banners of Dawn", "Четыре Знамени Рассвета"],
+    "clergy": ["banner keeper", "хранитель знамени"],
+    "place": ["Hall of Banners", "Палата знамён"],
+    "place_minor": ["Roadside Banner", "Знамя у дороги"],
+    "place_holy": ["Sanctuary of the Dawn Banners", "Святилище Знамён Рассвета"],
+    "priest_name": ["Banner Keeper {NAME}", "Хранитель знамени {NAME}"],
+    "priest_name_female": ["Banner Keeper {NAME}", "Хранительница знамени {NAME}"],
+    "realm_name": ["The Dawn Banners of {REALM}", "Знамёна Рассвета · {REALM}"],
+    "tenet": ["An oath shelters the weak and binds the strong.", "Клятва укрывает слабых и связывает сильных."],
+    "description": ["The Dawn Banners still the four winds. The Mare bears riders home, the Furrow protects grain, the Lantern guides sailors, and the Sworn guards promises. High elven houses of the coast weave the banners with silver thread. Knights and farmers tie plain wool to the same standards when they pledge a safe road, a fair harvest or a debt repaid.", "Четыре знамени усмиряют ветры. Кобылица ведёт всадников домой, Борозда бережёт зерно, Фонарь указывает путь морякам, а Хранитель Клятв следит за данным словом. Прибрежные дома высших эльфов вплетают в знамёна серебряную нить. Рыцари и земледельцы привязывают к тем же полотнищам простую шерсть, когда обещают безопасную дорогу, честную жатву или возврат долга."]
+  },
+  "three": {
+    "name": ["The Covenant of Three Forges", "Союз Трёх Горнов"],
+    "clergy": ["keeper of the forge", "хранитель горна"],
+    "place": ["Hall of the Three Forges", "Палата Трёх Горнов"],
+    "place_minor": ["Hearth Shrine", "Алтарь очага"],
+    "place_holy": ["Assembly of the First Forge", "Собрание Первого Горна"],
+    "priest_name": ["Keeper {NAME}", "Хранитель горна {NAME}"],
+    "priest_name_female": ["Keeper {NAME}", "Хранительница горна {NAME}"],
+    "realm_name": ["The Three Forges of {REALM}", "Три Горна · {REALM}"],
+    "description": ["The road, the household and the assembly each have a forge. The Sworn lends one spark to all three, so no lord can own the whole flame. A village swears with iron tongs on bare stone, and a traveller can ask for a night by the hearth in the name of any of the Three.", "У дороги, дома и общины есть по горну. Хранитель Клятв дал всем трём одну искру, и ни один владыка не может присвоить весь огонь. В деревнях клянутся, кладя железные клещи на голый камень. Путник может попроситься на ночлег у очага именем любого из Трёх."]
+  },
+  "heavens": {
+    "name": ["The Celestial Seal", "Небесная Печать"],
+    "clergy": ["seal priest", "жрец Печати"],
+    "place": ["Temple of the Seal", "Храм Печати"],
+    "place_minor": ["Lamp of Witness", "Светильник Свидетелей"],
+    "place_holy": ["Sanctuary of the Celestial Seal", "Святилище Небесной Печати"],
+    "priest_name": ["{NAME}, Keeper of the Seal at {TOWN}", "{NAME}, хранитель Печати в поселении {TOWN}"],
+    "priest_name_female": ["{NAME}, Keeper of the Seal at {TOWN}", "{NAME}, хранительница Печати в поселении {TOWN}"],
+    "realm_name": ["The Celestial Seal of {REALM}", "Небесная Печать · {REALM}"],
+    "profane_label": ["Take the relics to a temple of the Seal", "Перенести святыни в храм Печати"],
+    "profane_line": ["{BY} took the holy things of {SITE} at {TOWN} to a temple of the Seal. The priests struck the old marks from the silver.", "{BY} велел перенести святыни места «{SITE}» в поселении {TOWN} в храм Печати. Жрецы сбили с серебра прежние знаки."],
+    "profane_fallen": ["{BY} took the holy things {AGO}. Their old marks are gone, and the Seal is stamped in their place.", "{BY} унёс святыни {AGO}. На них стёрли прежние знаки и поставили Печать."],
+    "description": ["The gods set their Seal upon a night of falling stars. Each generation of the Empire renews it in a different way. Northern keepers set the dead in the stone registers, southern houses light lamps for the named ancestors, and western legions stamp their standards before a campaign. A broken oath leaves a crack in the Seal that only a deed can mend.", "Боги поставили Печать в ночь, когда с неба падали звёзды. Три державы Империи обновляют её по-своему. На севере имена умерших высекают в каменных книгах, на юге дома зажигают лампы для предков, на западе легионы ставят знак на штандартах перед походом. Нарушенная клятва оставляет трещину в Печати, и загладить её можно только делом."]
+  },
+  "old_ways": {
+    "name": ["The Covenant of the First Roots", "Завет Первокорней"],
+    "clergy": ["root keeper", "хранитель корней"],
+    "place": ["Grove of the Covenant", "Роща Завета"],
+    "place_minor": ["Root Shrine", "Святилище корней"],
+    "place_holy": ["Grove of the First Roots", "Роща Первокорней"],
+    "priest_name": ["Root Keeper {NAME}", "Хранитель корней {NAME}"],
+    "priest_name_female": ["Root Keeper {NAME}", "Хранительница корней {NAME}"],
+    "realm_name": ["The Root Groves of {REALM}", "Рощи Завета · {REALM}"],
+    "tenet": ["Give back to the grove what the grove has given you.", "Верни роще то, что роща дала тебе."],
+    "description": ["The forest remembers through its roots. When a bough breaks, the eldest trees pass its memory underground. At Glanys the wood elves carry seeds to the shore of Llyn Tywal and speak the names of the dead over them. Human foresters keep the covenant with the same words. A hunter owes the grove seed and shelter in return for its game.", "Лес хранит память в корнях. Когда ломается ветвь, старшие деревья передают память о ней под землёй. В Гланисе лесные эльфы приносят семена на берег Ллин-Тивала и произносят над ними имена умерших. Люди-лесники хранят завет теми же словами. За добычу охотник должен оставить роще семена и сберечь укрытия для зверей."]
+  },
+  "eternal_sky": {
+    "name": ["The Path of the Star Herd", "Путь Звёздного Табуна"],
+    "clergy": ["star shaman", "звёздный шаман"],
+    "place": ["Altar of the Star Herd", "Алтарь Звёздного Табуна"],
+    "place_minor": ["Cairn of the Night Road", "Каирн Ночной Дороги"],
+    "place_holy": ["Sanctuary of the Star Herd", "Святилище Звёздного Табуна"],
+    "priest_name": ["Star Shaman {NAME}", "Звёздный шаман {NAME}"],
+    "priest_name_female": ["Star Shaman {NAME}", "Звёздная шаманка {NAME}"],
+    "realm_name": ["The Star Roads of {REALM}", "Звёздные дороги · {REALM}"],
+    "description": ["The bright stars are tracks left by the first herd. Beneath them goblin scouts and Khuzait riders leave bone tokens at wells and passes so those behind them can find the same road. Shamans read the setting of the stars before choosing a winter camp. Iltan is said to follow the herd on foot and hear dangers hooves cannot.", "Яркие звёзды — следы первого табуна. Ориентируясь по ним, степные гоблины-разведчики и хузаитские всадники оставляют костяные метки у колодцев и перевалов, чтобы идущие следом нашли дорогу. Шаманы выбирают зимовье по тому, как заходят звёзды. Считается, что Илтан идёт за табуном пешком и слышит то, что заглушает топот копыт."]
+  },
+  "wells_stars": {
+    "name": ["The Seven Stars of Living Water", "Семь Звёзд Живой Воды"],
+    "clergy": ["well seer", "провидец колодцев"],
+    "place": ["Temple of Living Water", "Храм Живой Воды"],
+    "place_minor": ["Shrine of the Shared Cup", "Святилище Общей Чаши"],
+    "place_holy": ["Well of the Seven Stars", "Колодец Семи Звёзд"],
+    "priest_name": ["Well Seer {NAME}", "Провидец колодцев {NAME}"],
+    "priest_name_female": ["Well Seer {NAME}", "Провидица колодцев {NAME}"],
+    "realm_name": ["The Living Wells of {REALM}", "Колодцы Живой Воды · {REALM}"],
+    "tenet": ["Draw first for the stranger who comes after you.", "Первый ковш набери для того, кто придёт следом."],
+    "description": ["The Seven Stars left their reflections in the desert wells. Human households and the beastfolk of the dry lands mark each well with a different star. Together the marks are a map that a caravan can follow in a sandstorm. At the new moon the seers pour seven drops on the stones and leave a full cup for a traveller.", "Семь звёзд оставили отражения в колодцах пустыни. Люди и зверолюди сухих земель отмечают каждый колодец своей звездой. Вместе метки складываются в карту, по которой караван найдёт путь даже в песчаной буре. В новолуние провидцы льют семь капель на камни и оставляют полную чашу для путника."]
+  },
+  "thunder_root": {
+    "name": ["Stone and Thunder", "Камень и Гром"],
+    "clergy": ["rune keeper", "хранитель рун"],
+    "place": ["Hall of the Oath Stone", "Палата Камня Клятв"],
+    "place_minor": ["Rune Hearth", "Рунный очаг"],
+    "place_holy": ["Hall of Stone and Thunder", "Чертог Камня и Грома"],
+    "priest_name": ["Rune Keeper {NAME}", "Хранитель рун {NAME}"],
+    "priest_name_female": ["Rune Keeper {NAME}", "Хранительница рун {NAME}"],
+    "realm_name": ["The Thunder Halls of {REALM}", "Громовые чертоги · {REALM}"],
+    "description": ["Thunder taught the mountain its first rune. The dwarves say it sounded like a hammer striking stone. They carve the memory of their dead into the pillars of the holds, and human rivermen carve the same runes on their moorings. Vodar, the river lord, carries away names cut without a witness.", "Гром научил гору первой руне. Гномы говорят, что она прозвучала как удар молота по камню. Память об умерших они высекают на столпах крепостей, а люди-речники режут те же руны на причальных сваях. Водар, владыка рек, уносит имена, высеченные без свидетелей."]
+  },
+  "north": {
+    "name": ["The Oath of the Ice Sails", "Клятва Ледяных Парусов"],
+    "clergy": ["watch keeper", "хранитель вахты"],
+    "place": ["Hall of the Sea Watch", "Чертог Морской Вахты"],
+    "place_minor": ["Ice Sail Altar", "Алтарь Ледяного Паруса"],
+    "place_holy": ["Hall of the Polar Flame", "Чертог Полярного Пламени"],
+    "priest_name": ["{NAME} of the Watch", "{NAME}, хранитель вахты"],
+    "priest_name_female": ["{NAME} of the Watch", "{NAME}, хранительница вахты"],
+    "realm_name": ["The Ice Sails of {REALM}", "Ледяные Паруса · {REALM}"],
+    "tenet": ["No hand lets go of the rope while another still holds it.", "Никто не отпускает канат, пока за него держится товарищ."],
+    "description": ["Northern orc crews and their human shipmates say the Sky-Father struck fire from the first winter star. At the turn of the year they hang an ice-stiff sail over the hall fire. The water that runs off it is kept until the spring launch, when the crew uses it to mark the prow and swears to bring the living home.", "Команды северных орков и людей верят, что Небесный Отец высек огонь из первой зимней звезды. На переломе года они вешают над очагом обледенелый парус. Талую воду берегут до весеннего спуска корабля. Ею метят нос и клянутся довезти живых домой."]
+  },
+  "ember_vigil": {
+    "name": ["The Vigil of the Unburnt Crown", "Дозор Несгоревшей Короны"],
+    "clergy": ["keeper of the ember", "хранитель угля"],
+    "description": ["The Embers of the Flame keep a coal for Darusos beside an empty throne. They believe the crown will rise out of the fire when its keeper names every wrong done in its name.", "У пустого престола Сыны Пламени берегут уголёк для Дарусоса. Они верят, что корона поднимется из огня, когда хранитель назовёт каждую обиду, причинённую её именем."]
+  },
+  "standards": {
+    "name": ["The Legion of Speaking Standards", "Легион Говорящих Штандартов"],
+    "clergy": ["standard bearer", "знаменосец"],
+    "description": ["The Betrayed Legion hears orders in the rattle of the eagle standards. Before a march they read the muster of a lost cohort and answer it with their own names.", "Преданный легион слышит приказы в дребезге орлиных штандартов. Перед походом воины зачитывают список погибшей когорты и отзываются на него собственными именами."]
+  },
+  "hidden_well": {
+    "name": ["The Well Beneath the Stars", "Колодец Под Звёздами"],
+    "clergy": ["seer of the hidden well", "провидец тайного колодца"],
+    "description": ["The disciples of the Preacher listen for an eighth star beneath the sand. Their visions speak of a well where the dead can name the wrong road before the living take it.", "Ученики Проповедника ищут под песком восьмую звезду. В видениях им является колодец, у которого мёртвые успевают указать ложную дорогу прежде, чем по ней пойдут живые."]
+  },
+  "tent_stones": {
+    "name": ["The Seven Travelling Stones", "Семь Кочующих Камней"],
+    "clergy": ["stone keeper", "хранитель камней"],
+    "description": ["The Jawwal carry stones from seven lost wells. A stone stands by each tent rope at night. Before they move camp, they leave a cup where the stones last stood.", "Джавваль возят с собой камни из семи утраченных колодцев. На ночь их кладут у растяжек шатра. Снимаясь с места, кочевники ставят чашу там, где лежали камни."]
+  },
+  "clean_fire": {
+    "name": ["The White Flame of Truth", "Белый Огонь Истины"],
+    "clergy": ["fire priest", "жрец огня"],
+    "description": ["Darshi oathkeepers stand before an uncoloured flame. They say the flame keeps the tone of each promise and repeats a lie when the next witness comes.", "Даршийские хранители клятв дают слово перед белым огнём. Считается, что он запоминает голос каждого, кто клялся, и повторяет ложь при следующем свидетеле."]
+  },
+  "wolfs_way": {
+    "name": ["The Trail of the Bone Wolf", "Тропа Костяного Волка"],
+    "clergy": ["wolf caller", "волчий призыватель"],
+    "description": ["The Wolfskins follow a pale wolf said to walk between the living forest and the bone groves. They leave the first tooth of their quarry at a fork and take whichever path the frost touches first.", "Волчьи шкуры идут за белым волком, который, по их вере, ходит между живым лесом и костяными рощами. На развилке они оставляют первый зуб добычи и уходят той тропой, на которую раньше ляжет иней."]
+  },
+  "hidden_groves": {
+    "name": ["The Veiled Roots", "Сокрытые Корни"],
+    "clergy": ["veiled keeper", "тайный хранитель рощи"],
+    "description": ["The Brotherhood says the exiled roots run under every border stone. It makes small shrines under low branches, with the entrance turned away from any road or tower.", "Лесное Братство верит, что изгнанные корни проходят под всеми межевыми камнями. Братчики строят маленькие святилища под низкими ветвями, отворачивая вход от дорог и башен."]
+  },
+  "black_wolf": {
+    "name": ["The Black Wolf of the Eclipse", "Чёрный Волк Затмения"],
+    "clergy": ["eclipse shaman", "шаман затмения"],
+    "description": ["The Black Wolf is said to hunt the Star Herd when the light fails. The Karakhuzaits drum during an eclipse so the wolf will take their enemies' tracks instead of their own.", "Говорят, Чёрный Волк охотится на Звёздный Табун, когда меркнет свет. Карахузаиты бьют в бубны во время затмения, чтобы волк взял след врагов и пропустил их собственный."]
+  },
+  "chosen": {
+    "name": ["Those Marked by the Falling Star", "Отмеченные Падающей Звездой"],
+    "clergy": ["star marked", "меченый звездой"],
+    "description": ["The Chosen believe that a falling star names one person before it dies. They look for its sign on newborn foals and entrust those animals to riders bound for a dangerous oath.", "Избранные верят, что падающая звезда перед угасанием называет чьё-то имя. Они ищут её знак на новорождённых жеребятах и отдают таких коней всадникам, которым предстоит исполнить опасную клятву."]
+  },
+  "burning_wood": {
+    "name": ["The Circle of Ember Seeds", "Круг Угольных Семян"],
+    "clergy": ["seed fire keeper", "хранитель семенного огня"],
+    "description": ["The Vakken keep seeds in warm ash through the winter. They believe the forest learned to grow again from a coal that never cooled, and a new grove always begins around the last burnt trunk.", "Ваккены всю зиму держат семена в тёплой золе. Они верят, что лес научился возрождаться от уголька, который так и не остыл. Новую рощу всегда высаживают вокруг последнего обгоревшего ствола."]
+  },
+  "vodar_alone": {
+    "name": ["Vodar of the Drowned Halls", "Водар Затопленных Чертогов"],
+    "clergy": ["voice of the depths", "голос глубин"],
+    "description": ["The Lakepike say Vodar keeps drowned bargains in a hall below the river. Every share thrown into the current buys one more witness to the giver's name.", "Озёрные Щуки считают, что Водар хранит затонувшие уговоры в чертоге под рекой. Каждая доля, брошенная в течение, даёт ещё одного свидетеля имени дарителя."]
+  },
+  "shield_oath": {
+    "name": ["The Unbroken Shield Oath", "Клятва Несломленных Щитов"],
+    "clergy": ["shield sworn", "хранитель щитовой клятвы"],
+    "description": ["The first shield was split at sea and its pieces handed down to the next crew. The Skolderbrotva renew the oath on fragments of old shields, and the names of the fallen pass to the new owners.", "Первый щит раскололся в море, и его обломки передали следующей команде. Скольдербротва обновляет клятву на осколках старых щитов, и имена павших переходят к новым владельцам."]
+  }
+}

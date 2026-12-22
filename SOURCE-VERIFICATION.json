@@ -1,0 +1,109 @@
+{
+  "released_assemblies": [
+    {
+      "assembly": "FantasyCalradia.AI.dll",
+      "before_methods": 222,
+      "after_methods": 222,
+      "changed": 0,
+      "added": 0,
+      "removed": 0
+    },
+    {
+      "assembly": "FantasyCalradia.CustomCampaign.dll",
+      "before_methods": 166,
+      "after_methods": 166,
+      "changed": 0,
+      "added": 0,
+      "removed": 0
+    },
+    {
+      "assembly": "FantasyCalradia.Compatibility.dll",
+      "before_methods": 81,
+      "after_methods": 81,
+      "changed": 0,
+      "added": 0,
+      "removed": 0
+    },
+    {
+      "assembly": "FantasyCalradia.CommonerDialogues.dll",
+      "before_methods": 46,
+      "after_methods": 46,
+      "changed": 0,
+      "added": 0,
+      "removed": 0
+    },
+    {
+      "assembly": "FantasyCalradia.Battania.dll",
+      "before_methods": 809,
+      "after_methods": 809,
+      "changed": 0,
+      "added": 0,
+      "removed": 0
+    },
+    {
+      "assembly": "FantasyCalradia.Races.dll",
+      "before_methods": 237,
+      "after_methods": 237,
+      "changed": 0,
+      "added": 0,
+      "removed": 0
+    },
+    {
+      "assembly": "FantasyCalradia.NavigationTools.dll",
+      "before_methods": 9,
+      "after_methods": 9,
+      "changed": 0,
+      "added": 0,
+      "removed": 0
+    }
+  ],
+  "embedded_resources_identical": true,
+  "core_packages": {
+    "Gameplay": {
+      "archive": "FantasyCalradia-Gameplay-0.9.0.zip",
+      "member_count": 13,
+      "published_data_identical": true,
+      "dll_sha256": {
+        "Modules/FantasyCalradiaCommonerDialogues/bin/Win64_Shipping_Client/FantasyCalradia.CommonerDialogues.dll": "b0d88bc0694dddc426bbcba08c83dbeb35396f469b15293d8c318e9e38de87e8",
+        "Modules/FantasyCalradiaGameplay/bin/Win64_Shipping_Client/FantasyCalradia.Battania.dll": "bdce2354336222ed27f6cad2f463aae7a13fc60eb48d7f906f3b8e97709d605d"
+      }
+    },
+    "Compatibility": {
+      "archive": "FantasyCalradia-Compatibility-0.9.0.zip",
+      "member_count": 4,
+      "published_data_identical": true,
+      "dll_sha256": {
+        "Modules/FantasyCalradiaCompatibility/bin/Win64_Shipping_Client/FantasyCalradia.Compatibility.dll": "72c541d339a104dc0928f1cf06c2eca9d9bdcd6641246213ec2bc070c9beacca"
+      }
+    },
+    "AI": {
+      "archive": "FantasyCalradia-AI-0.9.0-BETA.zip",
+      "member_count": 8,
+      "published_data_identical": true,
+      "dll_sha256": {
+        "Modules/FantasyCalradiaAI/bin/Win64_Shipping_Client/FantasyCalradia.AI.dll": "277a7c5559535653f3b02f99022940b96f922f5c0fcd3804aa6fa324a2dc8e3d"
+      }
+    },
+    "CustomCampaign": {
+      "archive": "FantasyCalradia-Campaign-0.9.0.zip",
+      "member_count": 5,
+      "published_data_identical": true,
+      "dll_sha256": {
+        "Modules/FantasyCalradia.CustomCampaign/bin/Win64_Shipping_Client/FantasyCalradia.CustomCampaign.dll": "58a7c6fcd90c67b8d84fd310ad19b75319a870542cc395e277e349c08e20cf4e"
+      }
+    }
+  },
+  "races_package_members_verified": 27,
+  "world_package_members_verified": 15,
+  "previous_0_9_4_files_verified": 108,
+  "historical_0_9_2_non_dll_members_verified": 73,
+  "historical_0_9_2_compiled_dlls_corresponding_source_verified": 2,
+  "virus_total": {
+    "observed_date": "2026-12-22",
+    "malicious": 0,
+    "total": 67,
+    "sha256": "ab40b336c43e92ebf9e1825ab49e5464159232d7db0fbd588bde745b761935b9",
+    "url": "https://www.virustotal.com/gui/file/ab40b336c43e92ebf9e1825ab49e5464159232d7db0fbd588bde745b761935b9/detection"
+  },
+  "clean_gameplay_test": "pending"
+}

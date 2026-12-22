@@ -1,0 +1,139 @@
+<?xml version='1.0' encoding='utf-8'?>
+<base type="string">
+  <strings>
+    <string id="fc_commoner_questions" text="Можно вас кое о чём спросить?" />
+    <string id="fc_commoner_greet" text="Конечно. Что вас интересует?" />
+    <string id="fc_commoner_local" text="Что стоит знать об этих местах?" />
+    <string id="fc_commoner_work" text="Чем здесь люди живут?" />
+    <string id="fc_commoner_offer" text="Не хотите отправиться в путь с моим отрядом?" />
+    <string id="fc_commoner_leave" text="Вижу, у вас дела. До встречи." />
+    <string id="fc_commoner_local_battania" text="Смотрите, где в сумерках горят зелёные фонари. Лесной дозор зажигает их там, где ждут путников." />
+    <string id="fc_commoner_local_nord" text="У прилива своё расписание. Прежде чем нанять лодку, спросите, кто последним прошёл пролив." />
+    <string id="fc_commoner_local_aserai" text="Запаситесь водой перед дорогой. Тропа приметная, а вот до следующего колодца дальше, чем кажется." />
+    <string id="fc_commoner_local_other" text="Если везёте товар, выходите пораньше. К полудню обозы уже разъезжаются." />
+    <string id="fc_commoner_work_village" text="В добрый год хватает на семена, на крышу и ещё немного остаётся. В худой и за семена платить нечем." />
+    <string id="fc_commoner_work_town" text="Работа приходит вместе с обозами. Кто побогаче, может подождать хорошей цены. Остальные продают до заката." />
+    <string id="fc_commoner_already" text="Мы уже договорились. Увидимся в отряде." />
+    <string id="fc_commoner_full" text="Похоже, сейчас у вас в отряде места для ещё одного спутника нет." />
+    <string id="fc_commoner_family" text="На меня семья рассчитывает. Не могу бросить её на произвол судьбы." />
+    <string id="fc_commoner_farm" text="Урожай сам себя не соберёт. Надо остаться и управиться с хозяйством." />
+    <string id="fc_commoner_shop" text="У меня заказ к сроку. Люди ждут моей работы, подводить их не хочу." />
+    <string id="fc_commoner_rooted" text="У вас, видать, жизнь полна историй. Лучше расскажете их, когда вернётесь." />
+    <string id="fc_commoner_ready" text="Давно думаю о дороге. Дайте {FC_COMMONER_ADVANCE} динаров на припасы, и я пойду с вами." />
+    <string id="fc_commoner_unavailable" text="Простите, мне пора." />
+    <string id="fc_commoner_hire" text="Вот задаток. Добро пожаловать в отряд." />
+    <string id="fc_commoner_cannot_pay" text="Сегодня мне столько не набрать." />
+    <string id="fc_commoner_later" text="Мне нужно подумать." />
+    <string id="fc_commoner_name_home" text="{FIRST} ({HOME})" />
+    <string id="fc_commoner_name_elf_battania_male_1" text="Аэльрен" />
+    <string id="fc_commoner_name_elf_battania_male_2" text="Торвэйл" />
+    <string id="fc_commoner_name_elf_battania_male_3" text="Летан" />
+    <string id="fc_commoner_name_elf_battania_male_4" text="Орринд" />
+    <string id="fc_commoner_name_elf_battania_male_5" text="Ваэдрик" />
+    <string id="fc_commoner_name_elf_battania_female_1" text="Илира" />
+    <string id="fc_commoner_name_elf_battania_female_2" text="Нетиэль" />
+    <string id="fc_commoner_name_elf_battania_female_3" text="Тавренна" />
+    <string id="fc_commoner_name_elf_battania_female_4" text="Мерилин" />
+    <string id="fc_commoner_name_elf_battania_female_5" text="Олариэн" />
+    <string id="fc_commoner_name_elf_vlandia_male_1" text="Альверен" />
+    <string id="fc_commoner_name_elf_vlandia_male_2" text="Доревайн" />
+    <string id="fc_commoner_name_elf_vlandia_male_3" text="Лориэнель" />
+    <string id="fc_commoner_name_elf_vlandia_male_4" text="Острель" />
+    <string id="fc_commoner_name_elf_vlandia_male_5" text="Севриэн" />
+    <string id="fc_commoner_name_elf_vlandia_female_1" text="Авелисс" />
+    <string id="fc_commoner_name_elf_vlandia_female_2" text="Орсель" />
+    <string id="fc_commoner_name_elf_vlandia_female_3" text="Наэрин" />
+    <string id="fc_commoner_name_elf_vlandia_female_4" text="Эльваре" />
+    <string id="fc_commoner_name_elf_vlandia_female_5" text="Вессали" />
+    <string id="fc_commoner_name_elf_empire_male_1" text="Маривон" />
+    <string id="fc_commoner_name_elf_empire_male_2" text="Аурелиэн" />
+    <string id="fc_commoner_name_elf_empire_male_3" text="Варил" />
+    <string id="fc_commoner_name_elf_empire_male_4" text="Тиренор" />
+    <string id="fc_commoner_name_elf_empire_male_5" text="Нератес" />
+    <string id="fc_commoner_name_elf_empire_female_1" text="Миратия" />
+    <string id="fc_commoner_name_elf_empire_female_2" text="Тесариэль" />
+    <string id="fc_commoner_name_elf_empire_female_3" text="Веренна" />
+    <string id="fc_commoner_name_elf_empire_female_4" text="Лисиана" />
+    <string id="fc_commoner_name_elf_empire_female_5" text="Элария" />
+    <string id="fc_commoner_name_orc_nord_male_1" text="Храгвен" />
+    <string id="fc_commoner_name_orc_nord_male_2" text="Скарн" />
+    <string id="fc_commoner_name_orc_nord_male_3" text="Торгрим" />
+    <string id="fc_commoner_name_orc_nord_male_4" text="Варгхельм" />
+    <string id="fc_commoner_name_orc_nord_male_5" text="Крольд" />
+    <string id="fc_commoner_name_orc_nord_female_1" text="Хрольда" />
+    <string id="fc_commoner_name_orc_nord_female_2" text="Скавна" />
+    <string id="fc_commoner_name_orc_nord_female_3" text="Брювгард" />
+    <string id="fc_commoner_name_orc_nord_female_4" text="Торгва" />
+    <string id="fc_commoner_name_orc_nord_female_5" text="Эйрга" />
+    <string id="fc_commoner_name_orc_empire_male_1" text="Брагорас" />
+    <string id="fc_commoner_name_orc_empire_male_2" text="Дравус" />
+    <string id="fc_commoner_name_orc_empire_male_3" text="Кордиан" />
+    <string id="fc_commoner_name_orc_empire_male_4" text="Гратон" />
+    <string id="fc_commoner_name_orc_empire_male_5" text="Варкон" />
+    <string id="fc_commoner_name_orc_empire_female_1" text="Бравия" />
+    <string id="fc_commoner_name_orc_empire_female_2" text="Друстия" />
+    <string id="fc_commoner_name_orc_empire_female_3" text="Кордена" />
+    <string id="fc_commoner_name_orc_empire_female_4" text="Варгесса" />
+    <string id="fc_commoner_name_orc_empire_female_5" text="Скарития" />
+    <string id="fc_commoner_name_dwarf_sturgia_male_1" text="Радомир" />
+    <string id="fc_commoner_name_dwarf_sturgia_male_2" text="Крестен" />
+    <string id="fc_commoner_name_dwarf_sturgia_male_3" text="Громар" />
+    <string id="fc_commoner_name_dwarf_sturgia_male_4" text="Бранник" />
+    <string id="fc_commoner_name_dwarf_sturgia_male_5" text="Твердин" />
+    <string id="fc_commoner_name_dwarf_sturgia_female_1" text="Злата" />
+    <string id="fc_commoner_name_dwarf_sturgia_female_2" text="Хедрика" />
+    <string id="fc_commoner_name_dwarf_sturgia_female_3" text="Добрена" />
+    <string id="fc_commoner_name_dwarf_sturgia_female_4" text="Горанка" />
+    <string id="fc_commoner_name_dwarf_sturgia_female_5" text="Миросла" />
+    <string id="fc_commoner_name_dwarf_empire_male_1" text="Меттор" />
+    <string id="fc_commoner_name_dwarf_empire_male_2" text="Бронтес" />
+    <string id="fc_commoner_name_dwarf_empire_male_3" text="Дамарик" />
+    <string id="fc_commoner_name_dwarf_empire_male_4" text="Петрон" />
+    <string id="fc_commoner_name_dwarf_empire_male_5" text="Кастон" />
+    <string id="fc_commoner_name_dwarf_empire_female_1" text="Даматия" />
+    <string id="fc_commoner_name_dwarf_empire_female_2" text="Истрена" />
+    <string id="fc_commoner_name_dwarf_empire_female_3" text="Петра" />
+    <string id="fc_commoner_name_dwarf_empire_female_4" text="Кассида" />
+    <string id="fc_commoner_name_dwarf_empire_female_5" text="Меттара" />
+    <string id="fc_commoner_name_beastman_aserai_male_1" text="Рашам" />
+    <string id="fc_commoner_name_beastman_aserai_male_2" text="Кадираш" />
+    <string id="fc_commoner_name_beastman_aserai_male_3" text="Зухарр" />
+    <string id="fc_commoner_name_beastman_aserai_male_4" text="Самрак" />
+    <string id="fc_commoner_name_beastman_aserai_male_5" text="Найрук" />
+    <string id="fc_commoner_name_beastman_aserai_female_1" text="Амзира" />
+    <string id="fc_commoner_name_beastman_aserai_female_2" text="Рухама" />
+    <string id="fc_commoner_name_beastman_aserai_female_3" text="Салкира" />
+    <string id="fc_commoner_name_beastman_aserai_female_4" text="Наджра" />
+    <string id="fc_commoner_name_beastman_aserai_female_5" text="Зайраш" />
+    <string id="fc_commoner_name_goblin_khuzait_male_1" text="Арагчин" />
+    <string id="fc_commoner_name_goblin_khuzait_male_2" text="Бектур" />
+    <string id="fc_commoner_name_goblin_khuzait_male_3" text="Кэрэг" />
+    <string id="fc_commoner_name_goblin_khuzait_male_4" text="Соркут" />
+    <string id="fc_commoner_name_goblin_khuzait_male_5" text="Толог" />
+    <string id="fc_commoner_name_goblin_khuzait_female_1" text="Арунак" />
+    <string id="fc_commoner_name_goblin_khuzait_female_2" text="Бурха" />
+    <string id="fc_commoner_name_goblin_khuzait_female_3" text="Кереш" />
+    <string id="fc_commoner_name_goblin_khuzait_female_4" text="Сорха" />
+    <string id="fc_commoner_name_goblin_khuzait_female_5" text="Тогуна" />
+    <string id="fc_commoner_name_lizard_male_1" text="Иссавар" />
+    <string id="fc_commoner_name_lizard_male_2" text="Серрек" />
+    <string id="fc_commoner_name_lizard_male_3" text="Таалис" />
+    <string id="fc_commoner_name_lizard_male_4" text="Вессак" />
+    <string id="fc_commoner_name_lizard_male_5" text="Захеш" />
+    <string id="fc_commoner_name_lizard_female_1" text="Иссара" />
+    <string id="fc_commoner_name_lizard_female_2" text="Лешай" />
+    <string id="fc_commoner_name_lizard_female_3" text="Саалет" />
+    <string id="fc_commoner_name_lizard_female_4" text="Вешти" />
+    <string id="fc_commoner_name_lizard_female_5" text="Захесса" />
+    <string id="fc_commoner_name_demon_male_1" text="Аваррен" />
+    <string id="fc_commoner_name_demon_male_2" text="Белшар" />
+    <string id="fc_commoner_name_demon_male_3" text="Ирсан" />
+    <string id="fc_commoner_name_demon_male_4" text="Серех" />
+    <string id="fc_commoner_name_demon_male_5" text="Вардех" />
+    <string id="fc_commoner_name_demon_female_1" text="Ашара" />
+    <string id="fc_commoner_name_demon_female_2" text="Белеша" />
+    <string id="fc_commoner_name_demon_female_3" text="Иверра" />
+    <string id="fc_commoner_name_demon_female_4" text="Нерисса" />
+    <string id="fc_commoner_name_demon_female_5" text="Вардани" />
+  </strings>
+</base>

@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='utf-8'?>
+<NPCCharacters>
+  <NPCCharacter id="fc_open_roads_brenn" name="{=fc_open_roads_name_brenn}Brenn the Joiner" race="human" culture="Culture.battania" occupation="Townsfolk" default_group="Infantry" level="8" is_hidden_encyclopedia="true" face_mesh_cache="false">
+    <face>
+      <face_key_template value="BodyProperty.townsman_battania" />
+    </face>
+    <Equipments>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.battania_civil_a" />
+        <equipment slot="Leg" id="Item.rough_tied_boots" />
+      </EquipmentRoster>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.battania_civil_a" />
+        <equipment slot="Leg" id="Item.rough_tied_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="fc_open_roads_niara" name="{=fc_open_roads_name_niara}Niara of Aster Watch" race="elf" culture="Culture.battania" occupation="Townsfolk" default_group="Infantry" level="8" is_hidden_encyclopedia="true" face_mesh_cache="false" is_female="true">
+    <face>
+      <face_key_template value="BodyProperty.townswoman_battania" />
+    </face>
+    <Equipments>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.battania_woodland_outfit" />
+        <equipment slot="Cape" id="Item.battania_civil_cape" />
+        <equipment slot="Leg" id="Item.battania_leather_boots" />
+      </EquipmentRoster>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.battania_woodland_outfit" />
+        <equipment slot="Cape" id="Item.battania_civil_cape" />
+        <equipment slot="Leg" id="Item.battania_leather_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="fc_open_roads_eira" name="{=fc_open_roads_name_eira}Eira of Lithrig" race="human" culture="Culture.battania" occupation="Townsfolk" default_group="Infantry" level="8" is_hidden_encyclopedia="true" face_mesh_cache="false" is_female="true">
+    <face>
+      <face_key_template value="BodyProperty.townswoman_battania" />
+    </face>
+    <Equipments>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.dress_with_overall" />
+        <equipment slot="Leg" id="Item.leather_shoes" />
+      </EquipmentRoster>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.dress_with_overall" />
+        <equipment slot="Leg" id="Item.leather_shoes" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="fc_open_roads_kairen" name="{=fc_open_roads_name_kairen}Kairen the Forester" race="elf" culture="Culture.battania" occupation="Townsfolk" default_group="Infantry" level="8" is_hidden_encyclopedia="true" face_mesh_cache="false">
+    <face>
+      <face_key_template value="BodyProperty.villager_battania" />
+    </face>
+    <Equipments>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.battania_woodland_outfit" />
+        <equipment slot="Cape" id="Item.scarf" />
+        <equipment slot="Leg" id="Item.rough_tied_boots" />
+      </EquipmentRoster>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.battania_woodland_outfit" />
+        <equipment slot="Cape" id="Item.scarf" />
+        <equipment slot="Leg" id="Item.rough_tied_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+</NPCCharacters>
