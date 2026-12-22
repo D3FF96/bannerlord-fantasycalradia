@@ -1,0 +1,135 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Names>
+  <Pool race="elf" culture="battania">
+    <male>{=fc_commoner_name_elf_battania_male_1}Aelren</male>
+    <male>{=fc_commoner_name_elf_battania_male_2}Torvail</male>
+    <male>{=fc_commoner_name_elf_battania_male_3}Lethan</male>
+    <male>{=fc_commoner_name_elf_battania_male_4}Orrind</male>
+    <male>{=fc_commoner_name_elf_battania_male_5}Vaedric</male>
+    <female>{=fc_commoner_name_elf_battania_female_1}Ilyra</female>
+    <female>{=fc_commoner_name_elf_battania_female_2}Nethiel</female>
+    <female>{=fc_commoner_name_elf_battania_female_3}Tavrenna</female>
+    <female>{=fc_commoner_name_elf_battania_female_4}Merilin</female>
+    <female>{=fc_commoner_name_elf_battania_female_5}Olarien</female>
+  </Pool>
+  <Pool race="elf" culture="vlandia">
+    <male>{=fc_commoner_name_elf_vlandia_male_1}Alverin</male>
+    <male>{=fc_commoner_name_elf_vlandia_male_2}Dorevain</male>
+    <male>{=fc_commoner_name_elf_vlandia_male_3}Lorienel</male>
+    <male>{=fc_commoner_name_elf_vlandia_male_4}Ostrel</male>
+    <male>{=fc_commoner_name_elf_vlandia_male_5}Sevrien</male>
+    <female>{=fc_commoner_name_elf_vlandia_female_1}Avelisse</female>
+    <female>{=fc_commoner_name_elf_vlandia_female_2}Orselle</female>
+    <female>{=fc_commoner_name_elf_vlandia_female_3}Naerine</female>
+    <female>{=fc_commoner_name_elf_vlandia_female_4}Elvare</female>
+    <female>{=fc_commoner_name_elf_vlandia_female_5}Vessalie</female>
+  </Pool>
+  <Pool race="elf" culture="empire">
+    <male>{=fc_commoner_name_elf_empire_male_1}Marivon</male>
+    <male>{=fc_commoner_name_elf_empire_male_2}Aurelien</male>
+    <male>{=fc_commoner_name_elf_empire_male_3}Varil</male>
+    <male>{=fc_commoner_name_elf_empire_male_4}Tirenor</male>
+    <male>{=fc_commoner_name_elf_empire_male_5}Nerathes</male>
+    <female>{=fc_commoner_name_elf_empire_female_1}Mirathia</female>
+    <female>{=fc_commoner_name_elf_empire_female_2}Thesariel</female>
+    <female>{=fc_commoner_name_elf_empire_female_3}Verenna</female>
+    <female>{=fc_commoner_name_elf_empire_female_4}Lysiane</female>
+    <female>{=fc_commoner_name_elf_empire_female_5}Elaria</female>
+  </Pool>
+  <Pool race="orc" culture="nord">
+    <male>{=fc_commoner_name_orc_nord_male_1}Hragven</male>
+    <male>{=fc_commoner_name_orc_nord_male_2}Skarn</male>
+    <male>{=fc_commoner_name_orc_nord_male_3}Torgrim</male>
+    <male>{=fc_commoner_name_orc_nord_male_4}Varghelm</male>
+    <male>{=fc_commoner_name_orc_nord_male_5}Krold</male>
+    <female>{=fc_commoner_name_orc_nord_female_1}Hrolda</female>
+    <female>{=fc_commoner_name_orc_nord_female_2}Skavna</female>
+    <female>{=fc_commoner_name_orc_nord_female_3}Bryvgard</female>
+    <female>{=fc_commoner_name_orc_nord_female_4}Torgva</female>
+    <female>{=fc_commoner_name_orc_nord_female_5}Eirga</female>
+  </Pool>
+  <Pool race="orc" culture="empire">
+    <male>{=fc_commoner_name_orc_empire_male_1}Bragoras</male>
+    <male>{=fc_commoner_name_orc_empire_male_2}Dravus</male>
+    <male>{=fc_commoner_name_orc_empire_male_3}Kordian</male>
+    <male>{=fc_commoner_name_orc_empire_male_4}Grathon</male>
+    <male>{=fc_commoner_name_orc_empire_male_5}Varkon</male>
+    <female>{=fc_commoner_name_orc_empire_female_1}Bravia</female>
+    <female>{=fc_commoner_name_orc_empire_female_2}Drustia</female>
+    <female>{=fc_commoner_name_orc_empire_female_3}Kordena</female>
+    <female>{=fc_commoner_name_orc_empire_female_4}Vargessa</female>
+    <female>{=fc_commoner_name_orc_empire_female_5}Skaritia</female>
+  </Pool>
+  <Pool race="dwarf" culture="sturgia">
+    <male>{=fc_commoner_name_dwarf_sturgia_male_1}Radomir</male>
+    <male>{=fc_commoner_name_dwarf_sturgia_male_2}Kresten</male>
+    <male>{=fc_commoner_name_dwarf_sturgia_male_3}Gromar</male>
+    <male>{=fc_commoner_name_dwarf_sturgia_male_4}Brannik</male>
+    <male>{=fc_commoner_name_dwarf_sturgia_male_5}Tverdin</male>
+    <female>{=fc_commoner_name_dwarf_sturgia_female_1}Zlata</female>
+    <female>{=fc_commoner_name_dwarf_sturgia_female_2}Hedrika</female>
+    <female>{=fc_commoner_name_dwarf_sturgia_female_3}Dobrena</female>
+    <female>{=fc_commoner_name_dwarf_sturgia_female_4}Goranka</female>
+    <female>{=fc_commoner_name_dwarf_sturgia_female_5}Mirosla</female>
+  </Pool>
+  <Pool race="dwarf" culture="empire">
+    <male>{=fc_commoner_name_dwarf_empire_male_1}Mettor</male>
+    <male>{=fc_commoner_name_dwarf_empire_male_2}Brontes</male>
+    <male>{=fc_commoner_name_dwarf_empire_male_3}Damaric</male>
+    <male>{=fc_commoner_name_dwarf_empire_male_4}Petron</male>
+    <male>{=fc_commoner_name_dwarf_empire_male_5}Kaston</male>
+    <female>{=fc_commoner_name_dwarf_empire_female_1}Damatia</female>
+    <female>{=fc_commoner_name_dwarf_empire_female_2}Istrena</female>
+    <female>{=fc_commoner_name_dwarf_empire_female_3}Petra</female>
+    <female>{=fc_commoner_name_dwarf_empire_female_4}Kassida</female>
+    <female>{=fc_commoner_name_dwarf_empire_female_5}Mettara</female>
+  </Pool>
+  <Pool race="beastman" culture="aserai">
+    <male>{=fc_commoner_name_beastman_aserai_male_1}Rasham</male>
+    <male>{=fc_commoner_name_beastman_aserai_male_2}Qadirash</male>
+    <male>{=fc_commoner_name_beastman_aserai_male_3}Zuharr</male>
+    <male>{=fc_commoner_name_beastman_aserai_male_4}Samrak</male>
+    <male>{=fc_commoner_name_beastman_aserai_male_5}Nairuq</male>
+    <female>{=fc_commoner_name_beastman_aserai_female_1}Amzira</female>
+    <female>{=fc_commoner_name_beastman_aserai_female_2}Ruhama</female>
+    <female>{=fc_commoner_name_beastman_aserai_female_3}Salqira</female>
+    <female>{=fc_commoner_name_beastman_aserai_female_4}Najra</female>
+    <female>{=fc_commoner_name_beastman_aserai_female_5}Zairash</female>
+  </Pool>
+  <Pool race="goblin" culture="khuzait">
+    <male>{=fc_commoner_name_goblin_khuzait_male_1}Aragchin</male>
+    <male>{=fc_commoner_name_goblin_khuzait_male_2}Bektur</male>
+    <male>{=fc_commoner_name_goblin_khuzait_male_3}Kereg</male>
+    <male>{=fc_commoner_name_goblin_khuzait_male_4}Sorkut</male>
+    <male>{=fc_commoner_name_goblin_khuzait_male_5}Tolog</male>
+    <female>{=fc_commoner_name_goblin_khuzait_female_1}Arunaq</female>
+    <female>{=fc_commoner_name_goblin_khuzait_female_2}Burkha</female>
+    <female>{=fc_commoner_name_goblin_khuzait_female_3}Keresh</female>
+    <female>{=fc_commoner_name_goblin_khuzait_female_4}Sorkha</female>
+    <female>{=fc_commoner_name_goblin_khuzait_female_5}Toguna</female>
+  </Pool>
+  <Pool race="lizard">
+    <male>{=fc_commoner_name_lizard_male_1}Issavar</male>
+    <male>{=fc_commoner_name_lizard_male_2}Serrek</male>
+    <male>{=fc_commoner_name_lizard_male_3}Taalis</male>
+    <male>{=fc_commoner_name_lizard_male_4}Vessaq</male>
+    <male>{=fc_commoner_name_lizard_male_5}Zahesh</male>
+    <female>{=fc_commoner_name_lizard_female_1}Issara</female>
+    <female>{=fc_commoner_name_lizard_female_2}Leshai</female>
+    <female>{=fc_commoner_name_lizard_female_3}Saaleth</female>
+    <female>{=fc_commoner_name_lizard_female_4}Veshti</female>
+    <female>{=fc_commoner_name_lizard_female_5}Zahessa</female>
+  </Pool>
+  <Pool race="demon">
+    <male>{=fc_commoner_name_demon_male_1}Avarren</male>
+    <male>{=fc_commoner_name_demon_male_2}Belshar</male>
+    <male>{=fc_commoner_name_demon_male_3}Irsan</male>
+    <male>{=fc_commoner_name_demon_male_4}Serekh</male>
+    <male>{=fc_commoner_name_demon_male_5}Vardeh</male>
+    <female>{=fc_commoner_name_demon_female_1}Ashara</female>
+    <female>{=fc_commoner_name_demon_female_2}Belesha</female>
+    <female>{=fc_commoner_name_demon_female_3}Iverra</female>
+    <female>{=fc_commoner_name_demon_female_4}Nerissa</female>
+    <female>{=fc_commoner_name_demon_female_5}Vardani</female>
+  </Pool>
+</Names>

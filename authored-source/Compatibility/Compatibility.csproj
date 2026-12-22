@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>FantasyCalradia.Compatibility</AssemblyName>
+    <EnableDefaultCompileItems>true</EnableDefaultCompileItems>
+    <NuGetAudit>false</NuGetAudit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="SandBox" HintPath="$(GameDir)/Modules/SandBox/bin/Win64_Shipping_Client/SandBox.dll" Private="false" />
+    <Reference Include="SandBox.View" HintPath="$(GameDir)/Modules/SandBox/bin/Win64_Shipping_Client/SandBox.View.dll" Private="false" />
+    <Reference Include="TaleWorlds.CampaignSystem" HintPath="$(GameDir)/bin/Win64_Shipping_Client/TaleWorlds.CampaignSystem.dll" Private="false" />
+    <Reference Include="TaleWorlds.CampaignSystem.ViewModelCollection" HintPath="$(GameDir)/bin/Win64_Shipping_Client/TaleWorlds.CampaignSystem.ViewModelCollection.dll" Private="false" />
+    <Reference Include="TaleWorlds.Core" HintPath="$(GameDir)/bin/Win64_Shipping_Client/TaleWorlds.Core.dll" Private="false" />
+    <Reference Include="TaleWorlds.Core.ViewModelCollection" HintPath="$(GameDir)/bin/Win64_Shipping_Client/TaleWorlds.Core.ViewModelCollection.dll" Private="false" />
+    <Reference Include="TaleWorlds.DotNet" HintPath="$(GameDir)/bin/Win64_Shipping_Client/TaleWorlds.DotNet.dll" Private="false" />
+    <Reference Include="TaleWorlds.Engine" HintPath="$(GameDir)/bin/Win64_Shipping_Client/TaleWorlds.Engine.dll" Private="false" />
+    <Reference Include="TaleWorlds.Library" HintPath="$(GameDir)/bin/Win64_Shipping_Client/TaleWorlds.Library.dll" Private="false" />
+    <Reference Include="TaleWorlds.InputSystem" HintPath="$(GameDir)/bin/Win64_Shipping_Client/TaleWorlds.InputSystem.dll" Private="false" />
+    <Reference Include="TaleWorlds.Localization" HintPath="$(GameDir)/bin/Win64_Shipping_Client/TaleWorlds.Localization.dll" Private="false" />
+    <Reference Include="TaleWorlds.MountAndBlade" HintPath="$(GameDir)/bin/Win64_Shipping_Client/TaleWorlds.MountAndBlade.dll" Private="false" />
+    <Reference Include="TaleWorlds.MountAndBlade.ViewModelCollection" HintPath="$(GameDir)/bin/Win64_Shipping_Client/TaleWorlds.MountAndBlade.ViewModelCollection.dll" Private="false" />
+    <Reference Include="TaleWorlds.ObjectSystem" HintPath="$(GameDir)/bin/Win64_Shipping_Client/TaleWorlds.ObjectSystem.dll" Private="false" />
+    <Reference Include="TaleWorlds.ScreenSystem" HintPath="$(GameDir)/bin/Win64_Shipping_Client/TaleWorlds.ScreenSystem.dll" Private="false" />
+    <Reference Include="TaleWorlds.SaveSystem" HintPath="$(GameDir)/bin/Win64_Shipping_Client/TaleWorlds.SaveSystem.dll" Private="false" />
+    <Reference Include="0Harmony" HintPath="$(GameDir)/Modules/Bannerlord.Harmony/bin/Win64_Shipping_Client/0Harmony.dll" Private="false" />
+    <Reference Include="SOTOR" HintPath="$(GameDir)/Modules/SOTOR/bin/Win64_Shipping_Client/SOTOR.dll" Private="false" />
+    <ProjectReference Include="../Races/Races.csproj" Private="false" />
+    <ProjectReference Include="../Gameplay/Gameplay.csproj" Private="false" />
+    <EmbeddedResource Include="$(FcResourceDir)/Visuals.xml" LogicalName="FantasyCalradia.Compatibility.Visuals.xml" />
+  </ItemGroup>
+</Project>

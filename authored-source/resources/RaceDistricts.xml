@@ -1,0 +1,165 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Districts>
+  <District id="oasis" race="beastman" culture="aserai" bandits="desert_bandits_template" naval="false">
+    <Town id="town_A7">
+      <Village id="village_A7_2" />
+      <Village id="village_A7_3" />
+      <Village id="village_A7_4" />
+      <Village id="village_WSE_V012_P5" />
+    </Town>
+    <Town id="town_WSE_V09_T01" contract="{=fc_race_oath_oasis_1}Hire a fighter under the Mirage Oath ({FC_RACE_OATH_PRICE} denars)">
+      <Village id="village_WSE_V09_T01_1" />
+      <Village id="village_WSE_V09_T01_2" />
+      <Village id="village_WSE_V09_T01_3" />
+    </Town>
+  </District>
+  <District id="forge" race="dwarf" culture="sturgia" bandits="mountain_bandits_template" naval="false">
+    <Town id="town_S5">
+      <Village id="village_S5_1" />
+      <Village id="village_S5_2" />
+      <Village id="village_WSE_V08_town_S5" />
+    </Town>
+    <Town id="town_S2" contract="{=fc_race_oath_forge_1}Hire a fighter under the Deep Forge Oath ({FC_RACE_OATH_PRICE} denars)">
+      <Village id="village_S2_1" />
+      <Village id="village_S2_2" />
+      <Village id="village_WSE_V08_town_S2" />
+      <Village id="village_WSE_V012_P3" />
+    </Town>
+  </District>
+  <District id="frost" race="fc_northern_orc" culture="nord" bandits="sea_raiders_template" naval="true">
+    <Town id="town_WSE_V010_R08">
+      <Village id="village_WSE_V010_R08_1" />
+      <Village id="village_WSE_V010_R08_2" />
+      <Village id="village_WSE_V010_R08_3" />
+    </Town>
+    <Town id="town_WSE_V09_T03" contract="{=fc_race_oath_frost_1}Hire a fighter under the Storm Oath ({FC_RACE_OATH_PRICE} denars)">
+      <Village id="village_WSE_V09_T03_1" />
+      <Village id="village_WSE_V09_T03_2" />
+      <Village id="village_WSE_V09_T03_3" />
+    </Town>
+  </District>
+  <District id="steppe" race="goblin" culture="khuzait" bandits="steppe_bandits_template" naval="false">
+    <Town id="town_WSE_V09_T02" contract="{=fc_race_oath_steppe_0}Hire a fighter under the Reed Wind Oath ({FC_RACE_OATH_PRICE} denars)">
+      <Village id="village_WSE_V09_T02_1" />
+      <Village id="village_WSE_V09_T02_2" />
+      <Village id="village_WSE_V09_T02_3" />
+    </Town>
+    <Town id="town_K5" contract="{=fc_race_oath_steppe_1}Hire a fighter under the Reed Wind Oath ({FC_RACE_OATH_PRICE} denars)">
+      <Village id="village_K5_2" />
+      <Village id="village_K5_3" />
+      <Village id="village_K5_4" />
+      <Village id="village_WSE_V012_P2" />
+    </Town>
+  </District>
+  <District id="ivory" race="fc_high_elf" culture="vlandia" bandits="mountain_bandits_template" naval="false">
+    <Town id="town_V7" contract="{=fc_race_oath_ivory_0}Hire a fighter under the Ivory Lantern Oath ({FC_RACE_OATH_PRICE} denars)">
+      <Village id="village_V7_1" />
+      <Village id="village_V7_2" />
+      <Village id="village_WSE_V08_town_V7" />
+    </Town>
+    <Town id="town_V5" contract="{=fc_race_oath_ivory_1}Hire a fighter under the Ivory Lantern Oath ({FC_RACE_OATH_PRICE} denars)">
+      <Village id="village_V5_1" />
+      <Village id="village_V5_2" />
+      <Village id="village_V5_3" />
+    </Town>
+  </District>
+  <District id="foundry" race="dwarf" culture="empire" bandits="mountain_bandits_template" naval="false">
+    <Town id="town_EN2" contract="{=fc_race_oath_foundry_0}Hire a fighter under the Iron Aqueduct Oath ({FC_RACE_OATH_PRICE} denars)">
+      <Village id="village_EN2_1" />
+      <Village id="village_EN2_2" />
+      <Village id="village_WSE_EN2_01" />
+    </Town>
+    <Town id="town_EN6" contract="{=fc_race_oath_foundry_1}Hire a fighter under the Iron Aqueduct Oath ({FC_RACE_OATH_PRICE} denars)">
+      <Village id="village_EN6_1" />
+      <Village id="village_EN6_2" />
+      <Village id="village_WSE_EN6_01" />
+    </Town>
+  </District>
+  <District id="legion" race="orc" culture="empire" bandits="looters_template" naval="false">
+    <Town id="town_EW2" contract="{=fc_race_oath_legion_0}Hire a fighter under the Bronze Standard Oath ({FC_RACE_OATH_PRICE} denars)">
+      <Village id="village_EW2_2" />
+      <Village id="village_EW2_3" />
+      <Village id="village_EW2_4" />
+      <Village id="village_WSE_EW2_01" />
+    </Town>
+    <Town id="town_EW3" contract="{=fc_race_oath_legion_1}Hire a fighter under the Bronze Standard Oath ({FC_RACE_OATH_PRICE} denars)">
+      <Village id="village_EW3_2" />
+      <Village id="village_EW3_3" />
+      <Village id="village_WSE_EW3_01" />
+    </Town>
+  </District>
+  <District id="eastlight" race="fc_high_elf" culture="empire" bandits="looters_template" naval="false">
+    <Town id="town_ES1" contract="{=fc_race_oath_eastlight_0}Hire a fighter under the Dawn Court Oath ({FC_RACE_OATH_PRICE} denars)">
+      <Village id="village_ES1_2" />
+      <Village id="village_ES1_3" />
+      <Village id="village_ES1_4" />
+      <Village id="village_WSE_ES1_01" />
+    </Town>
+    <Town id="town_ES2" contract="{=fc_race_oath_eastlight_1}Hire a fighter under the Dawn Court Oath ({FC_RACE_OATH_PRICE} denars)">
+      <Village id="village_ES2_2" />
+      <Village id="village_ES2_3" />
+      <Village id="village_ES2_4" />
+    </Town>
+  </District>
+  <District id="shoal" race="lizard" culture="empire" bandits="southern_pirates_template" naval="true">
+    <Town id="town_EW4" contract="{=fc_race_oath_shoal_0}Hire a fighter under the Green Shoal Oath ({FC_RACE_OATH_PRICE} denars)">
+      <Village id="village_EW4_1" />
+      <Village id="village_EW4_3" />
+      <Village id="village_EW4_4" />
+      <Village id="village_WSE_EW4_01" />
+    </Town>
+    <Town id="town_ES3" contract="{=fc_race_oath_shoal_1}Hire a fighter under the Green Shoal Oath ({FC_RACE_OATH_PRICE} denars)">
+      <Village id="village_ES3_1" />
+      <Village id="village_ES3_2" />
+      <Village id="village_ES3_3" />
+    </Town>
+  </District>
+  <District id="amberroad" race="fc_amber_demon" culture="aserai" bandits="desert_bandits_template" naval="false">
+    <Town id="town_WSE_V010_NT01" contract="{=fc_race_oath_amberroad_0}Hire a fighter under the Amber Cinder Oath ({FC_RACE_OATH_PRICE} denars)">
+      <Village id="village_WSE_V010_NT01_1" />
+      <Village id="village_WSE_V010_NT01_2" />
+      <Village id="village_WSE_V010_NT01_3" />
+    </Town>
+    <Town id="town_WSE_V010_NT03" contract="{=fc_race_oath_amberroad_1}Hire a fighter under the Amber Cinder Oath ({FC_RACE_OATH_PRICE} denars)">
+      <Village id="village_WSE_V010_NT03_1" />
+      <Village id="village_WSE_V010_NT03_2" />
+      <Village id="village_WSE_V010_NT03_3" />
+    </Town>
+  </District>
+  <District id="nightcourt" race="fc_dark_elf" culture="empire" bandits="looters_template" naval="false">
+    <Town id="town_WSE_V011_W01" contract="{=fc_race_oath_nightcourt_0}Hire a fighter under the Indigo Veil Oath ({FC_RACE_OATH_PRICE} denars)">
+      <Village id="village_WSE_V011_W01_1" />
+      <Village id="village_WSE_V011_W01_2" />
+      <Village id="village_WSE_V011_W01_3" />
+    </Town>
+    <Town id="town_WSE_EW1" contract="{=fc_race_oath_nightcourt_1}Hire a fighter under the Indigo Veil Oath ({FC_RACE_OATH_PRICE} denars)">
+      <Village id="village_WSE_EW1_1" />
+      <Village id="village_WSE_EW1_2" />
+      <Village id="village_WSE_EW1_3" />
+    </Town>
+  </District>
+  <Homeland town="town_B2" owner="clan_battania_2" district="woodland" race="elf" male_recruit="fc_free_volunteer" female_recruit="fc_free_volunteer_female" modular_cape="bb_hood_lowered" />
+  <Homeland town="town_WSE_V011_B01" owner="clan_battania_2" district="woodland" race="elf" male_recruit="fc_free_volunteer" female_recruit="fc_free_volunteer_female" modular_cape="bb_hood_lowered" />
+  <Homeland town="town_A7" owner="clan_aserai_5" district="oasis" race="beastman" male_recruit="fc_free_district_oasis_recruit_m" female_recruit="fc_free_district_oasis_recruit_f" modular_cape="" />
+  <Homeland town="town_WSE_V09_T01" owner="clan_aserai_1" district="oasis" race="beastman" male_recruit="fc_free_district_oasis_recruit_m" female_recruit="fc_free_district_oasis_recruit_f" modular_cape="" />
+  <Homeland town="town_S5" owner="clan_sturgia_3" district="forge" race="dwarf" male_recruit="fc_free_district_forge_recruit_m" female_recruit="fc_free_district_forge_recruit_f" modular_cape="" />
+  <Homeland town="town_S2" owner="clan_sturgia_1" district="forge" race="dwarf" male_recruit="fc_free_district_forge_recruit_m" female_recruit="fc_free_district_forge_recruit_f" modular_cape="" />
+  <Homeland town="town_WSE_V010_R08" owner="clan_nord_9" district="frost" race="fc_northern_orc" male_recruit="fc_free_district_frost_recruit_m" female_recruit="fc_free_district_frost_recruit_f" modular_cape="" />
+  <Homeland town="town_WSE_V09_T03" owner="clan_nord_4" district="frost" race="fc_northern_orc" male_recruit="fc_free_district_frost_recruit_m" female_recruit="fc_free_district_frost_recruit_f" modular_cape="" />
+  <Homeland town="town_WSE_V09_T02" owner="clan_khuzait_9" district="steppe" race="goblin" male_recruit="fc_free_district_steppe_recruit_m" female_recruit="fc_free_district_steppe_recruit_f" modular_cape="" />
+  <Homeland town="town_K5" owner="clan_khuzait_1" district="steppe" race="goblin" male_recruit="fc_free_district_steppe_recruit_m" female_recruit="fc_free_district_steppe_recruit_f" modular_cape="" />
+  <Homeland town="town_V7" owner="clan_vlandia_4" district="ivory" race="fc_high_elf" male_recruit="fc_free_district_ivory_recruit_m" female_recruit="fc_free_district_ivory_recruit_f" modular_cape="bb_hood_lowered_wide" />
+  <Homeland town="town_V5" owner="clan_vlandia_1" district="ivory" race="fc_high_elf" male_recruit="fc_free_district_ivory_recruit_m" female_recruit="fc_free_district_ivory_recruit_f" modular_cape="bb_hood_lowered_wide" />
+  <Homeland town="town_EN2" owner="clan_empire_north_1" district="foundry" race="dwarf" male_recruit="fc_free_district_foundry_recruit_m" female_recruit="fc_free_district_foundry_recruit_f" modular_cape="" />
+  <Homeland town="town_EN6" owner="clan_empire_north_4" district="foundry" race="dwarf" male_recruit="fc_free_district_foundry_recruit_m" female_recruit="fc_free_district_foundry_recruit_f" modular_cape="" />
+  <Homeland town="town_EW2" owner="clan_empire_west_1" district="legion" race="orc" male_recruit="fc_free_district_legion_recruit_m" female_recruit="fc_free_district_legion_recruit_f" modular_cape="" />
+  <Homeland town="town_EW3" owner="clan_empire_west_1" district="legion" race="orc" male_recruit="fc_free_district_legion_recruit_m" female_recruit="fc_free_district_legion_recruit_f" modular_cape="" />
+  <Homeland town="town_ES1" owner="clan_empire_south_3" district="eastlight" race="fc_high_elf" male_recruit="fc_free_district_eastlight_recruit_m" female_recruit="fc_free_district_eastlight_recruit_f" modular_cape="bb_dagged_hood_1_wide_alt" />
+  <Homeland town="town_ES2" owner="clan_empire_south_4" district="eastlight" race="fc_high_elf" male_recruit="fc_free_district_eastlight_recruit_m" female_recruit="fc_free_district_eastlight_recruit_f" modular_cape="bb_dagged_hood_1_wide_alt" />
+  <Homeland town="town_EW4" owner="clan_empire_west_2" district="shoal" race="lizard" male_recruit="fc_free_district_shoal_recruit_m" female_recruit="fc_free_district_shoal_recruit_f" modular_cape="" />
+  <Homeland town="town_ES3" owner="clan_empire_south_2" district="shoal" race="lizard" male_recruit="fc_free_district_shoal_recruit_m" female_recruit="fc_free_district_shoal_recruit_f" modular_cape="" />
+  <Homeland town="town_WSE_V010_NT01" owner="clan_aserai_8" district="amberroad" race="fc_amber_demon" male_recruit="fc_free_district_amberroad_recruit_m" female_recruit="fc_free_district_amberroad_recruit_f" modular_cape="" />
+  <Homeland town="town_WSE_V010_NT03" owner="clan_aserai_9" district="amberroad" race="fc_amber_demon" male_recruit="fc_free_district_amberroad_recruit_m" female_recruit="fc_free_district_amberroad_recruit_f" modular_cape="" />
+  <Homeland town="town_WSE_V011_W01" owner="clan_empire_west_5" district="nightcourt" race="fc_dark_elf" male_recruit="fc_free_district_nightcourt_recruit_m" female_recruit="fc_free_district_nightcourt_recruit_f" modular_cape="bb_dagged_hood_1_alt" />
+  <Homeland town="town_WSE_EW1" owner="clan_empire_west_4" district="nightcourt" race="fc_dark_elf" male_recruit="fc_free_district_nightcourt_recruit_m" female_recruit="fc_free_district_nightcourt_recruit_f" modular_cape="bb_dagged_hood_1_alt" />
+</Districts>

@@ -1,0 +1,105 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Districts>
+  <Visuals>
+    <Fit item="leather_strips_over_padded_robe" base="sarranid_gambeson_v1" normal="sarranid_gambeson_v1_converted" slim="sarranid_gambeson_v1_converted_slim" source="converted" />
+    <Fit item="long_padded_robe" base="sarranid_gambeson_v2" normal="sarranid_gambeson_v2_converted" slim="sarranid_gambeson_v2_converted_slim" source="converted" />
+    <Fit item="battania_brass_plate_armor" base="battania_brass_plate_armor" normal="battania_brass_plate_armor_converted" slim="battania_brass_plate_armor_converted_slim" source="converted" />
+    <Fit item="coat_of_plates_over_mail" base="tunic_ironplate_armor" normal="tunic_ironplate_armor_converted" slim="tunic_ironplate_armor_converted_slim" source="converted" />
+    <Fit item="sturgian_fortified_armor" base="sturgian_fortified_armor" normal="sturgian_fortified_armor_converted" slim="sturgian_fortified_armor_converted_slim" source="converted" />
+    <Fit item="peasant_costume" base="peasant_costume_a" normal="peasant_costume_a_converted" slim="peasant_costume_a_converted_slim" source="converted" />
+    <Fit item="bb_gambeson_1" base="bb_gambeson_1" normal="" slim="bb_gambeson_1_slim" source="sleeve" />
+    <Fit item="bb_gambeson_tc" base="bb_gambeson_tc" normal="" slim="bb_gambeson_tc_slim" source="sleeve" />
+    <Fit item="bb_gambeson_tabard_1" base="bb_gambeson_tabard_1" normal="" slim="bb_gambeson_tabard_1_slim" source="sleeve" />
+    <Fit item="bb_gambeson_tabard_2" base="bb_gambeson_tabard_2" normal="" slim="bb_gambeson_tabard_2_slim" source="sleeve" />
+    <Fit item="bb_gambeson_tabard_heraldry" base="bb_gambeson_tabard_heraldry" normal="" slim="bb_gambeson_tabard_heraldry_slim" source="sleeve" />
+    <Fit item="bb_gambeson_breastplate" base="bb_gambeson_breastplate" normal="" slim="bb_gambeson_breastplate_slim" source="sleeve" />
+    <Fit item="bb_gambeson_breastplate_tc" base="bb_gambeson_breastplate" normal="" slim="bb_gambeson_breastplate_slim" source="sleeve" />
+    <Fit item="bb_overcoat_1" base="bb_overcoat_1" normal="" slim="bb_overcoat_1_slim" source="sleeve" />
+    <Fit item="bb_overcoat_2" base="bb_overcoat_2" normal="" slim="bb_overcoat_2_slim" source="sleeve" />
+    <Fit item="bb_overcoat_3" base="bb_overcoat_3" normal="" slim="bb_overcoat_3_slim" source="sleeve" />
+    <Fit item="bb_overcoat_heraldry" base="bb_overcoat_heraldry" normal="" slim="bb_overcoat_heraldry_slim" source="sleeve" />
+    <Fit item="bb_overcoat_heraldry_2" base="bb_overcoat_heraldry_2" normal="" slim="bb_overcoat_heraldry_2_slim" source="sleeve" />
+    <Fit item="bb_surcoat_gambeson" base="bb_surcoat_gambeson" normal="" slim="bb_surcoat_gambeson_slim" source="sleeve" />
+    <Fit item="bb_surcoat_gambeson_heraldry" base="bb_surcoat_gambeson_heraldry" normal="" slim="bb_surcoat_gambeson_heraldry_slim" source="sleeve" />
+    <Fit item="bb_surcoat_gambeson_alt" base="bb_surcoat_gambeson_alt" normal="" slim="bb_surcoat_gambeson_alt_slim" source="sleeve" />
+    <Fit item="bb_surcoat_gambeson_alt_heraldry" base="bb_surcoat_gambeson_alt_heraldry" normal="" slim="bb_surcoat_gambeson_alt_heraldry_slim" source="sleeve" />
+    <Fit item="bb_jupon_sleeved" base="bb_jupon_sleeved" normal="" slim="bb_jupon_sleeved_slim" source="sleeve" />
+    <Fit item="bb_kastenbrust_t1" base="bb_kastenbrust_t1" normal="" slim="bb_kastenbrust_t1_slim" source="sleeve" />
+    <Fit item="bb_gambeson_chains" base="bb_gambeson_chains" normal="" slim="bb_gambeson_chains_slim" source="sleeve" />
+    <Fit item="bb_gambeson_chains_tc" base="bb_gambeson_chains" normal="" slim="bb_gambeson_chains_slim" source="sleeve" />
+    <Fit item="bb_gambeson_breastplate_chains" base="bb_gambeson_breastplate_chains" normal="" slim="bb_gambeson_breastplate_chains_slim" source="sleeve" />
+    <Fit item="bb_gambeson_breastplate_chains_tc" base="bb_gambeson_breastplate_chains" normal="" slim="bb_gambeson_breastplate_chains_slim" source="sleeve" />
+    <Fit item="bb_maille_hauberk" base="bb_maille_hauberk" normal="" slim="bb_maille_hauberk_slim" source="sleeve" />
+    <Fit item="bb_civ_garment_1" base="bb_civ_garment_1" normal="" slim="bb_civ_garment_1_slim" source="sleeve" />
+    <Fit item="bb_civ_garment_1_alt" base="bb_civ_garment_1_alt" normal="" slim="bb_civ_garment_1_alt_slim" source="sleeve" />
+    <Fit item="bb_civ_garment_1_royal" base="bb_civ_garment_1_royal" normal="" slim="bb_civ_garment_1_royal_slim" source="sleeve" />
+    <Fit item="bb_civ_garment_1_royal_alt" base="bb_civ_garment_1_royal_alt" normal="" slim="bb_civ_garment_1_royal_alt_slim" source="sleeve" />
+    <Fit item="bb_overcoat_royal" base="bb_overcoat_royal" normal="" slim="bb_overcoat_royal_slim" source="sleeve" />
+    <Fit item="drake_knight_armor_blue_m" base="drake knight armor m blue" normal="drake knight armor blue" slim="drake knight armor blue" source="matched" />
+    <Fit item="drake_knight_armor_m" base="drake knight armor m" normal="drake knight armor" slim="drake knight armor" source="matched" />
+    <Fit item="drake_knight_armor_old_m" base="drake knight armor m old" normal="drake knight armor old" slim="drake knight armor old" source="matched" />
+    <Fit item="drake_knight_armor_red_m" base="drake knight armor m red" normal="drake knight armor red" slim="drake knight armor red" source="matched" />
+    <Fit item="drake_knight_armor_silver_m" base="drake knight armor m silver" normal="drake knight armor sl" slim="drake knight armor sl" source="matched" />
+    <Fit item="drake_knight_boots_blue_m" base="drake knight boots m blue" normal="drake knight boots blue" slim="drake knight boots blue" source="matched" />
+    <Fit item="drake_knight_boots_m" base="drake knight boots m" normal="drake knight boots" slim="drake knight boots" source="matched" />
+    <Fit item="drake_knight_boots_old_m" base="drake knight boots m old" normal="drake knight boots old" slim="drake knight boots old" source="matched" />
+    <Fit item="drake_knight_boots_red_m" base="drake knight boots m red" normal="drake knight boots red" slim="drake knight boots red" source="matched" />
+    <Fit item="drake_knight_boots_silver_m" base="drake knight boots m silver" normal="drake knight boots sl" slim="drake knight boots sl" source="matched" />
+    <Fit item="drake_knight_gauntlets_blue_m" base="drake knight gauntlets m blue" normal="drake knight gauntlets blue" slim="drake knight gauntlets blue" source="matched" />
+    <Fit item="drake_knight_gauntlets_m" base="drake knight gauntlets m" normal="drake knight gauntlets" slim="drake knight gauntlets" source="matched" />
+    <Fit item="drake_knight_gauntlets_old_m" base="drake knight gauntlets m old" normal="drake knight gauntlets old" slim="drake knight gauntlets old" source="matched" />
+    <Fit item="drake_knight_gauntlets_red_m" base="drake knight gauntlets m red" normal="drake knight gauntlets red" slim="drake knight gauntlets red" source="matched" />
+    <Fit item="drake_knight_gauntlets_silver_m" base="drake knight gauntlets m silver" normal="drake knight gauntlets sl" slim="drake knight gauntlets sl" source="matched" />
+    <Fit item="drake_knight_helmet_blue_m" base="drake knight helmet m blue" normal="drake knight helmet blue" slim="drake knight helmet blue" source="matched" />
+    <Fit item="drake_knight_helmet_m" base="drake knight helmet m" normal="drake knight helmet" slim="drake knight helmet" source="matched" />
+    <Fit item="drake_knight_helmet_old_m" base="drake knight helmet m old" normal="drake knight helmet old" slim="drake knight helmet old" source="matched" />
+    <Fit item="drake_knight_helmet_red_m" base="drake knight helmet m red" normal="drake knight helmet red" slim="drake knight helmet red" source="matched" />
+    <Fit item="drake_knight_helmet_silver_m" base="drake knight helmet m silver" normal="drake knight helmet sl" slim="drake knight helmet sl" source="matched" />
+    <Fit item="drake_knight_shoulders_blue_m" base="drake knight shoulders m blue" normal="drake knight shoulders blue" slim="drake knight shoulders blue" source="matched" />
+    <Fit item="drake_knight_shoulders_m" base="drake knight shoulders m" normal="drake knight shoulders" slim="drake knight shoulders" source="matched" />
+    <Fit item="drake_knight_shoulders_old_m" base="drake knight shoulders m old" normal="drake knight shoulders old" slim="drake knight shoulders old" source="matched" />
+    <Fit item="drake_knight_shoulders_red_m" base="drake knight shoulders m red" normal="drake knight shoulders red" slim="drake knight shoulders red" source="matched" />
+    <Fit item="drake_knight_shoulders_silver_m" base="drake knight shoulders m silver" normal="drake knight shoulders sl" slim="drake knight shoulders sl" source="matched" />
+    <Fit item="gadrian_armor_m" base="gadrian_armor_m" normal="gadrian_armor_f" slim="gadrian_armor_f" source="matched" />
+    <Fit item="gadrian_boots_m" base="gadrian_boots_m" normal="gadrian_boots_f" slim="gadrian_boots_f" source="matched" />
+    <Fit item="gadrian_gauntlets_m" base="gadrian_gauntlets_m" normal="gadrian_gauntlets_f" slim="gadrian_gauntlets_f" source="matched" />
+    <Fit item="gadrian_shoulders_cloak" base="gadrian_shoulders_cloak" normal="gadrian_shoulders_cloak_f" slim="gadrian_shoulders_cloak_f" source="matched" />
+    <Fit item="gadrian_shoulders_m" base="gadrian_shoulders_m" normal="gadrian_shoulders_f" slim="gadrian_shoulders_f" source="matched" />
+    <Warm mesh="bd_banner_b" tableau="false" team="false" />
+    <Warm mesh="ivy_european_03" tableau="false" team="false" />
+    <Warm mesh="tree_forest_beech_young_c" tableau="false" team="false" />
+    <Warm mesh="bd_lantern_sturgia_a" tableau="false" team="false" />
+    <Warm mesh="AR_aserai_scale_armor_a" tableau="false" team="true" />
+    <Warm mesh="AR_aserai_scale_armor_a_converted_slim" tableau="false" team="true" />
+    <Warm mesh="AR_aserai_scale_armor_a_converted" tableau="false" team="true" />
+    <Warm mesh="AR_sturgia_armor_e" tableau="false" team="true" />
+    <Warm mesh="AR_sturgia_armor_e_converted_slim" tableau="false" team="true" />
+    <Warm mesh="AR_sturgia_armor_e_converted" tableau="false" team="true" />
+    <Warm mesh="AR_empire_horseman_armor_d" tableau="false" team="true" />
+    <Warm mesh="AR_empire_horseman_armor_d_converted_slim" tableau="false" team="true" />
+    <Warm mesh="AR_empire_horseman_armor_d_converted" tableau="false" team="true" />
+    <Warm mesh="AR_battania_armor_r" tableau="false" team="true" />
+    <Warm mesh="AR_battania_armor_r_converted_slim" tableau="false" team="true" />
+    <Warm mesh="AR_battania_armor_r_converted" tableau="false" team="true" />
+    <Warm mesh="DZ_khuzait_armor_a" tableau="false" team="true" />
+    <Warm mesh="DZ_khuzait_armor_a_converted_slim" tableau="false" team="true" />
+    <Warm mesh="DZ_khuzait_armor_a_converted" tableau="false" team="true" />
+    <Warm mesh="TV_empire_armor_p" tableau="false" team="true" />
+    <Warm mesh="TV_empire_armor_p_converted_slim" tableau="false" team="true" />
+    <Warm mesh="TV_empire_armor_p_converted" tableau="false" team="true" />
+    <Warm mesh="AO_empire_armor_b" tableau="false" team="true" />
+    <Warm mesh="AO_empire_armor_b_converted_slim" tableau="false" team="true" />
+    <Warm mesh="AO_empire_armor_b_converted" tableau="false" team="true" />
+    <Warm mesh="AR_aserai_scale_armor_c" tableau="false" team="true" />
+    <Warm mesh="AR_aserai_scale_armor_c_converted_slim" tableau="false" team="true" />
+    <Warm mesh="AR_aserai_scale_armor_c_converted" tableau="false" team="true" />
+    <Warm mesh="TV_empire_armor_f" tableau="false" team="true" />
+    <Warm mesh="TV_empire_armor_f_converted_slim" tableau="false" team="true" />
+    <Warm mesh="TV_empire_armor_f_converted" tableau="false" team="true" />
+    <Warm mesh="AO_sturgia_armor_c" tableau="false" team="true" />
+    <Warm mesh="AO_sturgia_armor_c_converted_slim" tableau="false" team="true" />
+    <Warm mesh="AO_sturgia_armor_c_converted" tableau="false" team="true" />
+    <Warm mesh="TV_vlandia_armor_v" tableau="false" team="true" />
+    <Warm mesh="TV_vlandia_armor_v_converted_slim" tableau="false" team="true" />
+  </Visuals>
+</Districts>

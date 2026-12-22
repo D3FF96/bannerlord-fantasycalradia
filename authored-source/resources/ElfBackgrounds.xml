@@ -1,0 +1,163 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Backgrounds race="elf" culture="battania">
+  <Stage id="narrative_parent_menu" renown="0">
+    <Choice id="fc_battania_background_oathkeepers" preview="battania_retainer_option" attribute="social">
+      <Name>{=fc_battania_background_oathkeepers_name}Keepers of the Grove Oath</Name>
+      <Description>{=fc_battania_background_oathkeepers_description}Your forest-elf family kept the oaths sworn in the High Grove. At Glanys you learned the watch calls and listened as humans and elves pledged to keep the roads open together.</Description>
+      <Skill>Bow</Skill>
+      <Skill>Leadership</Skill>
+    </Choice>
+    <Choice id="fc_battania_background_healers" preview="battania_healer_option" attribute="intelligence">
+      <Name>{=fc_battania_background_healers_name}Healers of Lindorn Spring</Name>
+      <Description>{=fc_battania_background_healers_description}At the spring your family cleaned wounds, dried herbs and sent guides to fetch people too sick to walk. A stranger at the door received the same care as a cousin.</Description>
+      <Skill>Medicine</Skill>
+      <Skill>Scouting</Skill>
+    </Choice>
+    <Choice id="fc_battania_background_bowyers" preview="battania_artisan_option" attribute="endurance">
+      <Name>{=fc_battania_background_bowyers_name}Bowyers of Lithrig</Name>
+      <Description>{=fc_battania_background_bowyers_description}Your family marked each piece of yew with the season it was cut. You watched them wait years for a stave to dry, then check its bend before the first arrow left the string.</Description>
+      <Skill>Crafting</Skill>
+      <Skill>Bow</Skill>
+    </Choice>
+    <Choice id="fc_battania_background_foresters" preview="battania_hunter_option" attribute="cunning">
+      <Name>{=fc_battania_background_foresters_name}Foresters of the Alder Vales</Name>
+      <Description>{=fc_battania_background_foresters_description}Your family walked the boundary paths after each storm. You learned which fallen branches marked a closed route and how to find firm ground in a flooded wood.</Description>
+      <Skill>Scouting</Skill>
+      <Skill>Athletics</Skill>
+    </Choice>
+    <Choice id="fc_battania_background_ferrymen" preview="battania_bard_option" attribute="social">
+      <Name>{=fc_battania_background_ferrymen_name}Ferryfolk of Llyn Tywal</Name>
+      <Description>{=fc_battania_background_ferrymen_description}Your household carried potters, fishers and merchants across the shallows. At the landing you heard news from every market and learned how to settle an argument over a fare before the next crossing.</Description>
+      <Skill>Trade</Skill>
+      <Skill>Charm</Skill>
+    </Choice>
+  </Stage>
+  <Stage id="narrative_childhood_menu" renown="0">
+    <Choice id="fc_battania_background_trail_marks" preview="childhood_leadership_option" attribute="cunning">
+      <Name>{=fc_battania_background_trail_marks_name}your skill at reading trail marks.</Name>
+      <Description>{=fc_battania_background_trail_marks_description}You could read cut branches and stacks of stones. Whenever rain washed the paths away, the other children asked you to lead them home.</Description>
+      <Skill>Scouting</Skill>
+      <Skill>Athletics</Skill>
+    </Choice>
+    <Choice id="fc_battania_background_reed_bow" preview="childhood_detail_option" attribute="control">
+      <Name>{=fc_battania_background_reed_bow_name}your aim with a reed bow.</Name>
+      <Description>{=fc_battania_background_reed_bow_description}You practiced on hanging scraps of bark when the wind came up from the lake. Soon you could wait for the right moment and hit a target on the move.</Description>
+      <Skill>Bow</Skill>
+      <Skill>Throwing</Skill>
+    </Choice>
+    <Choice id="fc_battania_background_market_weights" preview="childhood_smart_option" attribute="intelligence">
+      <Name>{=fc_battania_background_market_weights_name}your head for weights and measures.</Name>
+      <Description>{=fc_battania_background_market_weights_description}At the lower market you compared traders' weights and mended a little balance scale. Adults soon brought their measures over for you to check.</Description>
+      <Skill>Trade</Skill>
+      <Skill>Engineering</Skill>
+    </Choice>
+    <Choice id="fc_battania_background_settle_quarrels" preview="childhood_leader_option" attribute="social">
+      <Name>{=fc_battania_background_settle_quarrels_name}your knack for settling quarrels.</Name>
+      <Description>{=fc_battania_background_settle_quarrels_description}When friends from the village and town quarreled over a game, you listened to both sides and found rules everyone could agree on.</Description>
+      <Skill>Charm</Skill>
+      <Skill>Leadership</Skill>
+    </Choice>
+    <Choice id="fc_battania_background_pack_ponies" preview="childhood_horse_option" attribute="endurance">
+      <Name>{=fc_battania_background_pack_ponies_name}your patience with pack ponies.</Name>
+      <Description>{=fc_battania_background_pack_ponies_description}You led the youngest ponies through shallow water. At the end of each outing you checked their feet and cleaned the sores left by their harness.</Description>
+      <Skill>Riding</Skill>
+      <Skill>Medicine</Skill>
+    </Choice>
+  </Stage>
+  <Stage id="narrative_education_menu" renown="0">
+    <Choice id="fc_battania_background_season_yew" preview="education_smith_option" attribute="endurance">
+      <Name>{=fc_battania_background_season_yew_name}apprenticed to a bowyer in Lithrig.</Name>
+      <Description>{=fc_battania_background_season_yew_description}You sorted seasoned yew, cut notches and tested each bow at the edge of the grove. Your master made you shoot every bow you helped finish.</Description>
+      <Skill>Crafting</Skill>
+      <Skill>Bow</Skill>
+    </Choice>
+    <Choice id="fc_battania_background_mend_crossings" preview="education_engineer_option" attribute="intelligence">
+      <Name>{=fc_battania_background_mend_crossings_name}helped repair the valley crossings.</Name>
+      <Description>{=fc_battania_background_mend_crossings_description}Winter floods took the planks from two footbridges. You learned to size timber and brace the crossings before the spring caravans arrived.</Description>
+      <Skill>Engineering</Skill>
+      <Skill>Crafting</Skill>
+    </Choice>
+    <Choice id="fc_battania_background_spring_remedies" preview="education_doctor_option" attribute="intelligence">
+      <Name>{=fc_battania_background_spring_remedies_name}learned remedies at Lindorn Spring.</Name>
+      <Description>{=fc_battania_background_spring_remedies_description}You gathered bark and roots from shaded ravines, measured doses and helped treat the cuts brought home by the watch.</Description>
+      <Skill>Medicine</Skill>
+      <Skill>Scouting</Skill>
+    </Choice>
+    <Choice id="fc_battania_background_survey_paths" preview="education_hunter_option" attribute="cunning">
+      <Name>{=fc_battania_background_survey_paths_name}charted paths for the Aster watch.</Name>
+      <Description>{=fc_battania_background_survey_paths_description}The watch asked you to note where a party could cross unseen and where it could be spotted from the hills. Your notes helped pick the road for the next autumn patrol.</Description>
+      <Skill>Scouting</Skill>
+      <Skill>Tactics</Skill>
+    </Choice>
+    <Choice id="fc_battania_background_keep_ledger" preview="education_merchant_option" attribute="social">
+      <Name>{=fc_battania_background_keep_ledger_name}kept a stall ledger in Glanys.</Name>
+      <Description>{=fc_battania_background_keep_ledger_description}You recorded each sack of grain and each bow stave offered on credit. By harvest you could tell which stock would run out before the next caravan.</Description>
+      <Skill>Trade</Skill>
+      <Skill>Steward</Skill>
+    </Choice>
+  </Stage>
+  <Stage id="narrative_youth_menu" renown="0">
+    <Choice id="fc_battania_background_aster_archer" preview="youth_guard_garrisons_register_option" attribute="control">
+      <Name>{=fc_battania_background_aster_archer_name}stood watch as an archer at Aster.</Name>
+      <Description>{=fc_battania_background_aster_archer_description}You learned the distances between trail posts and drilled with archers from several villages. Each pair was responsible for a path the others could not see.</Description>
+      <Skill>Bow</Skill>
+      <Skill>Tactics</Skill>
+    </Choice>
+    <Choice id="fc_battania_background_gate_spear" preview="youth_servant_second_option" attribute="vigor">
+      <Name>{=fc_battania_background_gate_spear_name}trained with the spears of Pendraic Gate.</Name>
+      <Description>{=fc_battania_background_gate_spear_description}At the gate you learned to hold a narrow approach with a spear and draw a shorter weapon when someone broke through your line.</Description>
+      <Skill>Polearm</Skill>
+      <Skill>OneHanded</Skill>
+    </Choice>
+    <Choice id="fc_battania_background_vale_outrider" preview="youth_hearth_option" attribute="endurance">
+      <Name>{=fc_battania_background_vale_outrider_name}rode ahead of the vale patrols.</Name>
+      <Description>{=fc_battania_background_vale_outrider_description}You took a pony along the ridges above the alder woods. It carried you as far as the track allowed, and you marked the rest of the route on foot.</Description>
+      <Skill>Riding</Skill>
+      <Skill>Scouting</Skill>
+    </Choice>
+    <Choice id="fc_battania_background_caravan_quartermaster" preview="youth_envoys_guard_second_option" attribute="intelligence">
+      <Name>{=fc_battania_background_caravan_quartermaster_name}provisioned caravans on the Tywal road.</Name>
+      <Description>{=fc_battania_background_caravan_quartermaster_description}The escort captain trusted you with the feed, grain and spare harness. You learned what a late shipment cost and which villages could sell you supplies in winter.</Description>
+      <Skill>Steward</Skill>
+      <Skill>Trade</Skill>
+    </Choice>
+    <Choice id="fc_battania_background_warden_messenger" preview="youth_camp_option" attribute="social">
+      <Name>{=fc_battania_background_warden_messenger_name}carried sealed messages for the wardens.</Name>
+      <Description>{=fc_battania_background_warden_messenger_description}You brought word to the villages even when the watch changed its patrols. Knowing whom to ask quietly was as useful as knowing which gate was still open.</Description>
+      <Skill>Charm</Skill>
+      <Skill>Roguery</Skill>
+    </Choice>
+  </Stage>
+  <Stage id="narrative_adulthood_menu" renown="5">
+    <Choice id="fc_battania_background_hold_the_pass" preview="adulthood_defeated_enemy_option" attribute="vigor">
+      <Name>{=fc_battania_background_hold_the_pass_name}you held the pass until help arrived.</Name>
+      <Description>{=fc_battania_background_hold_the_pass_description}During a raid you stood with the last defenders at Pendraic. You set a second line behind the gate and kept the retreat clear until the relief party arrived.</Description>
+      <Skill>Polearm</Skill>
+      <Skill>Tactics</Skill>
+    </Choice>
+    <Choice id="fc_battania_background_find_the_caravan" preview="adulthood_manhunt_option" attribute="cunning">
+      <Name>{=fc_battania_background_find_the_caravan_name}you brought home a lost caravan.</Name>
+      <Description>{=fc_battania_background_find_the_caravan_description}A storm cut off a caravan in the northern woods. You took volunteers along an old route and led the drivers back before nightfall.</Description>
+      <Skill>Scouting</Skill>
+      <Skill>Leadership</Skill>
+    </Choice>
+    <Choice id="fc_battania_background_make_the_bows" preview="adulthood_workshop_option" attribute="intelligence">
+      <Name>{=fc_battania_background_make_the_bows_name}you filled the watch's winter order.</Name>
+      <Description>{=fc_battania_background_make_the_bows_description}The bowyers were short of dry wood. You found enough yew from three workshops, shared the work among the crews and delivered the bows before the pass closed.</Description>
+      <Skill>Crafting</Skill>
+      <Skill>Trade</Skill>
+    </Choice>
+    <Choice id="fc_battania_background_save_the_crossing" preview="adulthood_saved_village_option" attribute="intelligence">
+      <Name>{=fc_battania_background_save_the_crossing_name}you saved the ferry landing from a flood.</Name>
+      <Description>{=fc_battania_background_save_the_crossing_description}As the lake rose, you organized boats and timber to protect the landing. Grain still reached the far shore that week, and the quay stood through winter.</Description>
+      <Skill>Engineering</Skill>
+      <Skill>Steward</Skill>
+    </Choice>
+    <Choice id="fc_battania_background_make_the_compact" preview="adulthood_nice_person_option" attribute="social">
+      <Name>{=fc_battania_background_make_the_compact_name}you brokered a compact at the lower market.</Name>
+      <Description>{=fc_battania_background_make_the_compact_description}A dispute over stall fees threatened to close the market. You brought the elven bowyers and human potters to the same table and found a rate both could afford.</Description>
+      <Skill>Charm</Skill>
+      <Skill>Leadership</Skill>
+    </Choice>
+  </Stage>
+</Backgrounds>

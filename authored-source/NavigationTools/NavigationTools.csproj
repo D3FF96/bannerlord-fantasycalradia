@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>FantasyCalradia.NavigationTools</AssemblyName>
+    <BannerlordDir Condition="'$(BannerlordDir)' == ''">D:\Games\Mount &amp; Blade II Bannerlord</BannerlordDir>
+    <ClientBin>$(BannerlordDir)\bin\Win64_Shipping_Client</ClientBin>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="0Harmony" HintPath="$(BannerlordDir)\Modules\Bannerlord.Harmony\bin\Win64_Shipping_Client\0Harmony.dll" Private="false" />
+    <Reference Include="NavalDLC" HintPath="$(BannerlordDir)\Modules\NavalDLC\bin\Win64_Shipping_Client\NavalDLC.dll" Private="false" />
+    <Reference Include="TaleWorlds.Library" HintPath="$(ClientBin)\TaleWorlds.Library.dll" Private="false" />
+    <Reference Include="TaleWorlds.Core" HintPath="$(ClientBin)\TaleWorlds.Core.dll" Private="false" />
+    <Reference Include="TaleWorlds.ObjectSystem" HintPath="$(ClientBin)\TaleWorlds.ObjectSystem.dll" Private="false" />
+    <Reference Include="TaleWorlds.CampaignSystem" HintPath="$(ClientBin)\TaleWorlds.CampaignSystem.dll" Private="false" />
+    <Reference Include="TaleWorlds.MountAndBlade" HintPath="$(ClientBin)\TaleWorlds.MountAndBlade.dll" Private="false" />
+  </ItemGroup>
+</Project>

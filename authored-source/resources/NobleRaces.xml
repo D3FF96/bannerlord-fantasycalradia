@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<NobleRaces>
+  <Noble id="lord_1_10" race="lizard" />
+  <Noble id="lord_1_155" race="lizard" />
+  <Noble id="lord_1_177" race="fc_high_elf" />
+  <Noble id="lord_1_1_2" race="dwarf" />
+  <Noble id="lord_1_25" race="lizard" />
+  <Noble id="lord_1_30" race="fc_high_elf" />
+  <Noble id="lord_1_30_1" race="fc_high_elf" />
+  <Noble id="lord_1_34" race="orc" />
+  <Noble id="lord_1_39" race="fc_high_elf" />
+  <Noble id="lord_1_411" race="dwarf" />
+  <Noble id="lord_1_45_2" race="fc_dark_elf" />
+  <Noble id="lord_1_46_1" race="fc_dark_elf" />
+  <Noble id="lord_1_48_1" race="lizard" />
+  <Noble id="lord_1_57_1" race="fc_dark_elf" />
+  <Noble id="lord_1_64" race="dwarf" />
+  <Noble id="lord_1_75" race="orc" />
+  <Noble id="lord_2_12" race="dwarf" />
+  <Noble id="lord_2_121" race="dwarf" />
+  <Noble id="lord_2_13_2" race="dwarf" />
+  <Noble id="lord_2_7" race="dwarf" />
+  <Noble id="lord_3_10" race="beastman" />
+  <Noble id="lord_3_17" race="beastman" />
+  <Noble id="lord_3_21_1" race="beastman" />
+  <Noble id="lord_3_22" race="fc_amber_demon" />
+  <Noble id="lord_3_22_2" race="fc_amber_demon" />
+  <Noble id="lord_3_7" race="beastman" />
+  <Noble id="lord_4_10" race="fc_high_elf" />
+  <Noble id="lord_4_141" race="fc_high_elf" />
+  <Noble id="lord_4_16_1" race="fc_high_elf" />
+  <Noble id="lord_4_181" race="fc_high_elf" />
+  <Noble id="lord_5_11" race="elf" />
+  <Noble id="lord_5_12" race="elf" />
+  <Noble id="lord_5_3" race="elf" />
+  <Noble id="lord_5_5" race="elf" />
+  <Noble id="lord_6_10" race="goblin" />
+  <Noble id="lord_6_13" race="goblin" />
+  <Noble id="lord_7_14_2" race="fc_northern_orc" />
+  <Noble id="lord_7_16" race="fc_northern_orc" />
+  <Noble id="lord_7_27" race="fc_northern_orc" />
+  <Noble id="lord_7_28" race="fc_northern_orc" />
+  <Noble id="lord_A9_u" race="fc_amber_demon" />
+  <Noble id="lord_K9_c1" race="goblin" />
+</NobleRaces>

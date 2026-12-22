@@ -1,0 +1,200 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Courtyards>
+  <Layout settlement="town_B2" scene="battania_town_e">
+    <Prop mesh="bd_banner_b" x="809.346" y="427.383" z="69.004" yaw="-0.5" scale="1.2" color="416b46" />
+    <Prop mesh="bd_banner_b" x="818.346" y="429.383" z="69.004" yaw="-0.5" scale="1.2" color="416b46" />
+    <Prop mesh="bd_table_a" x="818.646" y="414.783" z="69.004" yaw="0.8" scale="1" />
+    <Prop mesh="bd_basket_a" x="819.746" y="415.083" z="69.004" yaw="0.8" scale="0.8" />
+    <Prop mesh="awning_arbor_a" x="821.046" y="414.083" z="69.004" yaw="0.8" scale="0.95" color="546a44" />
+    <Prop mesh="bd_pole_3m" x="821.946" y="412.383" z="69.004" yaw="0.15" scale="0.8" color="58452e" />
+    <Prop mesh="bd_lantern_sturgia_a" x="821.996" y="412.383" z="69.004" yaw="1.1" scale="0.8" lift="2.15" color="a9d887" />
+    <Prop mesh="ivy_european_03" x="821.596" y="414.033" z="69.004" yaw="0.8" scale="0.9" lift="1.4" />
+    <Prop mesh="empire_garden_flowerpot_b" x="820.046" y="412.883" z="69.004" yaw="0.8" scale="0.8" />
+    <Prop mesh="tree_forest_beech_young_c" x="823.446" y="412.983" z="69.004" yaw="0.5" scale="0.62" />
+    <Prop mesh="fc_tival_gate" x="810.996" y="414.983" z="69.004" yaw="2.648" scale="1" green_light="true" />
+    <Prop mesh="bd_banner_b" x="785.83" y="461.126" z="65.161" yaw="-0.7" scale="1.15" color="416b46" />
+    <Prop mesh="bd_banner_b" x="777.93" y="458.926" z="65.161" yaw="-0.7" scale="1.15" color="416b46" />
+    <Prop mesh="fc_tival_gate" x="787.73" y="459.246" z="65.161" yaw="-2.238" scale="1" />
+    <Prop mesh="awning_arbor_big_a" x="910.635" y="435.031" z="81.938" yaw="-0.25" scale="1.05" color="536340" />
+    <Prop mesh="bd_table_trunk_a" x="909.885" y="435.531" z="81.938" yaw="1.2" scale="1.0" color="665338" />
+    <Prop mesh="bd_basket_a" x="911.135" y="436.731" z="81.938" yaw="0.3" scale="1" />
+    <Prop mesh="bd_wood_heap_c" x="912.735" y="433.831" z="81.938" yaw="-0.15" scale="0.85" />
+    <Prop mesh="log_bench_beech_a" x="913.235" y="437.231" z="81.938" yaw="1.2" scale="1.0" color="635137" />
+    <Prop mesh="bd_banner_b" x="908.135" y="432.231" z="81.938" yaw="-0.25" scale="0.95" color="415a3d" />
+    <Prop mesh="ivy_european_04" x="910.435" y="434.831" z="81.938" yaw="-0.25" scale="1.1" lift="1.6" />
+    <Prop mesh="tree_forest_beech_young_e" x="915.335" y="436.131" z="81.938" yaw="0.3" scale="0.72" />
+    <Prop mesh="log_bench_beech_a" x="869.813" y="409.524" z="80.039" yaw="0.75" scale="0.9" color="5b4931" />
+    <Prop mesh="wooden_platform_fence_a" x="871.913" y="408.824" z="80.039" yaw="0.7" scale="0.8" color="66563b" />
+    <Prop mesh="ivy_european_02" x="871.813" y="408.674" z="80.039" yaw="0.7" scale="0.65" lift="0.45" />
+    <Prop mesh="bd_pole_3m" x="871.613" y="407.024" z="80.039" yaw="0.4" scale="0.8" color="58452e" />
+    <Prop mesh="bd_lantern_sturgia_a" x="871.663" y="407.024" z="80.039" yaw="1.1" scale="0.8" lift="2.15" green_light="true" color="a9d887" />
+    <Prop mesh="ivy_european_01" x="872.263" y="408.524" z="80.039" yaw="0.7" scale="0.9" lift="0.45" />
+  </Layout>
+  <Layout settlement="town_WSE_V011_B01" scene="battania_town_d">
+    <Prop mesh="bd_banner_b" x="459.988" y="701.886" z="6.693" yaw="-0.45" scale="1.15" color="766b46" />
+    <Prop mesh="bd_banner_b" x="463.788" y="699.686" z="6.693" yaw="-0.45" scale="1.15" color="766b46" />
+    <Prop mesh="bd_pole_3m" x="462.588" y="702.236" z="6.693" yaw="-0.45" scale="0.85" color="59472f" />
+    <Prop mesh="bd_lantern_sturgia_a" x="462.638" y="702.236" z="6.693" yaw="-0.45" scale="0.8" lift="2.25" />
+    <Prop mesh="fc_tival_gate" x="465.188" y="701.616" z="6.693" yaw="-1.794" scale="1" />
+    <Prop mesh="tree_forest_beech_young_e" x="519.292" y="695.855" z="16.12" yaw="0.2" scale="0.66" />
+    <Prop mesh="wooden_platform_fence_a" x="518.292" y="696.755" z="16.12" yaw="0.2" scale="0.7" color="68583c" />
+    <Prop mesh="ivy_european_02" x="518.242" y="696.955" z="16.12" yaw="0.2" scale="0.75" lift="0.55" />
+    <Prop mesh="bd_pole_3m" x="519.092" y="696.055" z="16.12" yaw="0.2" scale="0.7" color="58452e" />
+    <Prop mesh="bd_lantern_sturgia_b" x="519.142" y="696.005" z="16.12" yaw="0.2" scale="0.7" lift="1.9" green_light="true" color="a9d887" />
+    <Prop mesh="fc_tival_gate" x="526.012" y="692.055" z="16.12" yaw="-1.572" scale="1" green_light="true" />
+    <Prop mesh="awning_arbor_c" x="582.44" y="711.703" z="60.713" yaw="0.65" scale="1.0" color="817b5e" />
+    <Prop mesh="bd_table_trunk_a" x="582.84" y="711.303" z="60.713" yaw="0.65" scale="1.0" color="685439" />
+    <Prop mesh="bd_basket_a" x="582.99" y="711.303" z="60.713" yaw="-0.3" scale="0.75" lift="0.78" />
+    <Prop mesh="bd_barrel_a" x="581.24" y="711.903" z="60.713" yaw="0.3" scale="0.9" />
+    <Prop mesh="bd_banner_b" x="580.74" y="709.603" z="60.713" yaw="0.75" scale="0.95" color="897951" />
+    <Prop mesh="awning_arbor_a" x="672.036" y="696.488" z="70.197" yaw="0.3" scale="0.98" color="877858" />
+    <Prop mesh="bd_table_trunk_a" x="671.636" y="696.238" z="70.197" yaw="0.3" scale="0.95" color="60513b" />
+    <Prop mesh="bd_wall_scales" x="672.086" y="696.218" z="70.197" yaw="0.3" scale="0.82" lift="0.78" />
+    <Prop mesh="bd_basket_a" x="671.336" y="695.988" z="70.197" yaw="-0.4" scale="0.75" lift="0.78" />
+    <Prop mesh="bd_barrel_a" x="673.536" y="696.838" z="70.197" yaw="0.2" scale="0.85" />
+    <Prop mesh="log_bench_beech_a" x="672.736" y="698.538" z="70.197" yaw="1.7" scale="0.85" color="68583c" />
+    <Prop mesh="wooden_platform_fence_a" x="673.736" y="699.438" z="70.197" yaw="0.4" scale="0.75" color="68583c" />
+    <Prop mesh="ivy_european_03" x="673.786" y="699.538" z="70.197" yaw="0.4" scale="0.85" lift="0.6" />
+    <Prop mesh="ivy_european_04" x="672.336" y="696.538" z="70.197" yaw="0.3" scale="0.85" lift="1.55" />
+    <Prop mesh="empire_garden_flowerpot_b" x="673.236" y="698.538" z="70.197" yaw="0.1" scale="0.8" />
+    <Prop mesh="fc_tival_gate" x="506.375" y="696.611" z="14.155" yaw="1.535" scale="1" />
+  </Layout>
+  <Layout settlement="castle_B7" scene="battania_castle_b">
+    <Prop mesh="bd_banner_b" x="662.093" y="629.785" z="86.843" yaw="1.2" scale="1.15" color="426a44" />
+    <Prop mesh="bd_target_board" x="662.293" y="627.385" z="86.843" yaw="-0.5" scale="1.05" />
+    <Prop mesh="bd_target_board" x="663.093" y="625.785" z="86.843" yaw="-0.5" scale="1.05" />
+    <Prop mesh="bd_wood_heap_c" x="662.093" y="624.485" z="86.843" yaw="0.1" scale="0.9" />
+    <Prop mesh="wooden_platform_fence_a" x="662.993" y="623.885" z="86.843" yaw="0.2" scale="0.68" />
+    <Prop mesh="ivy_european_02" x="663.093" y="623.835" z="86.843" yaw="0.2" scale="0.76" lift="0.6" />
+    <Prop mesh="bd_banner_b" x="674.11" y="625.04" z="86.296" yaw="1.2" scale="1.15" color="426a44" />
+    <Prop mesh="bd_target_board" x="675.91" y="624.64" z="86.296" yaw="-0.5" scale="1.05" />
+    <Prop mesh="bd_pole_3m" x="675.31" y="623.84" z="86.296" yaw="0.4" scale="0.65" />
+    <Prop mesh="bd_lantern_sturgia_a" x="675.36" y="623.84" z="86.296" yaw="0.4" scale="0.67" lift="1.8" green_light="true" color="a9d887" />
+  </Layout>
+  <Layout settlement="castle_B4" scene="battania_castle_b">
+    <Prop mesh="bd_banner_b" x="662.093" y="629.785" z="86.843" yaw="1.2" scale="1.2" color="65806d" />
+    <Prop mesh="bd_banner_b" x="664.093" y="626.385" z="86.843" yaw="1.2" scale="1.2" color="65806d" />
+    <Prop mesh="bd_table_a" x="662.293" y="627.385" z="86.843" yaw="-0.5" scale="1.0" />
+    <Prop mesh="bd_barrel_a" x="662.993" y="628.185" z="86.843" yaw="-0.8" scale="0.9" />
+    <Prop mesh="wooden_platform_fence_a" x="663.593" y="626.885" z="86.843" yaw="-0.8" scale="0.74" />
+    <Prop mesh="ivy_european_03" x="663.693" y="626.885" z="86.843" yaw="-0.8" scale="0.8" lift="0.6" />
+    <Prop mesh="empire_garden_flowerpot_b" x="662.793" y="627.085" z="86.843" yaw="0.1" scale="0.8" />
+    <Prop mesh="bd_banner_b" x="674.11" y="625.04" z="86.296" yaw="1.2" scale="1.2" color="65806d" />
+    <Prop mesh="bd_barrel_a" x="676.21" y="625.44" z="86.296" yaw="-0.8" scale="0.9" />
+  </Layout>
+  <Layout settlement="village_B2_2" scene="battania_village_l">
+    <Prop mesh="bd_banner_b" x="547.35" y="615.603" z="22.598" yaw="0.2" scale="0.95" color="526b39" />
+    <Prop mesh="bd_table_a" x="546.95" y="613.403" z="22.598" yaw="0.4" scale="0.9" />
+    <Prop mesh="bd_wood_heap_c" x="546.25" y="611.903" z="22.598" yaw="0.1" scale="1.0" />
+    <Prop mesh="bd_basket_a" x="548.25" y="613.603" z="22.598" yaw="0.6" scale="0.8" />
+    <Prop mesh="tree_forest_beech_young_c" x="545.55" y="613.103" z="22.598" yaw="0.4" scale="0.7" />
+    <Prop mesh="wooden_platform_fence_a" x="545.65" y="614.403" z="22.598" yaw="0.4" scale="0.7" />
+    <Prop mesh="ivy_european_04" x="545.7" y="614.303" z="22.598" yaw="0.4" scale="0.8" lift="0.65" />
+    <Prop mesh="fc_tival_lantern" x="554.0" y="614.903" z="22.598" yaw="0.21" scale="0.92" green_light="true" />
+    <Prop mesh="bd_banner_b" x="517.187" y="506.128" z="17.094" yaw="-1.1" scale="0.95" color="526b39" />
+    <Prop mesh="bd_wood_heap_c" x="517.687" y="505.628" z="17.094" yaw="0.6" scale="0.9" />
+  </Layout>
+  <Layout settlement="village_B2_1" scene="battania_village_j">
+    <Prop mesh="wooden_platform_fence_a" x="484.193" y="929.879" z="14.892" yaw="0.4" scale="0.85" />
+    <Prop mesh="ivy_european_02" x="484.293" y="929.779" z="14.892" yaw="0.4" scale="0.75" lift="0.5" />
+    <Prop mesh="empire_garden_flowerpot_a" x="484.893" y="928.979" z="14.892" yaw="0.4" scale="0.9" />
+    <Prop mesh="fc_tival_lantern" x="477.793" y="926.879" z="14.892" yaw="0.21" scale="0.92" green_light="true" />
+  </Layout>
+  <Layout settlement="village_B2_3" scene="battania_village_h">
+    <Prop mesh="tree_forest_beech_young_e" x="222.409" y="438.454" z="4.556" yaw="0.3" scale="0.76" />
+    <Prop mesh="bd_basket_a" x="221.609" y="438.254" z="4.556" yaw="0.45" scale="0.9" />
+    <Prop mesh="log_bench_beech_a" x="222.309" y="439.054" z="4.556" yaw="0.6" scale="0.7" />
+    <Prop mesh="fc_tival_lantern" x="219.009" y="428.554" z="4.556" yaw="0.21" scale="0.92" green_light="true" />
+  </Layout>
+  <Layout settlement="castle_village_B7_1" scene="battania_village_l">
+    <Prop mesh="tree_forest_beech_young_e" x="545.55" y="613.103" z="22.598" yaw="0.4" scale="0.7" />
+    <Prop mesh="bd_pole_3m" x="545.65" y="614.453" z="22.598" yaw="0.3" scale="0.7" />
+    <Prop mesh="bd_banner_b" x="545.85" y="614.303" z="22.598" yaw="0.4" scale="0.85" color="526b39" />
+    <Prop mesh="fc_tival_lantern" x="554.0" y="614.903" z="22.598" yaw="0.21" scale="0.92" green_light="true" />
+  </Layout>
+  <Layout settlement="castle_village_B7_2" scene="battania_village_l">
+    <Prop mesh="vineyard_a1" x="545.55" y="613.103" z="22.598" yaw="0.4" scale="0.74" />
+    <Prop mesh="bd_barrel_a" x="545.65" y="614.453" z="22.598" yaw="0.3" scale="0.92" />
+    <Prop mesh="bd_basket_a" x="546.35" y="614.303" z="22.598" yaw="0.4" scale="0.85" />
+    <Prop mesh="fc_tival_lantern" x="554.0" y="614.903" z="22.598" yaw="0.21" scale="0.92" green_light="true" />
+  </Layout>
+  <Layout settlement="castle_village_B4_1" scene="battania_village_l">
+    <Prop mesh="wooden_platform_fence_a" x="545.65" y="614.453" z="22.598" yaw="0.3" scale="0.75" />
+    <Prop mesh="ivy_european_04" x="545.55" y="614.403" z="22.598" yaw="0.3" scale="0.7" lift="0.5" />
+    <Prop mesh="log_bench_beech_b" x="546.45" y="613.803" z="22.598" yaw="0.4" scale="0.8" />
+    <Prop mesh="fc_tival_lantern" x="554.0" y="614.903" z="22.598" yaw="0.21" scale="0.92" green_light="true" />
+  </Layout>
+  <Layout settlement="castle_village_B4_2" scene="battania_village_l">
+    <Prop mesh="tree_forest_beech_young_c" x="545.55" y="613.103" z="22.598" yaw="0.4" scale="0.7" />
+    <Prop mesh="bd_waterwell_a" x="545.65" y="614.453" z="22.598" yaw="0.3" scale="0.7" />
+    <Prop mesh="ivy_european_01" x="545.9" y="614.303" z="22.598" yaw="0.4" scale="0.65" lift="0.5" />
+    <Prop mesh="fc_tival_lantern" x="554.0" y="614.903" z="22.598" yaw="0.21" scale="0.92" green_light="true" />
+  </Layout>
+  <Layout settlement="village_WSE_V0122_B2_4" scene="battania_village_k">
+    <Prop mesh="tree_forest_beech_young_c" x="355.948" y="530.407" z="34.467" yaw="0.4" scale="0.65" />
+    <Prop mesh="log_bench_beech_a" x="356.648" y="530.707" z="34.467" yaw="0.4" scale="0.79" />
+    <Prop mesh="empire_garden_flowerpot_b" x="355.448" y="530.007" z="34.467" yaw="0.4" scale="0.82" />
+    <Prop mesh="fc_tival_lantern" x="356.148" y="537.507" z="34.467" yaw="0.21" scale="0.92" green_light="true" />
+  </Layout>
+  <Layout settlement="village_WSE_V011_B01_1" scene="battania_village_j">
+    <Prop mesh="tree_forest_beech_young_e" x="484.893" y="929.079" z="14.892" yaw="0.4" scale="0.72" />
+    <Prop mesh="bd_wood_heap_c" x="485.293" y="928.679" z="14.892" yaw="0.4" scale="0.78" />
+    <Prop mesh="log_bench_beech_b" x="484.193" y="929.879" z="14.892" yaw="0.35" scale="0.82" />
+    <Prop mesh="fc_tival_lantern" x="477.793" y="926.879" z="14.892" yaw="0.21" scale="0.92" green_light="true" />
+  </Layout>
+  <Layout settlement="village_WSE_V011_B01_2" scene="battania_village_j">
+    <Prop mesh="awning_arbor_a" x="484.193" y="929.879" z="14.892" yaw="0.4" scale="0.83" color="726b4b" />
+    <Prop mesh="ivy_european_04" x="484.593" y="929.579" z="14.892" yaw="0.4" scale="0.79" lift="1.47" />
+    <Prop mesh="bd_basket_a" x="484.993" y="928.979" z="14.892" yaw="0.4" scale="0.93" />
+    <Prop mesh="fc_tival_lantern" x="477.793" y="926.879" z="14.892" yaw="0.21" scale="0.92" green_light="true" />
+  </Layout>
+  <Layout settlement="village_WSE_V011_B01_3" scene="battania_village_j">
+    <Prop mesh="wooden_platform_fence_a" x="484.193" y="929.879" z="14.892" yaw="0.4" scale="0.82" />
+    <Prop mesh="ivy_european_03" x="484.293" y="929.779" z="14.892" yaw="0.4" scale="0.72" lift="0.5" />
+    <Prop mesh="bd_table_trunk_a" x="485.193" y="928.379" z="14.892" yaw="0.4" scale="0.82" />
+    <Prop mesh="fc_tival_lantern" x="477.793" y="926.879" z="14.892" yaw="0.21" scale="0.92" green_light="true" />
+  </Layout>
+  <Layout settlement="town_A7" scene="aserai_town_d">
+    <Prop mesh="awning_arbor_a" x="1402.129" y="963.782" z="60.327" yaw="0.35" scale="1.0" color="aa8755" />
+    <Prop mesh="arabian_waterwell_a" x="1403.229" y="963.282" z="60.327" yaw="0.35" scale="0.74" />
+    <Prop mesh="aserai_courtyard_flowerpot_a" x="1403.029" y="962.282" z="60.327" yaw="0.35" scale="0.95" />
+    <Prop mesh="tree_olive_b" x="1404.829" y="962.282" z="60.327" yaw="0.25" scale="0.63" />
+    <Prop mesh="bd_basket_a" x="1401.829" y="962.682" z="60.327" yaw="0.45" scale="1.1" />
+  </Layout>
+  <Layout settlement="village_A7_2" scene="aserai_village_j">
+    <Prop mesh="arabian_waterwell_a" x="527.625" y="496.564" z="21.698" yaw="0.0" scale="0.85" />
+    <Prop mesh="tree_olive_a" x="529.125" y="497.664" z="21.698" yaw="0.25" scale="0.75" />
+    <Prop mesh="bd_basket_a" x="527.525" y="497.664" z="21.698" yaw="0.2" scale="1.02" />
+    <Prop mesh="aserai_courtyard_flowerpot_a" x="527.825" y="495.864" z="21.698" yaw="0.0" scale="0.8" />
+  </Layout>
+  <Layout settlement="village_A7_3" scene="aserai_village_l">
+    <Prop mesh="awning_arbor_c" x="475.263" y="521.475" z="40.339" yaw="0.1" scale="0.95" color="ba925e" />
+    <Prop mesh="bd_table_trunk_a" x="474.763" y="521.075" z="40.339" yaw="0.1" scale="0.95" />
+    <Prop mesh="bd_basket_a" x="475.763" y="522.075" z="40.339" yaw="0.1" scale="1.15" />
+    <Prop mesh="tree_high_v_palm_date_c" x="477.363" y="521.075" z="40.339" yaw="0.1" scale="0.77" />
+  </Layout>
+  <Layout settlement="town_WSE_V010_R08" scene="nord_town_a">
+    <Prop mesh="bd_rope_sturgia_a" x="430.698" y="771.887" z="-3.473" yaw="0.4" scale="0.9" />
+    <Prop mesh="bd_barrel_a" x="431.598" y="771.187" z="-3.473" yaw="0.4" scale="0.95" />
+    <Prop mesh="bd_wood_heap_c" x="433.298" y="770.187" z="-3.473" yaw="0.5" scale="0.9" />
+    <Prop mesh="log_bench_beech_a" x="431.698" y="769.587" z="-3.473" yaw="0.4" scale="0.85" />
+    <Prop mesh="bd_basket_a" x="430.198" y="770.687" z="-3.473" yaw="0.4" scale="0.9" />
+  </Layout>
+  <Layout settlement="village_WSE_V010_R08_1" scene="nord_village_f">
+    <Prop mesh="bd_rope_a" x="654.989" y="822.67" z="152.214" yaw="0.4" scale="0.8" />
+    <Prop mesh="bd_basket_a" x="655.889" y="821.97" z="152.214" yaw="0.4" scale="0.9" />
+    <Prop mesh="log_bench_beech_b" x="655.989" y="820.37" z="152.214" yaw="0.4" scale="0.85" />
+  </Layout>
+  <Layout settlement="village_WSE_V010_R08_3" scene="nord_village_f">
+    <Prop mesh="bd_rope_b" x="654.989" y="822.67" z="152.214" yaw="0.4" scale="0.8" />
+    <Prop mesh="bd_wood_heap_c" x="657.589" y="820.97" z="152.214" yaw="0.5" scale="0.9" />
+    <Prop mesh="bd_barrel_a" x="655.889" y="821.97" z="152.214" yaw="0.4" scale="0.95" />
+  </Layout>
+  <Layout settlement="town_S5" scene="sturgia_town_d">
+    <Prop mesh="awning_arbor_c" x="861.217" y="705.816" z="110.096" yaw="0.4" scale="0.9" color="595d65" />
+    <Prop mesh="bd_table_trunk_a" x="860.917" y="706.016" z="110.096" yaw="0.4" scale="0.9" />
+    <Prop mesh="bd_barrel_a" x="862.217" y="705.816" z="110.096" yaw="0.0" scale="0.78" />
+    <Prop mesh="bd_wood_heap_c" x="862.617" y="704.816" z="110.096" yaw="0.0" scale="0.85" />
+    <Prop mesh="bd_lantern_sturgia_b" x="861.017" y="705.816" z="110.096" yaw="0.4" scale="0.65" lift="0.85" />
+  </Layout>
+</Courtyards>
