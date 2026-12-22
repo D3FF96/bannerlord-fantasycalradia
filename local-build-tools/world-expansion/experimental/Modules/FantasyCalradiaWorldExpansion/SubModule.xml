@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Module>
+  <Name value="Fantasy Calradia - World Expansion TEST 2" />
+  <Id value="FantasyCalradiaWorldExpansion" />
+  <Version value="v0.1.0" />
+  <SingleplayerModule value="true" />
+  <MultiplayerModule value="false" />
+  <DependedModules>
+    <DependedModule Id="Native" />
+    <DependedModule Id="SandBoxCore" />
+    <DependedModule Id="Sandbox" />
+    <DependedModule Id="StoryMode" />
+    <DependedModule Id="CustomBattle" />
+    <DependedModule Id="NavalDLC" />
+    <DependedModule Id="WarSailsExpanded" />
+  </DependedModules>
+  <SubModules />
+  <Xmls>
+    <XmlNode>
+      <XmlName id="Settlements" path="fc_south_aserai" />
+      <IncludedGameTypes>
+        <GameType value="Campaign" />
+        <GameType value="EditorGame" />
+      </IncludedGameTypes>
+    </XmlNode>
+  </Xmls>
+</Module>

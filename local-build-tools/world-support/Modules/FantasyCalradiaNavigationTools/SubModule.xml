@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Module>
+  <Name value="Fantasy Calradia - Navigation Diagnostics"/>
+  <Id value="FantasyCalradiaNavigationTools"/>
+  <Version value="v0.1.1"/>
+  <SingleplayerModule value="true"/>
+  <MultiplayerModule value="false"/>
+  <DefaultModule value="false"/>
+  <DependedModules>
+    <DependedModule Id="Bannerlord.Harmony"/>
+    <DependedModule Id="Native"/>
+    <DependedModule Id="SandBoxCore"/>
+    <DependedModule Id="Sandbox"/>
+    <DependedModule Id="NavalDLC"/>
+    <DependedModule Id="FantasyCalradiaWorldExpansionNavTest"/>
+  </DependedModules>
+  <SubModules>
+    <SubModule>
+      <Name value="Fantasy Calradia Navigation Diagnostics"/>
+      <DLLName value="FantasyCalradia.NavigationTools.dll"/>
+      <SubModuleClassType value="FantasyCalradia.NavigationTools.SubModule"/>
+      <Tags/>
+    </SubModule>
+  </SubModules>
+</Module>

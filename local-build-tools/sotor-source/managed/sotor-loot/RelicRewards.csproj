@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <LangVersion>latest</LangVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="TaleWorlds.CampaignSystem" HintPath="$(GameDir)/bin/Win64_Shipping_Client/TaleWorlds.CampaignSystem.dll" Private="false" />
+    <Reference Include="TaleWorlds.Core" HintPath="$(GameDir)/bin/Win64_Shipping_Client/TaleWorlds.Core.dll" Private="false" />
+    <Reference Include="TaleWorlds.Library" HintPath="$(GameDir)/bin/Win64_Shipping_Client/TaleWorlds.Library.dll" Private="false" />
+    <Reference Include="TaleWorlds.ObjectSystem" HintPath="$(GameDir)/bin/Win64_Shipping_Client/TaleWorlds.ObjectSystem.dll" Private="false" />
+  </ItemGroup>
+</Project>

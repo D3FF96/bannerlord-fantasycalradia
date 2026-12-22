@@ -1,0 +1,247 @@
+<?xml version='1.0' encoding='utf-8'?>
+<partyTemplates>
+  <MBPartyTemplate id="fc_battania_briar_gang">
+    <stacks>
+      <PartyTemplateStack troop="NPCCharacter.fc_battania_elf_thorn_cutthroat" min_value="4" max_value="10" />
+      <PartyTemplateStack troop="NPCCharacter.fc_battania_elf_thorn_bow" min_value="2" max_value="8" />
+      <PartyTemplateStack troop="NPCCharacter.fc_battania_elf_thorn_raider" min_value="0" max_value="3" />
+    </stacks>
+  </MBPartyTemplate>
+  <MBPartyTemplate id="fc_battania_briar_gang_boss">
+    <stacks>
+      <PartyTemplateStack troop="NPCCharacter.fc_battania_elf_thorn_cutthroat" min_value="1" max_value="2" />
+      <PartyTemplateStack troop="NPCCharacter.fc_battania_elf_thorn_bow" min_value="2" max_value="3" />
+      <PartyTemplateStack troop="NPCCharacter.fc_battania_elf_thorn_raider" min_value="1" max_value="1" />
+      <PartyTemplateStack troop="NPCCharacter.fc_battania_elf_thorn_boss" min_value="1" max_value="1" />
+    </stacks>
+  </MBPartyTemplate>
+  <MBPartyTemplate id="fc_battania_tywal_caravan">
+    <stacks>
+      <PartyTemplateStack troop="NPCCharacter.fc_battania_elf_road_watch" min_value="7" max_value="10" />
+      <PartyTemplateStack troop="NPCCharacter.fc_battania_elf_caravan_guard" min_value="5" max_value="8" />
+      <PartyTemplateStack troop="NPCCharacter.fc_battania_elf_road_rider" min_value="5" max_value="8" />
+      <PartyTemplateStack troop="NPCCharacter.fc_battania_elf_caravan_rider" min_value="3" max_value="4" />
+    </stacks>
+  </MBPartyTemplate>
+  <MBPartyTemplate id="fc_battania_tywal_caravan_elite">
+    <stacks>
+      <PartyTemplateStack troop="NPCCharacter.fc_battania_elf_road_watch" min_value="7" max_value="11" />
+      <PartyTemplateStack troop="NPCCharacter.fc_battania_elf_caravan_guard" min_value="7" max_value="10" />
+      <PartyTemplateStack troop="NPCCharacter.fc_battania_elf_caravan_rider" min_value="5" max_value="9" />
+      <PartyTemplateStack troop="NPCCharacter.fc_battania_elf_road_veteran" min_value="2" max_value="6" />
+      <PartyTemplateStack troop="NPCCharacter.fc_battania_elf_caravan_rider_veteran" min_value="2" max_value="5" />
+    </stacks>
+  </MBPartyTemplate>
+  <MBPartyTemplate id="fc_askar_caravan">
+    <stacks>
+      <PartyTemplateStack troop="NPCCharacter.fc_askar_escort" min_value="14" max_value="19" />
+      <PartyTemplateStack troop="NPCCharacter.fc_askar_escort_veteran" min_value="7" max_value="11" />
+    </stacks>
+  </MBPartyTemplate>
+  <MBPartyTemplate id="fc_askar_caravan_elite">
+    <stacks>
+      <PartyTemplateStack troop="NPCCharacter.fc_askar_escort" min_value="11" max_value="16" />
+      <PartyTemplateStack troop="NPCCharacter.fc_askar_escort_veteran" min_value="13" max_value="18" />
+    </stacks>
+  </MBPartyTemplate>
+  <MBPartyTemplate id="fc_tyal_caravan">
+    <stacks>
+      <PartyTemplateStack troop="NPCCharacter.fc_tyal_escort" min_value="14" max_value="19" />
+      <PartyTemplateStack troop="NPCCharacter.fc_tyal_escort_veteran" min_value="7" max_value="11" />
+    </stacks>
+  </MBPartyTemplate>
+  <MBPartyTemplate id="fc_tyal_caravan_elite">
+    <stacks>
+      <PartyTemplateStack troop="NPCCharacter.fc_tyal_escort" min_value="11" max_value="16" />
+      <PartyTemplateStack troop="NPCCharacter.fc_tyal_escort_veteran" min_value="13" max_value="18" />
+    </stacks>
+  </MBPartyTemplate>
+  <MBPartyTemplate id="fc_hafsvar_caravan">
+    <stacks>
+      <PartyTemplateStack troop="NPCCharacter.fc_hafsvar_escort" min_value="14" max_value="19" />
+      <PartyTemplateStack troop="NPCCharacter.fc_hafsvar_escort_veteran" min_value="7" max_value="11" />
+    </stacks>
+  </MBPartyTemplate>
+  <MBPartyTemplate id="fc_hafsvar_caravan_elite">
+    <stacks>
+      <PartyTemplateStack troop="NPCCharacter.fc_hafsvar_escort" min_value="11" max_value="16" />
+      <PartyTemplateStack troop="NPCCharacter.fc_hafsvar_escort_veteran" min_value="13" max_value="18" />
+    </stacks>
+  </MBPartyTemplate>
+  <MBPartyTemplate id="fc_district_oasis_caravan">
+    <stacks>
+      <PartyTemplateStack troop="NPCCharacter.fc_district_oasis_escort_m" min_value="7" max_value="10" />
+      <PartyTemplateStack troop="NPCCharacter.fc_district_oasis_escort_veteran_m" min_value="3" max_value="5" />
+      <PartyTemplateStack troop="NPCCharacter.fc_district_oasis_escort_f" min_value="7" max_value="10" />
+      <PartyTemplateStack troop="NPCCharacter.fc_district_oasis_escort_veteran_f" min_value="3" max_value="5" />
+    </stacks>
+  </MBPartyTemplate>
+  <MBPartyTemplate id="fc_district_oasis_caravan_elite">
+    <stacks>
+      <PartyTemplateStack troop="NPCCharacter.fc_district_oasis_escort_m" min_value="5" max_value="8" />
+      <PartyTemplateStack troop="NPCCharacter.fc_district_oasis_escort_veteran_m" min_value="6" max_value="9" />
+      <PartyTemplateStack troop="NPCCharacter.fc_district_oasis_escort_f" min_value="5" max_value="8" />
+      <PartyTemplateStack troop="NPCCharacter.fc_district_oasis_escort_veteran_f" min_value="6" max_value="9" />
+    </stacks>
+  </MBPartyTemplate>
+  <MBPartyTemplate id="fc_district_forge_caravan">
+    <stacks>
+      <PartyTemplateStack troop="NPCCharacter.fc_district_forge_escort_m" min_value="7" max_value="10" />
+      <PartyTemplateStack troop="NPCCharacter.fc_district_forge_escort_veteran_m" min_value="3" max_value="5" />
+      <PartyTemplateStack troop="NPCCharacter.fc_district_forge_escort_f" min_value="7" max_value="10" />
+      <PartyTemplateStack troop="NPCCharacter.fc_district_forge_escort_veteran_f" min_value="3" max_value="5" />
+    </stacks>
+  </MBPartyTemplate>
+  <MBPartyTemplate id="fc_district_forge_caravan_elite">
+    <stacks>
+      <PartyTemplateStack troop="NPCCharacter.fc_district_forge_escort_m" min_value="5" max_value="8" />
+      <PartyTemplateStack troop="NPCCharacter.fc_district_forge_escort_veteran_m" min_value="6" max_value="9" />
+      <PartyTemplateStack troop="NPCCharacter.fc_district_forge_escort_f" min_value="5" max_value="8" />
+      <PartyTemplateStack troop="NPCCharacter.fc_district_forge_escort_veteran_f" min_value="6" max_value="9" />
+    </stacks>
+  </MBPartyTemplate>
+  <MBPartyTemplate id="fc_district_frost_caravan">
+    <stacks>
+      <PartyTemplateStack troop="NPCCharacter.fc_district_frost_escort_m" min_value="7" max_value="10" />
+      <PartyTemplateStack troop="NPCCharacter.fc_district_frost_escort_veteran_m" min_value="3" max_value="5" />
+      <PartyTemplateStack troop="NPCCharacter.fc_district_frost_escort_f" min_value="7" max_value="10" />
+      <PartyTemplateStack troop="NPCCharacter.fc_district_frost_escort_veteran_f" min_value="3" max_value="5" />
+    </stacks>
+  </MBPartyTemplate>
+  <MBPartyTemplate id="fc_district_frost_caravan_elite">
+    <stacks>
+      <PartyTemplateStack troop="NPCCharacter.fc_district_frost_escort_m" min_value="5" max_value="8" />
+      <PartyTemplateStack troop="NPCCharacter.fc_district_frost_escort_veteran_m" min_value="6" max_value="9" />
+      <PartyTemplateStack troop="NPCCharacter.fc_district_frost_escort_f" min_value="5" max_value="8" />
+      <PartyTemplateStack troop="NPCCharacter.fc_district_frost_escort_veteran_f" min_value="6" max_value="9" />
+    </stacks>
+  </MBPartyTemplate>
+  <MBPartyTemplate id="fc_district_steppe_caravan">
+    <stacks>
+      <PartyTemplateStack troop="NPCCharacter.fc_district_steppe_escort_m" min_value="7" max_value="10" />
+      <PartyTemplateStack troop="NPCCharacter.fc_district_steppe_escort_veteran_m" min_value="3" max_value="5" />
+      <PartyTemplateStack troop="NPCCharacter.fc_district_steppe_escort_f" min_value="7" max_value="10" />
+      <PartyTemplateStack troop="NPCCharacter.fc_district_steppe_escort_veteran_f" min_value="3" max_value="5" />
+    </stacks>
+  </MBPartyTemplate>
+  <MBPartyTemplate id="fc_district_steppe_caravan_elite">
+    <stacks>
+      <PartyTemplateStack troop="NPCCharacter.fc_district_steppe_escort_m" min_value="5" max_value="8" />
+      <PartyTemplateStack troop="NPCCharacter.fc_district_steppe_escort_veteran_m" min_value="6" max_value="9" />
+      <PartyTemplateStack troop="NPCCharacter.fc_district_steppe_escort_f" min_value="5" max_value="8" />
+      <PartyTemplateStack troop="NPCCharacter.fc_district_steppe_escort_veteran_f" min_value="6" max_value="9" />
+    </stacks>
+  </MBPartyTemplate>
+  <MBPartyTemplate id="fc_district_ivory_caravan">
+    <stacks>
+      <PartyTemplateStack troop="NPCCharacter.fc_district_ivory_escort_m" min_value="7" max_value="10" />
+      <PartyTemplateStack troop="NPCCharacter.fc_district_ivory_escort_veteran_m" min_value="3" max_value="5" />
+      <PartyTemplateStack troop="NPCCharacter.fc_district_ivory_escort_f" min_value="7" max_value="10" />
+      <PartyTemplateStack troop="NPCCharacter.fc_district_ivory_escort_veteran_f" min_value="3" max_value="5" />
+    </stacks>
+  </MBPartyTemplate>
+  <MBPartyTemplate id="fc_district_ivory_caravan_elite">
+    <stacks>
+      <PartyTemplateStack troop="NPCCharacter.fc_district_ivory_escort_m" min_value="5" max_value="8" />
+      <PartyTemplateStack troop="NPCCharacter.fc_district_ivory_escort_veteran_m" min_value="6" max_value="9" />
+      <PartyTemplateStack troop="NPCCharacter.fc_district_ivory_escort_f" min_value="5" max_value="8" />
+      <PartyTemplateStack troop="NPCCharacter.fc_district_ivory_escort_veteran_f" min_value="6" max_value="9" />
+    </stacks>
+  </MBPartyTemplate>
+  <MBPartyTemplate id="fc_district_foundry_caravan">
+    <stacks>
+      <PartyTemplateStack troop="NPCCharacter.fc_district_foundry_escort_m" min_value="7" max_value="10" />
+      <PartyTemplateStack troop="NPCCharacter.fc_district_foundry_escort_veteran_m" min_value="3" max_value="5" />
+      <PartyTemplateStack troop="NPCCharacter.fc_district_foundry_escort_f" min_value="7" max_value="10" />
+      <PartyTemplateStack troop="NPCCharacter.fc_district_foundry_escort_veteran_f" min_value="3" max_value="5" />
+    </stacks>
+  </MBPartyTemplate>
+  <MBPartyTemplate id="fc_district_foundry_caravan_elite">
+    <stacks>
+      <PartyTemplateStack troop="NPCCharacter.fc_district_foundry_escort_m" min_value="5" max_value="8" />
+      <PartyTemplateStack troop="NPCCharacter.fc_district_foundry_escort_veteran_m" min_value="6" max_value="9" />
+      <PartyTemplateStack troop="NPCCharacter.fc_district_foundry_escort_f" min_value="5" max_value="8" />
+      <PartyTemplateStack troop="NPCCharacter.fc_district_foundry_escort_veteran_f" min_value="6" max_value="9" />
+    </stacks>
+  </MBPartyTemplate>
+  <MBPartyTemplate id="fc_district_legion_caravan">
+    <stacks>
+      <PartyTemplateStack troop="NPCCharacter.fc_district_legion_escort_m" min_value="7" max_value="10" />
+      <PartyTemplateStack troop="NPCCharacter.fc_district_legion_escort_veteran_m" min_value="3" max_value="5" />
+      <PartyTemplateStack troop="NPCCharacter.fc_district_legion_escort_f" min_value="7" max_value="10" />
+      <PartyTemplateStack troop="NPCCharacter.fc_district_legion_escort_veteran_f" min_value="3" max_value="5" />
+    </stacks>
+  </MBPartyTemplate>
+  <MBPartyTemplate id="fc_district_legion_caravan_elite">
+    <stacks>
+      <PartyTemplateStack troop="NPCCharacter.fc_district_legion_escort_m" min_value="5" max_value="8" />
+      <PartyTemplateStack troop="NPCCharacter.fc_district_legion_escort_veteran_m" min_value="6" max_value="9" />
+      <PartyTemplateStack troop="NPCCharacter.fc_district_legion_escort_f" min_value="5" max_value="8" />
+      <PartyTemplateStack troop="NPCCharacter.fc_district_legion_escort_veteran_f" min_value="6" max_value="9" />
+    </stacks>
+  </MBPartyTemplate>
+  <MBPartyTemplate id="fc_district_eastlight_caravan">
+    <stacks>
+      <PartyTemplateStack troop="NPCCharacter.fc_district_eastlight_escort_m" min_value="7" max_value="10" />
+      <PartyTemplateStack troop="NPCCharacter.fc_district_eastlight_escort_veteran_m" min_value="3" max_value="5" />
+      <PartyTemplateStack troop="NPCCharacter.fc_district_eastlight_escort_f" min_value="7" max_value="10" />
+      <PartyTemplateStack troop="NPCCharacter.fc_district_eastlight_escort_veteran_f" min_value="3" max_value="5" />
+    </stacks>
+  </MBPartyTemplate>
+  <MBPartyTemplate id="fc_district_eastlight_caravan_elite">
+    <stacks>
+      <PartyTemplateStack troop="NPCCharacter.fc_district_eastlight_escort_m" min_value="5" max_value="8" />
+      <PartyTemplateStack troop="NPCCharacter.fc_district_eastlight_escort_veteran_m" min_value="6" max_value="9" />
+      <PartyTemplateStack troop="NPCCharacter.fc_district_eastlight_escort_f" min_value="5" max_value="8" />
+      <PartyTemplateStack troop="NPCCharacter.fc_district_eastlight_escort_veteran_f" min_value="6" max_value="9" />
+    </stacks>
+  </MBPartyTemplate>
+  <MBPartyTemplate id="fc_district_shoal_caravan">
+    <stacks>
+      <PartyTemplateStack troop="NPCCharacter.fc_district_shoal_escort_m" min_value="7" max_value="10" />
+      <PartyTemplateStack troop="NPCCharacter.fc_district_shoal_escort_veteran_m" min_value="3" max_value="5" />
+      <PartyTemplateStack troop="NPCCharacter.fc_district_shoal_escort_f" min_value="7" max_value="10" />
+      <PartyTemplateStack troop="NPCCharacter.fc_district_shoal_escort_veteran_f" min_value="3" max_value="5" />
+    </stacks>
+  </MBPartyTemplate>
+  <MBPartyTemplate id="fc_district_shoal_caravan_elite">
+    <stacks>
+      <PartyTemplateStack troop="NPCCharacter.fc_district_shoal_escort_m" min_value="5" max_value="8" />
+      <PartyTemplateStack troop="NPCCharacter.fc_district_shoal_escort_veteran_m" min_value="6" max_value="9" />
+      <PartyTemplateStack troop="NPCCharacter.fc_district_shoal_escort_f" min_value="5" max_value="8" />
+      <PartyTemplateStack troop="NPCCharacter.fc_district_shoal_escort_veteran_f" min_value="6" max_value="9" />
+    </stacks>
+  </MBPartyTemplate>
+  <MBPartyTemplate id="fc_district_amberroad_caravan">
+    <stacks>
+      <PartyTemplateStack troop="NPCCharacter.fc_district_amberroad_escort_m" min_value="7" max_value="10" />
+      <PartyTemplateStack troop="NPCCharacter.fc_district_amberroad_escort_veteran_m" min_value="3" max_value="5" />
+      <PartyTemplateStack troop="NPCCharacter.fc_district_amberroad_escort_f" min_value="7" max_value="10" />
+      <PartyTemplateStack troop="NPCCharacter.fc_district_amberroad_escort_veteran_f" min_value="3" max_value="5" />
+    </stacks>
+  </MBPartyTemplate>
+  <MBPartyTemplate id="fc_district_amberroad_caravan_elite">
+    <stacks>
+      <PartyTemplateStack troop="NPCCharacter.fc_district_amberroad_escort_m" min_value="5" max_value="8" />
+      <PartyTemplateStack troop="NPCCharacter.fc_district_amberroad_escort_veteran_m" min_value="6" max_value="9" />
+      <PartyTemplateStack troop="NPCCharacter.fc_district_amberroad_escort_f" min_value="5" max_value="8" />
+      <PartyTemplateStack troop="NPCCharacter.fc_district_amberroad_escort_veteran_f" min_value="6" max_value="9" />
+    </stacks>
+  </MBPartyTemplate>
+  <MBPartyTemplate id="fc_district_nightcourt_caravan">
+    <stacks>
+      <PartyTemplateStack troop="NPCCharacter.fc_district_nightcourt_escort_m" min_value="7" max_value="10" />
+      <PartyTemplateStack troop="NPCCharacter.fc_district_nightcourt_escort_veteran_m" min_value="3" max_value="5" />
+      <PartyTemplateStack troop="NPCCharacter.fc_district_nightcourt_escort_f" min_value="7" max_value="10" />
+      <PartyTemplateStack troop="NPCCharacter.fc_district_nightcourt_escort_veteran_f" min_value="3" max_value="5" />
+    </stacks>
+  </MBPartyTemplate>
+  <MBPartyTemplate id="fc_district_nightcourt_caravan_elite">
+    <stacks>
+      <PartyTemplateStack troop="NPCCharacter.fc_district_nightcourt_escort_m" min_value="5" max_value="8" />
+      <PartyTemplateStack troop="NPCCharacter.fc_district_nightcourt_escort_veteran_m" min_value="6" max_value="9" />
+      <PartyTemplateStack troop="NPCCharacter.fc_district_nightcourt_escort_f" min_value="5" max_value="8" />
+      <PartyTemplateStack troop="NPCCharacter.fc_district_nightcourt_escort_veteran_f" min_value="6" max_value="9" />
+    </stacks>
+  </MBPartyTemplate>
+</partyTemplates>

@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Items>
+  <CraftedItem id="fc_battania_oakleaf_sword" name="{=fc_battania_oakleaf_sword}Oakguard Blade" crafting_template="OneHandedSword" culture="Culture.battania" modifier_group="sword" is_merchandise="false">
+    <Pieces>
+      <Piece id="oakleaf_spada_blade_91_32" Type="Blade" scale_factor="85" />
+      <Piece id="oakleaf_spada_guard_4_24" Type="Guard" />
+      <Piece id="oakleaf_spada_hilt_13" Type="Handle" />
+      <Piece id="oakleaf_spada_pommel" Type="Pommel" />
+    </Pieces>
+  </CraftedItem>
+  <CraftedItem id="fc_battania_emerald_sword" name="{=fc_battania_emerald_sword}Emerald Blade" crafting_template="OneHandedSword" culture="Culture.battania" modifier_group="sword" is_merchandise="false">
+    <Pieces>
+      <Piece id="lazurit_h_blade" Type="Blade" scale_factor="95" />
+      <Piece id="lazurit_h_guard" Type="Guard" />
+      <Piece id="lazurit_h_handle" Type="Handle" />
+      <Piece id="lazurit_h_pomel" Type="Pommel" />
+    </Pieces>
+  </CraftedItem>
+</Items>

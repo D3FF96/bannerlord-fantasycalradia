@@ -1,0 +1,182 @@
+<?xml version='1.0' encoding='utf-8'?>
+<base type="string">
+  <tags>
+    <tag language="Русский" />
+  </tags>
+  <strings>
+    <string id="WSE_town_WSE_V09_T01_name" text="Аль-Кадир" />
+    <string id="WSE_town_WSE_V010_NT03_name" text="Зафарин" />
+    <string id="WSE_town_WSE_V010_NT01_name" text="Аль-Мудайр" />
+    <string id="WSE_town_WSE_V010_NT02_name" text="Токран" />
+    <string id="WSE_town_WSE_V09_T02_name" text="Темирлик" />
+    <string id="WSE_town_WSE_ES1_name" text="Серанос" />
+    <string id="WSE_town_WSE_V010_R07_name" text="Кассирон" />
+    <string id="WSE_town_WSE_V09_T03_name" text="Скерхейм" />
+    <string id="WSE_town_WSE_V010_R08_name" text="Хафсвар" />
+    <string id="WSE_village_WSE_EN1_01_name" text="Мирония" />
+    <string id="WSE_village_WSE_EN2_01_name" text="Агрия" />
+    <string id="WSE_village_WSE_EN3_01_name" text="Каллипос" />
+    <string id="WSE_village_WSE_EN3_02_name" text="Новида" />
+    <string id="WSE_village_WSE_EN4_01_name" text="Альвия" />
+    <string id="WSE_village_WSE_EN6_01_name" text="Карасия" />
+    <string id="WSE_village_WSE_ES1_01_name" text="Дарион" />
+    <string id="WSE_village_WSE_ES4_01_name" text="Астра" />
+    <string id="WSE_village_WSE_ES4_02_name" text="Калинос" />
+    <string id="WSE_village_WSE_ES6_01_name" text="Севия" />
+    <string id="WSE_village_WSE_ES7_01_name" text="Талиос" />
+    <string id="WSE_village_WSE_EW1_01_name" text="Веласия" />
+    <string id="WSE_village_WSE_EW2_01_name" text="Зерия" />
+    <string id="WSE_village_WSE_EW3_01_name" text="Темисия" />
+    <string id="WSE_village_WSE_EW4_01_name" text="Эрития" />
+    <string id="WSE_village_WSE_EW5_01_name" text="Амилия" />
+    <string id="WSE_town_WSE_EN1_name" text="Вистария" />
+    <string id="WSE_town_WSE_EW1_name" text="Аврелия" />
+    <string id="WSE_village_WSE_EN1_1_name" text="Мелиссия" />
+    <string id="WSE_village_WSE_EN1_2_name" text="Каранос" />
+    <string id="WSE_village_WSE_EN1_3_name" text="Аркая" />
+    <string id="WSE_village_WSE_EW1_1_name" text="Авена" />
+    <string id="WSE_village_WSE_EW1_2_name" text="Тарсия" />
+    <string id="WSE_village_WSE_EW1_3_name" text="Милия" />
+    <string id="WSE_village_WSE_ES1_1_name" text="Танасия" />
+    <string id="WSE_village_WSE_ES1_2_name" text="Андрия" />
+    <string id="WSE_village_WSE_ES1_3_name" text="Форакия" />
+    <string id="WSE_village_WSE_V08_town_S3_name" text="Дольница" />
+    <string id="WSE_village_WSE_V08_castle_V1_name" text="Монфлёр" />
+    <string id="WSE_village_WSE_V08_town_V1_name" text="Бревьер" />
+    <string id="WSE_village_WSE_V08_town_S1_name" text="Березно" />
+    <string id="WSE_village_WSE_V08_town_S2_name" text="Глухова" />
+    <string id="WSE_village_WSE_V08_town_V7_name" text="Верше" />
+    <string id="WSE_village_WSE_V08_town_A2_name" text="Бир-Сафа" />
+    <string id="WSE_village_WSE_V08_town_S5_name" text="Совейно" />
+    <string id="WSE_village_WSE_V08_town_A8_name" text="Айн-Рува" />
+    <string id="WSE_village_WSE_V08_town_A3_name" text="Кафр-Рам" />
+    <string id="WSE_village_WSE_V08_town_K2_name" text="Тарсу" />
+    <string id="WSE_village_WSE_V09_T02_1_name" text="Тамук" />
+    <string id="WSE_village_WSE_V09_T02_2_name" text="Чарбу" />
+    <string id="WSE_village_WSE_V09_T02_3_name" text="Арчак" />
+    <string id="WSE_castle_WSE_V09_C04_name" text="Замок Эвдорон" />
+    <string id="WSE_village_WSE_V09_C04_1_name" text="Лакион" />
+    <string id="WSE_village_WSE_V09_C04_2_name" text="Триас" />
+    <string id="WSE_castle_WSE_V09_C03_name" text="Замок Дальскард" />
+    <string id="WSE_village_WSE_V09_C03_1_name" text="Исдаль" />
+    <string id="WSE_village_WSE_V09_C03_2_name" text="Винес" />
+    <string id="WSE_village_WSE_V09_T03_1_name" text="Мосдаль" />
+    <string id="WSE_village_WSE_V09_T03_2_name" text="Берквик" />
+    <string id="WSE_village_WSE_V09_T03_3_name" text="Гримсфьялль" />
+    <string id="WSE_castle_WSE_V09_C02_name" text="Замок Бортор" />
+    <string id="WSE_village_WSE_V09_C02_1_name" text="Акташ" />
+    <string id="WSE_village_WSE_V09_C02_2_name" text="Селек" />
+    <string id="WSE_castle_WSE_V09_C01_name" text="Замок Наджм" />
+    <string id="WSE_village_WSE_V09_C01_1_name" text="Румайла" />
+    <string id="WSE_village_WSE_V09_C01_2_name" text="Бир-Мизан" />
+    <string id="WSE_village_WSE_V09_T01_1_name" text="Айн-Салим" />
+    <string id="WSE_village_WSE_V09_T01_2_name" text="Бир-Захар" />
+    <string id="WSE_village_WSE_V09_T01_3_name" text="Аль-Хамир" />
+    <string id="WSE_town_WSE_V010_R01_name" text="Дракония" />
+    <string id="WSE_village_WSE_V010_R01_1_name" text="Элесия" />
+    <string id="WSE_village_WSE_V010_R01_2_name" text="Корион" />
+    <string id="WSE_village_WSE_V010_R01_3_name" text="Ферисия" />
+    <string id="WSE_town_WSE_V010_R05_name" text="Вельмон" />
+    <string id="WSE_village_WSE_V010_R05_1_name" text="Морне" />
+    <string id="WSE_village_WSE_V010_R05_2_name" text="Гальвье" />
+    <string id="WSE_village_WSE_V010_R05_3_name" text="Больё" />
+    <string id="WSE_castle_WSE_V010_R10_name" text="Замок Миронис" />
+    <string id="WSE_village_WSE_V010_R10_1_name" text="Лукисия" />
+    <string id="WSE_village_WSE_V010_R10_2_name" text="Тринос" />
+    <string id="WSE_castle_WSE_V010_R11_name" text="Замок Эларион" />
+    <string id="WSE_village_WSE_V010_R11_1_name" text="Дориския" />
+    <string id="WSE_village_WSE_V010_R11_2_name" text="Виолас" />
+    <string id="WSE_castle_WSE_V010_R12_name" text="Замок Керион" />
+    <string id="WSE_village_WSE_V010_R12_1_name" text="Коласус" />
+    <string id="WSE_village_WSE_V010_R12_2_name" text="Эвина" />
+    <string id="WSE_town_WSE_V010_R04_name" text="Заверск" />
+    <string id="WSE_village_WSE_V010_R04_1_name" text="Дравино" />
+    <string id="WSE_village_WSE_V010_R04_2_name" text="Величи" />
+    <string id="WSE_village_WSE_V010_R04_3_name" text="Савица" />
+    <string id="WSE_castle_WSE_V010_R06_name" text="Замок Киприан" />
+    <string id="WSE_village_WSE_V010_R06_1_name" text="Филеон" />
+    <string id="WSE_village_WSE_V010_R06_2_name" text="Месирия" />
+    <string id="WSE_village_WSE_V010_R07_1_name" text="Анотия" />
+    <string id="WSE_village_WSE_V010_R07_2_name" text="Сенеон" />
+    <string id="WSE_village_WSE_V010_R07_3_name" text="Гратия" />
+    <string id="WSE_village_WSE_V010_R08_1_name" text="Лодбю" />
+    <string id="WSE_village_WSE_V010_R08_2_name" text="Брекдаль" />
+    <string id="WSE_village_WSE_V010_R08_3_name" text="Асхольм" />
+    <string id="WSE_castle_WSE_V010_R09_name" text="Замок Вестрлинг" />
+    <string id="WSE_village_WSE_V010_R09_1_name" text="Хакадаль" />
+    <string id="WSE_village_WSE_V010_R09_2_name" text="Эйквик" />
+    <string id="WSE_castle_WSE_V010_R13_name" text="Замок Добровец" />
+    <string id="WSE_village_WSE_V010_R13_1_name" text="Лугова" />
+    <string id="WSE_village_WSE_V010_R13_2_name" text="Сользин" />
+    <string id="WSE_castle_WSE_V010_R15_name" text="Замок Тор-Эйрин" />
+    <string id="WSE_village_WSE_V010_R15_1_name" text="Маг-Тревин" />
+    <string id="WSE_village_WSE_V010_R15_2_name" text="Каэр-Лорн" />
+    <string id="WSE_village_WSE_V010_NT01_1_name" text="Айн-Дахир" />
+    <string id="WSE_village_WSE_V010_NT01_2_name" text="Салима" />
+    <string id="WSE_village_WSE_V010_NT01_3_name" text="Бир-Зайд" />
+    <string id="WSE_village_WSE_V010_NT02_1_name" text="Чагур" />
+    <string id="WSE_village_WSE_V010_NT02_2_name" text="Элессу" />
+    <string id="WSE_village_WSE_V010_NT02_3_name" text="Бельчин" />
+    <string id="WSE_village_WSE_V010_NT03_1_name" text="Айн-Малик" />
+    <string id="WSE_village_WSE_V010_NT03_2_name" text="Рахима" />
+    <string id="WSE_village_WSE_V010_NT03_3_name" text="Бир-Джафа" />
+    <string id="WSE_castle_WSE_V010_NC01_name" text="Замок Чарлук" />
+    <string id="WSE_village_WSE_V010_NC01_1_name" text="Аксур" />
+    <string id="WSE_village_WSE_V010_NC01_2_name" text="Борган" />
+    <string id="WSE_castle_WSE_V010_NC03_name" text="Замок Тумар" />
+    <string id="WSE_village_WSE_V010_NC03_1_name" text="Тувайль" />
+    <string id="WSE_village_WSE_V010_NC03_2_name" text="Абу-Самир" />
+    <string id="WSE_castle_WSE_V010_NC04_name" text="Замок Офирион" />
+    <string id="WSE_village_WSE_V010_NC04_1_name" text="Элодия" />
+    <string id="WSE_village_WSE_V010_NC04_2_name" text="Перион" />
+    <string id="WSE_castle_WSE_V010_NC05_name" text="Замок Абу-Сухайль" />
+    <string id="WSE_village_WSE_V010_NC05_1_name" text="Харази" />
+    <string id="WSE_village_WSE_V010_NC05_2_name" text="Бир-Хамис" />
+    <string id="WSE_castle_WSE_V010_NC06_name" text="Замок Колчин" />
+    <string id="WSE_village_WSE_V010_NC06_1_name" text="Таранза" />
+    <string id="WSE_village_WSE_V010_NC06_2_name" text="Хулэгу" />
+    <string id="WSE_castle_WSE_V011_V01_name" text="Замок Вальдеру" />
+    <string id="WSE_village_WSE_V011_V01_1_name" text="Буасье" />
+    <string id="WSE_village_WSE_V011_V01_2_name" text="Шавре" />
+    <string id="WSE_town_WSE_V011_W01_name" text="Иллидора" />
+    <string id="WSE_village_WSE_V011_W01_1_name" text="Альбена" />
+    <string id="WSE_village_WSE_V011_W01_2_name" text="Салония" />
+    <string id="WSE_village_WSE_V011_W01_3_name" text="Кавира" />
+    <string id="WSE_town_WSE_V011_B01_name" text="Ард-Кейлин" />
+    <string id="WSE_village_WSE_V011_B01_1_name" text="Глен-Верин" />
+    <string id="WSE_village_WSE_V011_B01_2_name" text="Брин-Арвин" />
+    <string id="WSE_village_WSE_V011_B01_3_name" text="Ат-Дайре" />
+    <string id="WSE_village_WSE_V011_F01_name" text="Корнево" />
+    <string id="WSE_village_WSE_V011_F02_name" text="Вальсер" />
+    <string id="WSE_village_WSE_V011_F03_name" text="Рошвель" />
+    <string id="WSE_castle_WSE_V012_N1_name" text="Замок Стратион" />
+    <string id="WSE_village_WSE_V012_N1_1_name" text="Ортион" />
+    <string id="WSE_village_WSE_V012_N1_2_name" text="Селасия" />
+    <string id="WSE_castle_WSE_V012_W1_name" text="Замок Корелион" />
+    <string id="WSE_village_WSE_V012_W1_1_name" text="Тулиана" />
+    <string id="WSE_village_WSE_V012_W1_2_name" text="Канталис" />
+    <string id="WSE_castle_WSE_V012_S2_name" text="Замок Бараногор" />
+    <string id="WSE_village_WSE_V012_S2_1_name" text="Волчево" />
+    <string id="WSE_village_WSE_V012_S2_2_name" text="Милорад" />
+    <string id="WSE_castle_WSE_V012_V2_name" text="Замок Сальтервель" />
+    <string id="WSE_village_WSE_V012_V2_1_name" text="Лафай" />
+    <string id="WSE_village_WSE_V012_V2_2_name" text="Монсо" />
+    <string id="WSE_castle_WSE_V012_S1_name" text="Замок Вестрой" />
+    <string id="WSE_village_WSE_V012_S1_1_name" text="Люботово" />
+    <string id="WSE_village_WSE_V012_S1_2_name" text="Бережина" />
+    <string id="WSE_village_WSE_V012_P1_name" text="Прело" />
+    <string id="WSE_village_WSE_V012_P3_name" text="Крестово" />
+    <string id="WSE_village_WSE_V012_P2_name" text="Акньель" />
+    <string id="WSE_village_WSE_V012_P5_name" text="Кафр-Сайра" />
+    <string id="WSE_village_WSE_V012_B2_name" text="Дрен-Кейл" />
+    <string id="WSE_village_WSE_V012_B3_name" text="Лох-Мерин" />
+    <string id="WSE_village_WSE_V012_P4_name" text="Ведино" />
+    <string id="WSE_castle_WSE_V0121_V1_name" text="Замок Монкастель" />
+    <string id="WSE_village_WSE_V0121_V1_1_name" text="Бастиду" />
+    <string id="WSE_village_WSE_V0121_V1_2_name" text="Лаграв" />
+    <string id="WSE_castle_WSE_V0122_B1_name" text="Замок Дун-Талвен" />
+    <string id="WSE_village_WSE_V0122_B1_1_name" text="Аранмор" />
+    <string id="WSE_village_WSE_V0122_B1_2_name" text="Глендар" />
+    <string id="WSE_village_WSE_V0122_B2_4_name" text="Брин-Тайло" />
+  </strings>
+</base>

@@ -1,0 +1,4 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Factions>
+  <Faction id="fc_battania_briar_gang" name="{=fc_battania_briar_gang}Briar Gang" culture="Culture.fc_battania_briar_gang" initial_home_settlement="Settlement.hideout_forest_18" default_party_template="PartyTemplate.fc_battania_briar_gang" is_bandit="true" is_outlaw="true" tier="1" color="FF334835" color2="FFA68D54" settlement_banner_mesh="none" banner_key="17.52.52.1536.1536.768.768.1.0.0.412.92.92.420.420.768.768.0.0.0" />
+</Factions>

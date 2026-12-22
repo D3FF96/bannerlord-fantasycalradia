@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Module>
+  <Id value="FantasyCalradiaHeraldry" />
+  <Name value="Fantasy Calradia - Heraldry" />
+  <Version value="v0.1.1" />
+  <SingleplayerModule value="true" />
+  <MultiplayerModule value="false" />
+  <DependedModules>
+    <DependedModule Id="Native" />
+    <DependedModule Id="SandBoxCore" />
+    <DependedModule Id="Sandbox" />
+    <DependedModule Id="NavalDLC" />
+  </DependedModules>
+  <SubModules />
+  <Xmls>
+    <XmlNode>
+      <XmlName id="BannerIcons" path="banner_icons" />
+    </XmlNode>
+  </Xmls>
+</Module>

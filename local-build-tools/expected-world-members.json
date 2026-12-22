@@ -1,0 +1,17 @@
+{
+  "Modules/FantasyCalradiaNavigationTools/bin/Win64_Shipping_Client/FantasyCalradia.NavigationTools.dll": "26af13a54053c138bbe2bcc92abeed0257a9b8e53be1b5313c736ac21dbdeb6e",
+  "Modules/FantasyCalradiaNavigationTools/SubModule.xml": "358aabb1175131868259bdd0d22b27e5d63a244a446dc89433117a9f7db5ced7",
+  "Modules/FantasyCalradiaWorldExpansionNavTest/AssetPackages/main_map_physics_heightmap.tpac": "413b3432fa4e775c4cad106d345ab800dacbfe93ff18490b0c0036f05f91d4a5",
+  "Modules/FantasyCalradiaWorldExpansionNavTest/AssetPackages/world_map_heightmap.tpac": "562656415ddb059c4d41087ec970381d5d84da1f5bf58d860ee3891022c92862",
+  "Modules/FantasyCalradiaWorldExpansionNavTest/SceneObj/Main_map/atmosphere.xml": "8375ecccc7a721b5d32e8e4fbc59e00b3a2182202d334a79cd01972668533f6d",
+  "Modules/FantasyCalradiaWorldExpansionNavTest/SceneObj/Main_map/flora.bin": "5ef28b769207bb5b1ad4a35a73988c1689112dd5cbd938a824c7e6b0accb555d",
+  "Modules/FantasyCalradiaWorldExpansionNavTest/SceneObj/Main_map/flowmap.dds": "22d11e2e488535c95f1ab80abefe9da1fd85b186a80d5f4346b13212ec31deea",
+  "Modules/FantasyCalradiaWorldExpansionNavTest/SceneObj/Main_map/navmesh.bin": "5816782c2569b4aaf461e87d2e248720fc88ee44a00e5383e427607588ab82e1",
+  "Modules/FantasyCalradiaWorldExpansionNavTest/SceneObj/Main_map/river_triangles.bin": "24fefdbe74302bb2f678db7b4533f00524c9f153613114d88db9187a3252ab24",
+  "Modules/FantasyCalradiaWorldExpansionNavTest/SceneObj/Main_map/scene.xscene": "44757fa2cf1aa26917b64c53a4921af5122659148d499e2d12969784033b7728",
+  "Modules/FantasyCalradiaWorldExpansionNavTest/SceneObj/Main_map/terrain.bin": "6e0f8f0f52b2748bbf9423d6941fb23bfbc7d3c97bb7658d358f90e86ed7d6dc",
+  "Modules/FantasyCalradiaWorldExpansionNavTest/SubModule.xml": "592c3816d522d8ea6ebb5c5cd5daddeb5de7e9f7d75351685747d3ddc136bcca",
+  "Modules/FantasyCalradiaWSEToponymsRU/ModuleData/Languages/RU/language_data.xml": "a74b92587487dab8927c70cba3d8c18565668578c8148cdc476c2d1f0f20c913",
+  "Modules/FantasyCalradiaWSEToponymsRU/ModuleData/Languages/RU/wse_toponyms_rus.xml": "260cb6b8188382a3375ab4393b395c10b10019233911b2f5b34893e9eda77233",
+  "Modules/FantasyCalradiaWSEToponymsRU/SubModule.xml": "ed4a839b66066a4044129d959aade8f11d59f87dd3939d53e1e64d1018f3b7ae"
+}

@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<SPCultures>
+  <Culture id="fc_battania_briar_gang" name="{=fc_battania_briar_gang}Briar Gang" basic_troop="NPCCharacter.fc_battania_elf_thorn_cutthroat" elite_basic_troop="NPCCharacter.fc_battania_elf_thorn_bow" bandit_bandit="NPCCharacter.fc_battania_elf_thorn_cutthroat" bandit_raider="NPCCharacter.fc_battania_elf_thorn_bow" bandit_chief="NPCCharacter.fc_battania_elf_thorn_raider" bandit_boss="NPCCharacter.fc_battania_elf_thorn_boss" is_bandit="true" can_have_settlement="true" encounter_background_mesh="encounter_forest_bandit" bandit_boss_party_template="PartyTemplate.fc_battania_briar_gang_boss">
+    <banner_bearer_replacement_weapons>
+      <item id="Item.battania_axe_1_t2" />
+    </banner_bearer_replacement_weapons>
+    <male_names>
+      <name name="{=fc_battania_briar_gang_male}Rhev" />
+    </male_names>
+    <female_names>
+      <name name="{=fc_battania_briar_gang_female}Tressa" />
+    </female_names>
+  </Culture>
+</SPCultures>

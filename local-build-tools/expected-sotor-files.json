@@ -1,0 +1,54 @@
+{
+  "ModuleData/sotor_spell_prices.xml": {
+    "input": "9d273fec03e66edc314771cb70a1dbd1bfa197ddf36cde10531de00050cc1a89",
+    "output": "2b4f645bd9b2b01e3f2bb406cfe404219ffdd5f6343c0f2eaa2aa849d5eeaf9e"
+  },
+  "ModuleData/sotor_strings.xml": {
+    "input": "776f226717ff52e1eebe225fdbfa56cdee31c181ee065bf03331f5a9db8abb7c",
+    "output": "a5d987cc5b79dd7ab054ce080711dc886ca617e4136b4f06481b78922dc5dd75"
+  },
+  "ModuleData/items/sotor_blueprint_books.xml": {
+    "input": "bb7cb39706c7996df287c590a1e4ae6fc2297a4fae900bc5edf2ca66b9303731",
+    "output": "ae6993934ae62f5ff77d0137493fb446fb268fb04fc8e0aaf02d2075c2731bbd"
+  },
+  "ModuleData/items/sotor_ingredients.xml": {
+    "input": "344aa7a7de3d639560c6923a9e82b581046cf0f8b8e4ef600329c548c7bdaf73",
+    "output": "18fcabf783bbd41506f9f2d1a90c298585b3ef2df1fad779c398026fb6df6005"
+  },
+  "ModuleData/items/sotor_skeleton_armors_tiers.xml": {
+    "input": "3a03303ba142e2ece47e190fadbd5aa7d1ffe9ffe2a3ae32753e4920a9d089f4",
+    "output": "20feeda9df77d4670b0abe3767390c76a7fef869b1224163eaee6d842aeba455"
+  },
+  "ModuleData/items/sotor_skeleton_mounts.xml": {
+    "input": "5cfae6d71f13ed3071f674f297ac0500f63267cd7241f037c5352b2b411c70b4",
+    "output": "be64cf3b9e7af414273fdea56106d81f102a0753b5e371708a58991229e0909f"
+  },
+  "ModuleData/items/sotor_skeleton_weapons_full.xml": {
+    "input": "45419a8161ee322f6188ab7ba6b2f56a7d96b9302cdb0cd0c488ec5df76839c6",
+    "output": "548f5f73836e0968eda9988ade952b6be373b352af4712276e9916ace0fc9ca4"
+  },
+  "ModuleData/Languages/RU/sotor_strings.xml": {
+    "input": "f1910b391720b4303a9dc9d6311dd716abf7e561f60577aa9f287cf37c3b9f31",
+    "output": "335a462091198d588643af6d23fc17eb785adc57f532e95ec5876cd63c0844ee"
+  },
+  "ModuleData/tor_custom_xmls/sotor_itemtraits.xml": {
+    "input": "1a5d1c3ba91e1b363100b5c29cd3edca1ecb1687254fd41d275b81e1e7f01d09",
+    "output": "c051fe2fb0a1ead3a940e8054c867e8af291885e666a02a53c5a34632bbbdf1e"
+  },
+  "ModuleData/tor_custom_xmls/tor_abilitytemplates.xml": {
+    "input": "5d1602dd4f584fa263b32054299ad5108edec772e04933f725ceac9c0f187877",
+    "output": "9f1d03b4f084b5978419615462d9aa2b0d48201c217107edc6067651ab341a39"
+  },
+  "ModuleData/tor_custom_xmls/tor_triggeredeffects.xml": {
+    "input": "957b22f2813f79947264b13e32423f9cab4c0c9e1e3cd481138a91be369dbd9a",
+    "output": "268c15298e589f076488e2271bfed868d30e56a2a7d0bd729029abf7ffaf8603"
+  },
+  "SubModule.xml": {
+    "input": "6e21eddeb2cfd514e0406e8275fa4938d9bf6019306d9eb25f00b2d5e6ca7ced",
+    "output": "7ab050eaa5704a489c064172fe30377b9d34bab3e4faccc26c306adfb1d0d2cf"
+  },
+  "bin/Win64_Shipping_Client/SOTOR.dll": {
+    "input": "f1f294b1ca226c696e708b883993b28ecfb18f6d2e36b8564e5b1409bd1c5c25",
+    "output": "fe67146999250f03ef4283b47357297d532dc1f0406b5360508cb14dc87e7298"
+  }
+}

@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Module>
+  <Name value="Fantasy Calradia - Troop Armory" />
+  <Id value="FantasyCalradiaTroopArmory" />
+  <Version value="v0.3.4" />
+  <SingleplayerModule value="true" />
+  <MultiplayerModule value="false" />
+  <DependedModules>
+    <DependedModule Id="Native" />
+    <DependedModule Id="SandBoxCore" />
+    <DependedModule Id="Sandbox" />
+    <DependedModule Id="NavalDLC" />
+    <DependedModule Id="OpenSourceArmory" />
+    <DependedModule Id="FantasyCalradiaRaces" />
+    <DependedModule Id="OpenSourceWeaponry" />
+    <DependedModule Id="New Male Armor" />
+    <DependedModule Id="New Female Armor_VB" />
+    <DependedModule Id="Hyarti_weapons" />
+    <DependedModule Id="adornian_armory" />
+    <DependedModule Id="VikingsStormArmoury" />
+  </DependedModules>
+  <DependedModuleMetadatas>
+    <DependedModuleMetadata id="Native" order="LoadBeforeThis" />
+    <DependedModuleMetadata id="SandBoxCore" order="LoadBeforeThis" />
+    <DependedModuleMetadata id="Sandbox" order="LoadBeforeThis" />
+    <DependedModuleMetadata id="NavalDLC" order="LoadBeforeThis" />
+    <DependedModuleMetadata id="OpenSourceArmory" order="LoadBeforeThis" />
+    <DependedModuleMetadata id="FantasyCalradiaRaces" order="LoadBeforeThis" />
+    <DependedModuleMetadata id="OpenSourceWeaponry" order="LoadBeforeThis" />
+    <DependedModuleMetadata id="New Male Armor" order="LoadBeforeThis" />
+    <DependedModuleMetadata id="New Female Armor_VB" order="LoadBeforeThis" />
+    <DependedModuleMetadata id="Hyarti_weapons" order="LoadBeforeThis" />
+    <DependedModuleMetadata id="adornian_armory" order="LoadBeforeThis" />
+    <DependedModuleMetadata id="VikingsStormArmoury" order="LoadBeforeThis" />
+    <DependedModuleMetadata id="WarSailsExpanded" order="LoadBeforeThis" optional="true" />
+    <DependedModuleMetadata id="FemaleTroopsAndBandits" order="LoadBeforeThis" optional="true" />
+    <DependedModuleMetadata id="Retinues" order="LoadBeforeThis" optional="true" />
+    <DependedModuleMetadata id="FantasyCalradiaGameplay" order="LoadBeforeThis" optional="true" />
+  </DependedModuleMetadatas>
+  <SubModules />
+  <Xmls>
+    <XmlNode>
+      <XmlName id="Items" path="fc_battania_swords" />
+      <IncludedGameTypes>
+        <GameType value="Campaign" />
+        <GameType value="CampaignStoryMode" />
+      </IncludedGameTypes>
+    </XmlNode>
+    <XmlNode>
+      <XmlName id="Items" path="XSLT/armor_fit" />
+      <IncludedGameTypes>
+        <GameType value="Campaign" />
+        <GameType value="CampaignStoryMode" />
+      </IncludedGameTypes>
+    </XmlNode>
+    <XmlNode>
+      <XmlName id="NPCCharacters" path="XSLT/troop_armor" />
+      <IncludedGameTypes>
+        <GameType value="Campaign" />
+        <GameType value="CampaignStoryMode" />
+      </IncludedGameTypes>
+    </XmlNode>
+  </Xmls>
+</Module>

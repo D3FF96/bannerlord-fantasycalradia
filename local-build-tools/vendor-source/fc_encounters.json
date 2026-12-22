@@ -1,0 +1,394 @@
+{
+  "events": [
+    {
+      "id": "fc_eoc_rootward",
+      "enabled": true,
+      "gender": "any",
+      "tags": [
+        "random",
+        "settlement",
+        "battania"
+      ],
+      "chance": 0.06,
+      "cooldownDays": 96,
+      "oneShot": false,
+      "startStage": "start",
+      "title": "{=fc_eoc_rootward_title}The Rootward Lantern",
+      "stages": [
+        {
+          "id": "start",
+          "text": "{=fc_eoc_rootward_start_text}At a roadside shrine inside the settlement, a woodland elf and a Battanian mason are repairing a green ward lantern. The lamp keeps shining when the wind blows, but its cracked hood is letting rain onto the wick.",
+          "options": [
+            {
+              "text": "{=fc_eoc_rootward_start_option_1}Help fit the new hood.",
+              "consequences": {
+                "skillXp": [
+                  {
+                    "skill": "Crafting",
+                    "xp": 18
+                  }
+                ],
+                "morale": 1
+              },
+              "end": true
+            },
+            {
+              "text": "{=fc_eoc_rootward_start_option_2}Ask about the ward before moving on.",
+              "consequences": {
+                "skillXp": [
+                  {
+                    "skill": "Charm",
+                    "xp": 12
+                  }
+                ]
+              },
+              "end": true
+            },
+            {
+              "text": "{=fc_eoc_rootward_start_option_3}Leave the two to their work.",
+              "end": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fc_eoc_forge_tally",
+      "enabled": true,
+      "gender": "any",
+      "tags": [
+        "random",
+        "settlement",
+        "sturgia"
+      ],
+      "chance": 0.055,
+      "cooldownDays": 100,
+      "oneShot": false,
+      "startStage": "start",
+      "title": "{=fc_eoc_forge_tally_title}The Tally at the Forge",
+      "stages": [
+        {
+          "id": "start",
+          "text": "{=fc_eoc_forge_tally_start_text}A dwarven smith and a river boatman dispute a delivery of iron. One counted bars at the forge, the other at the quay. A third tally is scratched on the crate, where neither bothered to look.",
+          "options": [
+            {
+              "text": "{=fc_eoc_forge_tally_start_option_1}Reconcile the tallies and settle the dispute.",
+              "consequences": {
+                "skillXp": [
+                  {
+                    "skill": "Trade",
+                    "xp": 24
+                  }
+                ],
+                "renown": 1
+              },
+              "end": true
+            },
+            {
+              "text": "{=fc_eoc_forge_tally_start_option_2}Suggest weighing the whole load.",
+              "consequences": {
+                "skillXp": [
+                  {
+                    "skill": "Engineering",
+                    "xp": 18
+                  }
+                ]
+              },
+              "end": true
+            },
+            {
+              "text": "{=fc_eoc_forge_tally_start_option_3}Let them finish their argument.",
+              "end": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fc_eoc_steppe_stones",
+      "enabled": true,
+      "gender": "any",
+      "tags": [
+        "random",
+        "settlement",
+        "khuzait"
+      ],
+      "chance": 0.055,
+      "cooldownDays": 94,
+      "oneShot": false,
+      "startStage": "start",
+      "title": "{=fc_eoc_steppe_stones_title}Stones for the Late Herd",
+      "stages": [
+        {
+          "id": "start",
+          "text": "{=fc_eoc_steppe_stones_start_text}A goblin scout lays white stones on a dirt map beside a Khuzait drover. Their herd is late. A dust storm buried the trail, and the scout is marking the low ground where the cattle are likeliest to shelter.",
+          "options": [
+            {
+              "text": "{=fc_eoc_steppe_stones_start_option_1}Compare the marked route with your own map.",
+              "consequences": {
+                "skillXp": [
+                  {
+                    "skill": "Scouting",
+                    "xp": 25
+                  }
+                ]
+              },
+              "end": true
+            },
+            {
+              "text": "{=fc_eoc_steppe_stones_start_option_2}Help organize the search parties.",
+              "consequences": {
+                "skillXp": [
+                  {
+                    "skill": "Leadership",
+                    "xp": 18
+                  }
+                ],
+                "morale": 1
+              },
+              "end": true
+            },
+            {
+              "text": "{=fc_eoc_steppe_stones_start_option_3}Leave them to plan the search.",
+              "end": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fc_eoc_oasis_quota",
+      "enabled": true,
+      "gender": "any",
+      "tags": [
+        "random",
+        "settlement",
+        "aserai"
+      ],
+      "chance": 0.055,
+      "cooldownDays": 98,
+      "oneShot": false,
+      "startStage": "start",
+      "title": "{=fc_eoc_oasis_quota_title}The Oasis Measure",
+      "stages": [
+        {
+          "id": "start",
+          "text": "{=fc_eoc_oasis_quota_start_text}A feline caravan guide shows the well keeper a split water jar. The keeper has three caravans to supply before noon. The guide asks for help dividing what remains until a second well can be opened.",
+          "options": [
+            {
+              "text": "{=fc_eoc_oasis_quota_start_option_1}Set out a fair ration for each caravan.",
+              "consequences": {
+                "skillXp": [
+                  {
+                    "skill": "Steward",
+                    "xp": 24
+                  }
+                ],
+                "morale": 1
+              },
+              "end": true
+            },
+            {
+              "text": "{=fc_eoc_oasis_quota_start_option_2}Help seal the cracked jar.",
+              "consequences": {
+                "skillXp": [
+                  {
+                    "skill": "Crafting",
+                    "xp": 18
+                  }
+                ]
+              },
+              "end": true
+            },
+            {
+              "text": "{=fc_eoc_oasis_quota_start_option_3}Wish them an early opening of the well.",
+              "end": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fc_eoc_ivory_manifest",
+      "enabled": true,
+      "gender": "any",
+      "tags": [
+        "random",
+        "settlement",
+        "vlandia"
+      ],
+      "chance": 0.055,
+      "cooldownDays": 104,
+      "oneShot": false,
+      "startStage": "start",
+      "title": "{=fc_eoc_ivory_manifest_title}The Ivory Quays Ledger",
+      "stages": [
+        {
+          "id": "start",
+          "text": "{=fc_eoc_ivory_manifest_start_text}An elven clerk of the Ivory Quays has two copies of a cargo ledger and a Vlandian carrier who swears their seals are identical. In one copy, a delivery of wool has quietly become a delivery of silver.",
+          "options": [
+            {
+              "text": "{=fc_eoc_ivory_manifest_start_option_1}Compare the seals and report the discrepancy.",
+              "consequences": {
+                "skillXp": [
+                  {
+                    "skill": "Roguery",
+                    "xp": 18
+                  }
+                ],
+                "renown": 1
+              },
+              "end": true
+            },
+            {
+              "text": "{=fc_eoc_ivory_manifest_start_option_2}Trace the paperwork with the clerk.",
+              "consequences": {
+                "skillXp": [
+                  {
+                    "skill": "Trade",
+                    "xp": 21
+                  }
+                ]
+              },
+              "end": true
+            },
+            {
+              "text": "{=fc_eoc_ivory_manifest_start_option_3}Leave the ledger in the clerk's hands.",
+              "end": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fc_eoc_amber_glass",
+      "enabled": true,
+      "gender": "any",
+      "tags": [
+        "random",
+        "settlement",
+        "empire"
+      ],
+      "chance": 0.045,
+      "cooldownDays": 112,
+      "oneShot": false,
+      "startStage": "start",
+      "title": "{=fc_eoc_amber_glass_title}The Amber Glass",
+      "stages": [
+        {
+          "id": "start",
+          "text": "{=fc_eoc_amber_glass_start_text}An amber-skinned traveller holds a sheet of glass to the daylight. A novice from the local academy bets that its strange glow is witchcraft. The traveller tilts it, and a weathered map of a mountain pass appears in the reflection.",
+          "options": [
+            {
+              "text": "{=fc_eoc_amber_glass_start_option_1}Ask to study the pass on the map.",
+              "consequences": {
+                "skillXp": [
+                  {
+                    "skill": "Scouting",
+                    "xp": 23
+                  }
+                ]
+              },
+              "end": true
+            },
+            {
+              "text": "{=fc_eoc_amber_glass_start_option_2}Hear both travellers out.",
+              "consequences": {
+                "skillXp": [
+                  {
+                    "skill": "Charm",
+                    "xp": 18
+                  }
+                ]
+              },
+              "end": true
+            },
+            {
+              "text": "{=fc_eoc_amber_glass_start_option_3}Leave the light to the glass.",
+              "end": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fc_eoc_shoal_fire",
+      "enabled": true,
+      "gender": "any",
+      "tags": [
+        "random",
+        "sea"
+      ],
+      "chance": 0.07,
+      "cooldownDays": 90,
+      "oneShot": false,
+      "startStage": "start",
+      "title": "{=fc_eoc_shoal_fire_title}A Light Above the Shoals",
+      "stages": [
+        {
+          "id": "start",
+          "text": "{=fc_eoc_shoal_fire_start_text}A little pilot boat rows out through the fog. Its pale-blue northern orc coxswain is trying to relight a channel lantern while an island lizardfolk sailor sounds the water. Their two sets of marks disagree about where the shoal ends.",
+          "options": [
+            {
+              "text": "{=fc_eoc_shoal_fire_start_option_1}Help the pilots take another sounding.",
+              "skillCheck": {
+                "skill": "Scouting",
+                "difficulty": 45,
+                "successNext": "clear",
+                "failNext": "fog"
+              }
+            },
+            {
+              "text": "{=fc_eoc_shoal_fire_start_option_2}Send across a dry wick.",
+              "consequences": {
+                "morale": 1
+              },
+              "end": true
+            },
+            {
+              "text": "{=fc_eoc_shoal_fire_start_option_3}Give the boat room and sail on.",
+              "end": true
+            }
+          ]
+        },
+        {
+          "id": "clear",
+          "text": "{=fc_eoc_shoal_fire_clear_text}The lead comes back clean from the deeper channel. The crew moves the lantern, and the pilot waves you through.",
+          "options": [
+            {
+              "text": "{=fc_eoc_shoal_fire_clear_option_1}Mark the safe channel.",
+              "consequences": {
+                "skillXp": [
+                  {
+                    "skill": "Scouting",
+                    "xp": 28
+                  }
+                ],
+                "renown": 1
+              },
+              "end": true
+            }
+          ]
+        },
+        {
+          "id": "fog",
+          "text": "{=fc_eoc_shoal_fire_fog_text}The lead keeps snagging. The pilot signals for both boats to hold position until the fog thins.",
+          "options": [
+            {
+              "text": "{=fc_eoc_shoal_fire_fog_option_1}Wait for a clearer bearing.",
+              "consequences": {
+                "skillXp": [
+                  {
+                    "skill": "Scouting",
+                    "xp": 10
+                  }
+                ]
+              },
+              "end": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

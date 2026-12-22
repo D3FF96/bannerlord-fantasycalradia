@@ -1,0 +1,1352 @@
+<?xml version='1.0' encoding='utf-8'?>
+<base type="string">
+  <strings>
+    <string id="fc_amber_demon_title" text="Янтарный демон" />
+    <string id="fc_amber_demon_traveller" text="Янтарная путница" />
+    <string id="fc_amber_road_blade" text="Клинок Янтарной дороги" />
+    <string id="fc_amber_road_master" text="Капитан Янтарной дороги" />
+    <string id="fc_amber_road_warden" text="Стражница Янтарной дороги" />
+    <string id="fc_askar_cistern_guard" text="Страж цистерн" />
+    <string id="fc_askar_drylands_resident" text="Горожанин из сухих земель" />
+    <string id="fc_askar_drylands_resident_female" text="Горожанка из сухих земель" />
+    <string id="fc_askar_drylands_villager" text="Сельский житель сухих земель" />
+    <string id="fc_askar_drylands_villager_female" text="Сельская жительница сухих земель" />
+    <string id="fc_askar_dune_blade" text="Мечник дюн" />
+    <string id="fc_askar_dune_veteran" text="Ветеран щита дюн" />
+    <string id="fc_askar_escort" text="Страж колодезного тракта" />
+    <string id="fc_askar_escort_veteran" text="Ветеран охраны Соляного тракта" />
+    <string id="fc_askar_house_banner" text="Знамя Дома цистерн" />
+    <string id="fc_askar_house_blade" text="Клинок цистерн" />
+    <string id="fc_askar_house_pillar" text="Столп колодцев" />
+    <string id="fc_askar_house_pledge" text="Оруженосец Дома цистерн" />
+    <string id="fc_askar_house_shield" text="Щитоносец Дома цистерн" />
+    <string id="fc_askar_house_spear" text="Копейщик Дома цистерн" />
+    <string id="fc_askar_house_vanguard" text="Авангард Дома цистерн" />
+    <string id="fc_askar_house_wall" text="Старший щитоносец цистерн" />
+    <string id="fc_askar_mirage_candidate" text="Претендентка Клятвы миража" />
+    <string id="fc_askar_mirage_eye" text="Око миража" />
+    <string id="fc_askar_mirage_master" text="Мастер Клятвы миража" />
+    <string id="fc_askar_oasis_eye" text="Меткая лучница оазиса" />
+    <string id="fc_askar_oasis_javelin" text="Ветеран дротика оазиса" />
+    <string id="fc_askar_pathwatch_recruit" text="Новобранец дозора Аскара" />
+    <string id="fc_askar_pathwatch_recruit_female" text="Посыльная дозора Аскара" />
+    <string id="fc_askar_salt_gate" text="Страж Соляных ворот" />
+    <string id="fc_askar_sand_guard" text="Застрельщица песчаных троп" />
+    <string id="fc_askar_sand_runner" text="Песчаная застрельщица" />
+    <string id="fc_askar_well_path_archer" text="Лучница колодезных троп" />
+    <string id="fc_askar_well_pikeman" text="Копейщик колодезного округа" />
+    <string id="fc_askar_well_trail_veteran" text="Ветеран колодезных троп" />
+    <string id="fc_askar_well_warden" text="Страж колодцев" />
+    <string id="fc_bandit_desert_bandits_bandit" text="Застрельщик Сухого колодца" />
+    <string id="fc_bandit_desert_bandits_boss" text="Главарь Соляной дороги" />
+    <string id="fc_bandit_desert_bandits_chief" text="Копейщик Соляной дороги" />
+    <string id="fc_bandit_desert_bandits_raider" text="Метатель копий дюн" />
+    <string id="fc_bandit_deserter" text="Беглый копейщик" />
+    <string id="fc_bandit_forest_bandits_bandit" text="Браконьер Зелёной чащи" />
+    <string id="fc_bandit_forest_bandits_boss" text="Хранитель Чёрной ветви" />
+    <string id="fc_bandit_forest_bandits_chief" text="Длинный лук Чёрной ветви" />
+    <string id="fc_bandit_forest_bandits_raider" text="Лучник густолесья" />
+    <string id="fc_bandit_ftr_desert_bandits_bandit" text="Застрельщица Сухого колодца" />
+    <string id="fc_bandit_ftr_desert_bandits_boss" text="Предводительница Соляной дороги" />
+    <string id="fc_bandit_ftr_desert_bandits_chief" text="Копейщица Соляной дороги" />
+    <string id="fc_bandit_ftr_desert_bandits_raider" text="Метательница копий дюн" />
+    <string id="fc_bandit_ftr_forest_bandits_bandit" text="Браконьерка Зелёной чащи" />
+    <string id="fc_bandit_ftr_forest_bandits_boss" text="Хранительница Чёрной ветви" />
+    <string id="fc_bandit_ftr_forest_bandits_chief" text="Лучница Чёрной ветви" />
+    <string id="fc_bandit_ftr_forest_bandits_raider" text="Лучница густолесья" />
+    <string id="fc_bandit_ftr_looter" text="Дорожная мародёрка" />
+    <string id="fc_bandit_ftr_mountain_bandits_bandit" text="Грабительница перевалов" />
+    <string id="fc_bandit_ftr_mountain_bandits_boss" text="Гроза перевалов" />
+    <string id="fc_bandit_ftr_mountain_bandits_chief" text="Копейщица Высокого перевала" />
+    <string id="fc_bandit_ftr_mountain_bandits_raider" text="Сборщица перевальной дани" />
+    <string id="fc_bandit_ftr_mounted_pillager" text="Конная лучница тракта" />
+    <string id="fc_bandit_ftr_mounted_ransacker" text="Конная налётчица тракта" />
+    <string id="fc_bandit_ftr_poacher" text="Беглая охотница" />
+    <string id="fc_bandit_ftr_sea_raiders_bandit" text="Секирница берега крушений" />
+    <string id="fc_bandit_ftr_sea_raiders_boss" text="Капитанша берега крушений" />
+    <string id="fc_bandit_ftr_sea_raiders_chief" text="Килеломка" />
+    <string id="fc_bandit_ftr_sea_raiders_raider" text="Налётчица Бурных Волн" />
+    <string id="fc_bandit_ftr_steppe_bandits_bandit" text="Степная конокрадка" />
+    <string id="fc_bandit_ftr_steppe_bandits_boss" text="Предводительница Грозового табуна" />
+    <string id="fc_bandit_ftr_steppe_bandits_chief" text="Всадница Грозового табуна" />
+    <string id="fc_bandit_ftr_steppe_bandits_raider" text="Конная лучница пыльных троп" />
+    <string id="fc_bandit_looter" text="Дорожный мародёр" />
+    <string id="fc_bandit_mountain_bandits_bandit" text="Грабитель перевалов" />
+    <string id="fc_bandit_mountain_bandits_boss" text="Гроза перевалов" />
+    <string id="fc_bandit_mountain_bandits_chief" text="Копейщик Высокого перевала" />
+    <string id="fc_bandit_mountain_bandits_raider" text="Сборщик перевальной дани" />
+    <string id="fc_bandit_mounted_pillager" text="Конный лучник тракта" />
+    <string id="fc_bandit_mounted_ransacker" text="Конный налётчик тракта" />
+    <string id="fc_bandit_poacher" text="Беглый охотник" />
+    <string id="fc_bandit_sea_raiders_bandit" text="Секирник берега крушений" />
+    <string id="fc_bandit_sea_raiders_boss" text="Капитан берега крушений" />
+    <string id="fc_bandit_sea_raiders_chief" text="Килелом" />
+    <string id="fc_bandit_sea_raiders_raider" text="Налётчик Бурных Волн" />
+    <string id="fc_bandit_southern_pirates_bandit" text="Корсар мелей" />
+    <string id="fc_bandit_southern_pirates_chief" text="Капитан Солёного Ветра" />
+    <string id="fc_bandit_southern_pirates_raider" text="Абордажник Крюка" />
+    <string id="fc_bandit_steppe_bandits_bandit" text="Степной конокрад" />
+    <string id="fc_bandit_steppe_bandits_boss" text="Главарь Грозового табуна" />
+    <string id="fc_bandit_steppe_bandits_chief" text="Разъезд Грозового табуна" />
+    <string id="fc_bandit_steppe_bandits_raider" text="Конный лучник пыльных троп" />
+    <string id="fc_battania_background_aster_archer_description" text="Ты учишь расстояния между вешками и упражняешься с лучниками из разных деревень. Каждая пара отвечает за тропу, которую не видно с соседнего поста." />
+    <string id="fc_battania_background_aster_archer_name" text="нести дозор с луком в Астере." />
+    <string id="fc_battania_background_bowyers_description" text="Твоя семья помечает каждую тисовую заготовку годом рубки. Древесина сохнет годами, а перед первым выстрелом мастера долго проверяют, ровно ли гнутся плечи лука." />
+    <string id="fc_battania_background_bowyers_name" text="Лучные мастера Литриг" />
+    <string id="fc_battania_background_caravan_quartermaster_description" text="Начальник охраны доверяет тебе фураж, зерно и запасную сбрую. Ты узнаёшь цену опоздания и запоминаешь деревни, где даже зимой можно купить припасы." />
+    <string id="fc_battania_background_caravan_quartermaster_name" text="снабжать обозы Тивальского тракта." />
+    <string id="fc_battania_background_ferrymen_description" text="Твоя семья возит через мелководье гончаров, рыбаков и купцов. У пристани сходятся вести со всех рынков, а спор о плате нужно уладить до следующего рейса." />
+    <string id="fc_battania_background_ferrymen_name" text="Перевозчики Ллин-Тивала" />
+    <string id="fc_battania_background_find_the_caravan_description" text="Буря отрезает обоз в северном лесу. Ты ведёшь добровольцев старой дорогой и выводишь возчиков к домам до темноты." />
+    <string id="fc_battania_background_find_the_caravan_name" text="удалось вернуть пропавший обоз." />
+    <string id="fc_battania_background_foresters_description" text="После каждой бури твои родные обходят пограничные тропы. Ты учишься читать вешки закрытых дорог и искать твёрдую землю в затопленном лесу." />
+    <string id="fc_battania_background_foresters_name" text="Лесники Ольховых долин" />
+    <string id="fc_battania_background_gate_spear_description" text="У ворот ты учишься держать узкий проход копьём и доставать короткое оружие, когда противник прорывает строй." />
+    <string id="fc_battania_background_gate_spear_name" text="тренироваться с копейщиками Врат Пендрайка." />
+    <string id="fc_battania_background_healers_description" text="У ключа твоя семья промывает раны, сушит травы и посылает проводников за больными, которые не могут идти сами. Незнакомцу здесь помогают так же, как родному." />
+    <string id="fc_battania_background_healers_name" text="Лекари Линдового Ключа" />
+    <string id="fc_battania_background_hold_the_pass_description" text="Во время набега ты остаёшься с последними защитниками Пендрайка. За воротами собираешь второй строй и держишь открытым путь отхода до прихода помощи." />
+    <string id="fc_battania_background_hold_the_pass_name" text="удалось удержать перевал до прихода помощи." />
+    <string id="fc_battania_background_keep_ledger_description" text="Ты записываешь каждый мешок зерна и каждую заготовку, отпущенную в долг. К жатве уже знаешь, какой товар кончится до прихода следующего обоза." />
+    <string id="fc_battania_background_keep_ledger_name" text="вести книгу рыночной лавки в Гланисе." />
+    <string id="fc_battania_background_make_the_bows_description" text="Лучным мастерам не хватает сухой древесины. Ты находишь тис в трёх мастерских, распределяешь работу и сдаёшь луки до закрытия перевала." />
+    <string id="fc_battania_background_make_the_bows_name" text="удалось выполнить зимний заказ дозора." />
+    <string id="fc_battania_background_make_the_compact_description" text="Спор о плате за места грозит закрыть рынок. Ты собираешь за одним столом эльфийских мастеров лука и гончаров из числа людей. Находишь цену, которую могут платить обе стороны." />
+    <string id="fc_battania_background_make_the_compact_name" text="удалось заключить уговор на нижнем рынке." />
+    <string id="fc_battania_background_market_weights_description" text="На нижнем рынке ты сравниваешь купеческие гири и чинишь маленькие весы. Вскоре взрослые приносят тебе свои мерки на проверку." />
+    <string id="fc_battania_background_market_weights_name" text="способностью считать и мерить." />
+    <string id="fc_battania_background_mend_crossings_description" text="Зимний паводок унёс настил двух мостков. Ты учишься подгонять брёвна и укреплять переправы до прихода весенних обозов." />
+    <string id="fc_battania_background_mend_crossings_name" text="помогать чинить переправы долины." />
+    <string id="fc_battania_background_oathkeepers_description" text="Твоя семья лесных эльфов хранила клятвы, данные в Высокой роще. В Гланисе ты учишь сигналы дозора и слушаешь, как люди и эльфы обещают вместе беречь дороги." />
+    <string id="fc_battania_background_oathkeepers_name" text="Хранители клятвы Рощи" />
+    <string id="fc_battania_background_pack_ponies_description" text="Ты водишь молодых пони через мелководье. После каждой вылазки осматриваешь копыта и промываешь ранки, натёртые сбруей." />
+    <string id="fc_battania_background_pack_ponies_name" text="терпением в обращении с вьючными пони." />
+    <string id="fc_battania_background_reed_bow_description" text="Когда с озера поднимается ветер, ты стреляешь по подвешенным кускам коры. Со временем учишься выжидать и попадать в раскачивающуюся цель." />
+    <string id="fc_battania_background_reed_bow_name" text="меткостью с тростниковым луком." />
+    <string id="fc_battania_background_save_the_crossing_description" text="Когда вода поднимается, ты собираешь лодки и брёвна для защиты пристани. Зерно успевают переправить на другой берег, а пристань выстаивает до весны." />
+    <string id="fc_battania_background_save_the_crossing_name" text="удалось спасти пристань от паводка." />
+    <string id="fc_battania_background_season_yew_description" text="Ты сортируешь выдержанный тис, режешь зарубки и относишь луки на опушку. Каждый лук, который тебе доверили доделать, приходится испытать собственным выстрелом." />
+    <string id="fc_battania_background_season_yew_name" text="учиться у лучного мастера Литриг." />
+    <string id="fc_battania_background_settle_quarrels_description" text="Когда деревенские и городские друзья ссорятся из-за игры, ты выслушиваешь обе стороны и находишь правила, с которыми все согласны." />
+    <string id="fc_battania_background_settle_quarrels_name" text="умением мирить поссорившихся." />
+    <string id="fc_battania_background_spring_remedies_description" text="Ты собираешь кору и корни в тенистых оврагах, отмеряешь порошки и помогаешь обрабатывать раны дозорных." />
+    <string id="fc_battania_background_spring_remedies_name" text="учиться лекарскому делу у Линдового Ключа." />
+    <string id="fc_battania_background_survey_paths_description" text="Дозор просит отмечать, где отряд может пройти незаметно, а где его увидят с холмов. По твоим записям выбирают путь для следующего осеннего обхода." />
+    <string id="fc_battania_background_survey_paths_name" text="размечать тропы для дозора Астера." />
+    <string id="fc_battania_background_trail_marks_description" text="Ты знаешь, что означают зарубки на ветках и кучки камней. Когда дождь размывает тропы, дети зовут тебя показать дорогу домой." />
+    <string id="fc_battania_background_trail_marks_name" text="умением читать лесные вешки." />
+    <string id="fc_battania_background_vale_outrider_description" text="На пони ты объезжаешь гребни над ольховыми лесами. Где становится слишком круто для верховой езды, спешиваешься и отмечаешь остаток пути пешком." />
+    <string id="fc_battania_background_vale_outrider_name" text="ездить впереди дозоров долины." />
+    <string id="fc_battania_background_warden_messenger_description" text="Ты доставляешь вести в деревни, даже когда дозор меняет маршруты. Важно знать, у кого тихо спросить дорогу и какие ворота ещё открыты." />
+    <string id="fc_battania_background_warden_messenger_name" text="возить запечатанные письма стражей Рощи." />
+    <string id="fc_battania_briar_gang" text="Терновая шайка" />
+    <string id="fc_battania_briar_gang_female" text="Тресса" />
+    <string id="fc_battania_briar_gang_hideout" text="Терновое логово" />
+    <string id="fc_battania_briar_gang_male" text="Рев" />
+    <string id="fc_battania_castle_B4_name" text="Врата Пендрайка" />
+    <string id="fc_battania_castle_B4_text" text="Баттанская крепость прикрывает подъём к северным высотам. Здесь копейщики Рощи, принявшие клятву, упражняются рядом с клановым гарнизоном." />
+    <string id="fc_battania_castle_B7_name" text="Дозор Астера" />
+    <string id="fc_battania_castle_B7_text" text="Старая крепость сторожит западные тропы. Эльфийские дозорные отмечают безопасные проходы ольховыми вешками и передают в Гланис вести о налётчиках." />
+    <string id="fc_battania_castle_village_B4_1_name" text="Старый Пендрайк" />
+    <string id="fc_battania_castle_village_B4_1_text" text="Деревня хранит имя старой переправы. Семьи с перевала отправляют сыновей и дочерей служить в копейных ротах у Врат." />
+    <string id="fc_battania_castle_village_B4_2_name" text="Линдовый Ключ" />
+    <string id="fc_battania_castle_village_B4_2_text" text="Под рощей бьёт прозрачный ключ. Здесь собираются проводники северной дороги, а лучших из них принимают лучниками в клятвенные роты." />
+    <string id="fc_battania_castle_village_B7_1_name" text="Астерская Высота" />
+    <string id="fc_battania_castle_village_B7_1_text" text="Под Астером стоят дома семей западного дозора. Молодые добровольцы приносят здесь клятву, прежде чем получить место в одной из застав." />
+    <string id="fc_battania_castle_village_B7_2_name" text="Лозы Имлага" />
+    <string id="fc_battania_castle_village_B7_2_text" text="На тёплых склонах Имлага вьётся белый виноград. Бочки спускают к городу, а новобранцы поднимаются на учебный двор Астера." />
+    <string id="fc_battania_elf_alder_arrow" text="Меткая стрела долин" />
+    <string id="fc_battania_elf_alder_veteran" text="Ветеран Ольховых долин" />
+    <string id="fc_battania_elf_aster_shield" text="Щитоносец Астера" />
+    <string id="fc_battania_elf_canopy_watch" text="Дозорная полога" />
+    <string id="fc_battania_elf_caravan_guard" text="Страж каравана" />
+    <string id="fc_battania_elf_caravan_rider" text="Караванная провожатая" />
+    <string id="fc_battania_elf_caravan_rider_veteran" text="Старшая провожатая Тивала" />
+    <string id="fc_battania_elf_forest_bandit_2" text="Браконьер Зелёной чащи (эльф)" />
+    <string id="fc_battania_elf_forest_bandit_2_female" text="Браконьерка Зелёной чащи (эльфийка)" />
+    <string id="fc_battania_elf_forest_bandit_3" text="Лучник густолесья (эльф)" />
+    <string id="fc_battania_elf_forest_bandit_3_female" text="Лучница густолесья (эльфийка)" />
+    <string id="fc_battania_elf_forest_bandit_4" text="Длинный лук Чёрной ветви (эльф)" />
+    <string id="fc_battania_elf_forest_bandit_4_female" text="Лучница Чёрной ветви (эльфийка)" />
+    <string id="fc_battania_elf_gate_guard" text="Привратник Рощи" />
+    <string id="fc_battania_elf_gate_guard_female" text="Привратница Рощи" />
+    <string id="fc_battania_elf_glanys_bowwoman" text="Длиннолучница Гланиса" />
+    <string id="fc_battania_elf_glanys_large_shield" text="Мечник с широким щитом" />
+    <string id="fc_battania_elf_glanys_marksman" text="Длинный лук Гланиса" />
+    <string id="fc_battania_elf_glanys_swordsman" text="Мечник Гланиса" />
+    <string id="fc_battania_elf_grove_blade_apprentice" text="Ученица двух клинков" />
+    <string id="fc_battania_elf_grove_blade_dancer" text="Танцующая с клинками" />
+    <string id="fc_battania_elf_grove_bow" text="Лучница Высокой рощи" />
+    <string id="fc_battania_elf_grove_bow_master" text="Мастер длинного лука Рощи" />
+    <string id="fc_battania_elf_grove_duelist" text="Дуэлянтка Рощи" />
+    <string id="fc_battania_elf_grove_fencer" text="Фехтовальщица Рощи" />
+    <string id="fc_battania_elf_grove_sharpshot" text="Мастер лука Высокой рощи" />
+    <string id="fc_battania_elf_grove_spear" text="Копейщик Рощи" />
+    <string id="fc_battania_elf_hunter" text="Лесной охотник долин" />
+    <string id="fc_battania_elf_lithrig_blade" text="Клинок Литриг" />
+    <string id="fc_battania_elf_lithrig_sword" text="Фехтовальщица Литриг" />
+    <string id="fc_battania_elf_oath_candidate" text="Оруженосец Рощи" />
+    <string id="fc_battania_elf_oath_candidate_female" text="Оруженосица Рощи" />
+    <string id="fc_battania_elf_oath_guard" text="Клятвенный страж Рощи" />
+    <string id="fc_battania_elf_pass_keeper" text="Хранительница перевала" />
+    <string id="fc_battania_elf_path_patrol" text="Дозорная перевалов" />
+    <string id="fc_battania_elf_pendraic_bladeguard" text="Двуручный страж Пендрайка" />
+    <string id="fc_battania_elf_pendraic_falx" text="Фальксник Пендрайка" />
+    <string id="fc_battania_elf_pendraic_keeper" text="Хранитель перевала" />
+    <string id="fc_battania_elf_pendraic_reaver" text="Штурмовик Пендрайка" />
+    <string id="fc_battania_elf_pendraic_shield" text="Щит Пендрайка" />
+    <string id="fc_battania_elf_resident" text="Эльфийский горожанин" />
+    <string id="fc_battania_elf_resident_female" text="Эльфийская горожанка" />
+    <string id="fc_battania_elf_road_bandit_1" text="Дорожный мародёр (эльф)" />
+    <string id="fc_battania_elf_road_bandit_1_female" text="Дорожная мародёрка (эльфийка)" />
+    <string id="fc_battania_elf_road_bandit_2" text="Дорожный грабитель (эльф)" />
+    <string id="fc_battania_elf_road_bandit_2_female" text="Дорожная грабительница (эльфийка)" />
+    <string id="fc_battania_elf_road_bandit_3" text="Сборщик дорожной дани (эльф)" />
+    <string id="fc_battania_elf_road_bandit_3_female" text="Сборщица дорожной дани (эльфийка)" />
+    <string id="fc_battania_elf_road_rider" text="Всадница тракта" />
+    <string id="fc_battania_elf_road_veteran" text="Ветеран Тивальского тракта" />
+    <string id="fc_battania_elf_road_watch" text="Дозорный тракта" />
+    <string id="fc_battania_elf_silverleaf_blade_dancer" text="Танцующий с клинками" />
+    <string id="fc_battania_elf_silverleaf_blade_master" text="Мастер Танца клинков" />
+    <string id="fc_battania_elf_silverleaf_candidate" text="Претендент Серебряного листа" />
+    <string id="fc_battania_elf_silverleaf_champion" text="Защитница Серебряного листа" />
+    <string id="fc_battania_elf_silverleaf_scout" text="Следопытница Серебряного листа" />
+    <string id="fc_battania_elf_silverleaf_warden" text="Хранитель Серебряного листа" />
+    <string id="fc_battania_elf_silverleaf_warden_female" text="Хранительница Серебряного листа" />
+    <string id="fc_battania_elf_spear" text="Копейщик долин" />
+    <string id="fc_battania_elf_stone_path_guard" text="Страж Каменных троп" />
+    <string id="fc_battania_elf_thicket_bow" text="Лучница Рощи Литриг" />
+    <string id="fc_battania_elf_thorn_boss" text="Главарь Терновой шайки" />
+    <string id="fc_battania_elf_thorn_bow" text="Терновая лучница" />
+    <string id="fc_battania_elf_thorn_cutthroat" text="Терновый разбойник" />
+    <string id="fc_battania_elf_thorn_raider" text="Терновый налётчик" />
+    <string id="fc_battania_elf_trail_sentry" text="Дозорная троп" />
+    <string id="fc_battania_elf_tywal_pathfinder" text="Следопытница Тивала" />
+    <string id="fc_battania_elf_tywal_skirmisher" text="Боевая дозорная Тивала" />
+    <string id="fc_battania_elf_tywal_thrower" text="Метательница Тивала" />
+    <string id="fc_battania_elf_tywal_tracker" text="Следопыт Тивала" />
+    <string id="fc_battania_elf_tywal_veteran" text="Застрельщица Тивала" />
+    <string id="fc_battania_elf_vale_huntress" text="Охотница долин" />
+    <string id="fc_battania_elf_vale_pikeman" text="Пикейщик троп" />
+    <string id="fc_battania_elf_vale_retainer" text="Дружинник долин" />
+    <string id="fc_battania_elf_volunteer" text="Доброволец Ольховых долин" />
+    <string id="fc_battania_elf_volunteer_female" text="Доброволица Ольховых долин" />
+    <string id="fc_battania_elf_woodlander" text="Эльфийский лесник" />
+    <string id="fc_battania_elf_woodlander_female" text="Эльфийская лесница" />
+    <string id="fc_battania_human_road_bandit_2" text="Дорожный грабитель" />
+    <string id="fc_battania_human_road_bandit_2_female" text="Дорожная грабительница" />
+    <string id="fc_battania_human_road_bandit_3" text="Сборщик дорожной дани" />
+    <string id="fc_battania_human_road_bandit_3_female" text="Сборщица дорожной дани" />
+    <string id="fc_battania_rare_blade_hire" text="Нанять претендента Серебряного листа ({FC_SILVERLEAF_PRICE} ден.)" />
+    <string id="fc_battania_rare_hire" text="Нанять следопытницу Серебряного листа ({FC_SILVERLEAF_PRICE} ден.)" />
+    <string id="fc_battania_town_B2_name" text="Гланис-на-Тивале" />
+    <string id="fc_battania_town_B2_text" text="Над тёмной водой Ллин-Тивала баттанские кланы по-прежнему собираются давать клятвы. Стражи Высокой рощи держат тропы открытыми, а на нижнем рынке эльфы, делающие луки, торгуют рядом с гончарами-людьми." />
+    <string id="fc_battania_town_WSE_V011_B01_name" text="Ард-Кейлин" />
+    <string id="fc_battania_town_WSE_V011_B01_text" text="Рынок Ард-Кейлина стоит на старой границе кланов. Люди-коневоды из Глен-Верина и эльфийские хранители корней у одного камня решают, где пасти коней и по каким тропам ходить через лес. Серебро из Ат-Дайре взвешивают при свидетелях с обеих сторон гряды." />
+    <string id="fc_battania_village_B2_1_name" text="Глиняный Берег" />
+    <string id="fc_battania_village_B2_1_text" text="Глина с берега Ллин-Тивала кормит гончаров Гланиса. Эльфы-перевозчики ставят знаки на мелководье, пока местные семьи выбирают глину для печей." />
+    <string id="fc_battania_village_B2_2_name" text="Роща Литриг" />
+    <string id="fc_battania_village_B2_2_text" text="Дома стоят среди тисов в верховьях долины. Лесники сушат заготовки для луков и учат молодёжь бесшумно ходить в сыром подлеске." />
+    <string id="fc_battania_village_B2_3_name" text="Поля Морихига" />
+    <string id="fc_battania_village_B2_3_text" text="В котловине зеленеют поля ячменя и пшеницы. Люди и эльфы держат общие амбары и по очереди сторожат выход из долины." />
+    <string id="fc_battania_village_WSE_V011_B01_1_name" text="Глен-Верин" />
+    <string id="fc_battania_village_WSE_V011_B01_1_text" text="На лугах под Ард-Кейлином семьи разводят выносливых коней для горных троп. Эльфийские разъезды стерегут табуны, а коневоды-люди приучают лошадей ступать по мокрому камню." />
+    <string id="fc_battania_village_WSE_V011_B01_2_name" text="Брин-Арвин" />
+    <string id="fc_battania_village_WSE_V011_B01_2_text" text="Лесорубы обвязывают ольховым прутом деревья, которые можно срубить. Эльфы-дозорные берегут старые рощи, где вызревают семена и укрывается зверьё. Весной все вместе чинят дорогу, по которой возят брёвна в Ард-Кейлин." />
+    <string id="fc_battania_village_WSE_V011_B01_3_name" text="Ат-Дайре" />
+    <string id="fc_battania_village_WSE_V011_B01_3_text" text="Рудокопы сносят породу из неглубоких выработок на гряде. Эльфы и люди по очереди дежурят у весов, а доля с каждой партии идёт на покупку крепёжного леса для новой шахты." />
+    <string id="fc_battania_village_WSE_V0122_B2_4_name" text="Брин-Тайло" />
+    <string id="fc_battania_village_WSE_V0122_B2_4_text" text="Рудокопы Брин-Тайло сортируют серебряную руду на светлом склоне над домами. Эльфийские проводники размечают дорогу до Гланиса на случай тумана. У ворот стоят общинные весы." />
+    <string id="fc_dark_elf_title" text="Тёмный эльф" />
+    <string id="fc_district_amberroad_a_3_f" text="Лучница Янтарной дороги" />
+    <string id="fc_district_amberroad_a_3_m" text="Щитоносец Янтарной дороги" />
+    <string id="fc_district_amberroad_a_4_f" text="Бывалая лучница Янтарной дороги" />
+    <string id="fc_district_amberroad_a_4_m" text="Бывалый щитоносец Янтарной дороги" />
+    <string id="fc_district_amberroad_a_5_f" text="Матёрая лучница Янтарной дороги" />
+    <string id="fc_district_amberroad_a_5_m" text="Матёрый щитоносец Янтарной дороги" />
+    <string id="fc_district_amberroad_b_3_f" text="Копейщица Янтарной дороги" />
+    <string id="fc_district_amberroad_b_3_m" text="Застрельщик Янтарной дороги" />
+    <string id="fc_district_amberroad_b_4_f" text="Бывалая копейщица Янтарной дороги" />
+    <string id="fc_district_amberroad_b_4_m" text="Бывалый застрельщик Янтарной дороги" />
+    <string id="fc_district_amberroad_b_5_f" text="Матёрая копейщица Янтарной дороги" />
+    <string id="fc_district_amberroad_b_5_m" text="Матёрый застрельщик Янтарной дороги" />
+    <string id="fc_district_amberroad_escort_f" text="Караванная охранница Янтарной дороги" />
+    <string id="fc_district_amberroad_escort_m" text="Караванный охранник Янтарной дороги" />
+    <string id="fc_district_amberroad_escort_veteran_f" text="Караванная десятница Янтарной дороги" />
+    <string id="fc_district_amberroad_escort_veteran_m" text="Караванный десятник Янтарной дороги" />
+    <string id="fc_district_amberroad_guard_f" text="Стражница дома Янтарной дороги" />
+    <string id="fc_district_amberroad_guard_m" text="Страж дома Янтарной дороги" />
+    <string id="fc_district_amberroad_house_a_4_f" text="Бывалая родовая лучница Янтарной дороги" />
+    <string id="fc_district_amberroad_house_a_4_m" text="Бывалый родовой щитоносец Янтарной дороги" />
+    <string id="fc_district_amberroad_house_a_5_f" text="Матёрая родовая лучница Янтарной дороги" />
+    <string id="fc_district_amberroad_house_a_5_m" text="Матёрый родовой щитоносец Янтарной дороги" />
+    <string id="fc_district_amberroad_house_a_6_f" text="Прославленная родовая лучница Янтарной дороги" />
+    <string id="fc_district_amberroad_house_a_6_m" text="Прославленный родовой щитоносец Янтарной дороги" />
+    <string id="fc_district_amberroad_house_b_4_f" text="Бывалая родовая копейщица Янтарной дороги" />
+    <string id="fc_district_amberroad_house_b_4_m" text="Бывалый родовой застрельщик Янтарной дороги" />
+    <string id="fc_district_amberroad_house_b_5_f" text="Матёрая родовая копейщица Янтарной дороги" />
+    <string id="fc_district_amberroad_house_b_5_m" text="Матёрый родовой застрельщик Янтарной дороги" />
+    <string id="fc_district_amberroad_house_b_6_f" text="Прославленная родовая копейщица Янтарной дороги" />
+    <string id="fc_district_amberroad_house_b_6_m" text="Прославленный родовой застрельщик Янтарной дороги" />
+    <string id="fc_district_amberroad_house_f" text="Дружинница Янтарной дороги" />
+    <string id="fc_district_amberroad_house_m" text="Дружинник Янтарной дороги" />
+    <string id="fc_district_amberroad_notable_artisan_m" text="Ремесленник Янтарной дороги" />
+    <string id="fc_district_amberroad_notable_gangleader_f" text="Предводительница Обгорелых весов" />
+    <string id="fc_district_amberroad_notable_gangleader_m" text="Главарь Обгорелых весов" />
+    <string id="fc_district_amberroad_notable_headman_m" text="Староста Янтарной дороги" />
+    <string id="fc_district_amberroad_notable_merchant_f" text="Купчиха Янтарной дороги" />
+    <string id="fc_district_amberroad_notable_merchant_m" text="Купец Янтарной дороги" />
+    <string id="fc_district_amberroad_notable_ruralnotable_m" text="Старейшина Янтарной дороги" />
+    <string id="fc_district_amberroad_oath_f" text="Претендентка Янтарной дороги" />
+    <string id="fc_district_amberroad_oath_guard_f" text="Присягнувшая стражница Янтарной дороги" />
+    <string id="fc_district_amberroad_oath_guard_m" text="Присягнувший страж Янтарной дороги" />
+    <string id="fc_district_amberroad_oath_keeper_f" text="Хранительница клятвы Янтарной дороги" />
+    <string id="fc_district_amberroad_oath_keeper_m" text="Хранитель клятвы Янтарной дороги" />
+    <string id="fc_district_amberroad_oath_m" text="Претендент Янтарной дороги" />
+    <string id="fc_district_amberroad_outlaw_2_f" text="Грабительница Обгорелых весов" />
+    <string id="fc_district_amberroad_outlaw_2_m" text="Грабитель Обгорелых весов" />
+    <string id="fc_district_amberroad_outlaw_3_f" text="Налётчица Обгорелых весов" />
+    <string id="fc_district_amberroad_outlaw_3_m" text="Налётчик Обгорелых весов" />
+    <string id="fc_district_amberroad_outlaw_4_f" text="Предводительница Обгорелых весов" />
+    <string id="fc_district_amberroad_outlaw_4_m" text="Главарь Обгорелых весов" />
+    <string id="fc_district_amberroad_recruit_f" text="Новобранка Янтарной дороги" />
+    <string id="fc_district_amberroad_recruit_m" text="Новобранец Янтарной дороги" />
+    <string id="fc_district_amberroad_thug_1_f" text="Дозорная Обгорелых весов" />
+    <string id="fc_district_amberroad_thug_1_m" text="Дозорный Обгорелых весов" />
+    <string id="fc_district_amberroad_thug_2_f" text="Громила Обгорелых весов" />
+    <string id="fc_district_amberroad_thug_2_m" text="Громила Обгорелых весов" />
+    <string id="fc_district_amberroad_thug_3_f" text="Старшина Обгорелых весов" />
+    <string id="fc_district_amberroad_thug_3_m" text="Старшина Обгорелых весов" />
+    <string id="fc_district_amberroad_townsfolk_f" text="Горожанка Янтарной дороги" />
+    <string id="fc_district_amberroad_townsfolk_m" text="Горожанин Янтарной дороги" />
+    <string id="fc_district_amberroad_villager_f" text="Селянка Янтарной дороги" />
+    <string id="fc_district_amberroad_villager_m" text="Селянин Янтарной дороги" />
+    <string id="fc_district_amberroad_watch_f" text="Дозорная Янтарной дороги" />
+    <string id="fc_district_amberroad_watch_m" text="Дозорный Янтарной дороги" />
+    <string id="fc_district_eastlight_a_3_f" text="Арбалетчица Дворов рассвета" />
+    <string id="fc_district_eastlight_a_3_m" text="Копейщик Дворов рассвета" />
+    <string id="fc_district_eastlight_a_4_f" text="Бывалая арбалетчица Дворов рассвета" />
+    <string id="fc_district_eastlight_a_4_m" text="Бывалый копейщик Дворов рассвета" />
+    <string id="fc_district_eastlight_a_5_f" text="Матёрая арбалетчица Дворов рассвета" />
+    <string id="fc_district_eastlight_a_5_m" text="Матёрый копейщик Дворов рассвета" />
+    <string id="fc_district_eastlight_b_3_f" text="Щитоносица Дворов рассвета" />
+    <string id="fc_district_eastlight_b_3_m" text="Лучник Дворов рассвета" />
+    <string id="fc_district_eastlight_b_4_f" text="Бывалая щитоносица Дворов рассвета" />
+    <string id="fc_district_eastlight_b_4_m" text="Бывалый лучник Дворов рассвета" />
+    <string id="fc_district_eastlight_b_5_f" text="Матёрая щитоносица Дворов рассвета" />
+    <string id="fc_district_eastlight_b_5_m" text="Матёрый лучник Дворов рассвета" />
+    <string id="fc_district_eastlight_escort_f" text="Караванная охранница Дворов рассвета" />
+    <string id="fc_district_eastlight_escort_m" text="Караванный охранник Дворов рассвета" />
+    <string id="fc_district_eastlight_escort_veteran_f" text="Караванная десятница Дворов рассвета" />
+    <string id="fc_district_eastlight_escort_veteran_m" text="Караванный десятник Дворов рассвета" />
+    <string id="fc_district_eastlight_guard_f" text="Стражница дома Дворов рассвета" />
+    <string id="fc_district_eastlight_guard_m" text="Страж дома Дворов рассвета" />
+    <string id="fc_district_eastlight_house_a_4_f" text="Бывалая родовая арбалетчица Дворов рассвета" />
+    <string id="fc_district_eastlight_house_a_4_m" text="Бывалый родовой копейщик Дворов рассвета" />
+    <string id="fc_district_eastlight_house_a_5_f" text="Матёрая родовая арбалетчица Дворов рассвета" />
+    <string id="fc_district_eastlight_house_a_5_m" text="Матёрый родовой копейщик Дворов рассвета" />
+    <string id="fc_district_eastlight_house_a_6_f" text="Прославленная родовая арбалетчица Дворов рассвета" />
+    <string id="fc_district_eastlight_house_a_6_m" text="Прославленный родовой копейщик Дворов рассвета" />
+    <string id="fc_district_eastlight_house_b_4_f" text="Бывалая родовая щитоносица Дворов рассвета" />
+    <string id="fc_district_eastlight_house_b_4_m" text="Бывалый родовой лучник Дворов рассвета" />
+    <string id="fc_district_eastlight_house_b_5_f" text="Матёрая родовая щитоносица Дворов рассвета" />
+    <string id="fc_district_eastlight_house_b_5_m" text="Матёрый родовой лучник Дворов рассвета" />
+    <string id="fc_district_eastlight_house_b_6_f" text="Прославленная родовая щитоносица Дворов рассвета" />
+    <string id="fc_district_eastlight_house_b_6_m" text="Прославленный родовой лучник Дворов рассвета" />
+    <string id="fc_district_eastlight_house_f" text="Дружинница Дворов рассвета" />
+    <string id="fc_district_eastlight_house_m" text="Дружинник Дворов рассвета" />
+    <string id="fc_district_eastlight_notable_artisan_f" text="Ремесленница Дворов рассвета" />
+    <string id="fc_district_eastlight_notable_artisan_m" text="Ремесленник Дворов рассвета" />
+    <string id="fc_district_eastlight_notable_gangleader_f" text="Предводительница Стеклянной книги" />
+    <string id="fc_district_eastlight_notable_gangleader_m" text="Главарь Стеклянной книги" />
+    <string id="fc_district_eastlight_notable_headman_m" text="Староста Дворов рассвета" />
+    <string id="fc_district_eastlight_notable_merchant_f" text="Купчиха Дворов рассвета" />
+    <string id="fc_district_eastlight_notable_merchant_m" text="Купец Дворов рассвета" />
+    <string id="fc_district_eastlight_notable_ruralnotable_m" text="Старейшина Дворов рассвета" />
+    <string id="fc_district_eastlight_oath_f" text="Претендентка Дворов рассвета" />
+    <string id="fc_district_eastlight_oath_guard_f" text="Присягнувшая стражница Дворов рассвета" />
+    <string id="fc_district_eastlight_oath_guard_m" text="Присягнувший страж Дворов рассвета" />
+    <string id="fc_district_eastlight_oath_keeper_f" text="Хранительница клятвы Дворов рассвета" />
+    <string id="fc_district_eastlight_oath_keeper_m" text="Хранитель клятвы Дворов рассвета" />
+    <string id="fc_district_eastlight_oath_m" text="Претендент Дворов рассвета" />
+    <string id="fc_district_eastlight_outlaw_2_f" text="Грабительница Стеклянной книги" />
+    <string id="fc_district_eastlight_outlaw_2_m" text="Грабитель Стеклянной книги" />
+    <string id="fc_district_eastlight_outlaw_3_f" text="Налётчица Стеклянной книги" />
+    <string id="fc_district_eastlight_outlaw_3_m" text="Налётчик Стеклянной книги" />
+    <string id="fc_district_eastlight_outlaw_4_f" text="Предводительница Стеклянной книги" />
+    <string id="fc_district_eastlight_outlaw_4_m" text="Главарь Стеклянной книги" />
+    <string id="fc_district_eastlight_recruit_f" text="Новобранка Дворов рассвета" />
+    <string id="fc_district_eastlight_recruit_m" text="Новобранец Дворов рассвета" />
+    <string id="fc_district_eastlight_thug_1_f" text="Дозорная Стеклянной книги" />
+    <string id="fc_district_eastlight_thug_1_m" text="Дозорный Стеклянной книги" />
+    <string id="fc_district_eastlight_thug_2_f" text="Громила Стеклянной книги" />
+    <string id="fc_district_eastlight_thug_2_m" text="Громила Стеклянной книги" />
+    <string id="fc_district_eastlight_thug_3_f" text="Старшина Стеклянной книги" />
+    <string id="fc_district_eastlight_thug_3_m" text="Старшина Стеклянной книги" />
+    <string id="fc_district_eastlight_townsfolk_f" text="Горожанка Дворов рассвета" />
+    <string id="fc_district_eastlight_townsfolk_m" text="Горожанин Дворов рассвета" />
+    <string id="fc_district_eastlight_villager_f" text="Селянка Дворов рассвета" />
+    <string id="fc_district_eastlight_villager_m" text="Селянин Дворов рассвета" />
+    <string id="fc_district_eastlight_watch_f" text="Дозорная Дворов рассвета" />
+    <string id="fc_district_eastlight_watch_m" text="Дозорный Дворов рассвета" />
+    <string id="fc_district_forge_a_3_f" text="Арбалетчица Оловянных ворот" />
+    <string id="fc_district_forge_a_3_m" text="Щитоносец Оловянных ворот" />
+    <string id="fc_district_forge_a_4_f" text="Бывалая арбалетчица Оловянных ворот" />
+    <string id="fc_district_forge_a_4_m" text="Бывалый щитоносец Оловянных ворот" />
+    <string id="fc_district_forge_a_5_f" text="Матёрая арбалетчица Оловянных ворот" />
+    <string id="fc_district_forge_a_5_m" text="Матёрый щитоносец Оловянных ворот" />
+    <string id="fc_district_forge_b_3_f" text="Копейщица Оловянных ворот" />
+    <string id="fc_district_forge_b_3_m" text="Проломщик Оловянных ворот" />
+    <string id="fc_district_forge_b_4_f" text="Бывалая копейщица Оловянных ворот" />
+    <string id="fc_district_forge_b_4_m" text="Бывалый проломщик Оловянных ворот" />
+    <string id="fc_district_forge_b_5_f" text="Матёрая копейщица Оловянных ворот" />
+    <string id="fc_district_forge_b_5_m" text="Матёрый проломщик Оловянных ворот" />
+    <string id="fc_district_forge_escort_f" text="Караванная охранница Оловянных ворот" />
+    <string id="fc_district_forge_escort_m" text="Караванный охранник Оловянных ворот" />
+    <string id="fc_district_forge_escort_veteran_f" text="Караванная десятница Оловянных ворот" />
+    <string id="fc_district_forge_escort_veteran_m" text="Караванный десятник Оловянных ворот" />
+    <string id="fc_district_forge_guard_f" text="Стражница дома Оловянных ворот" />
+    <string id="fc_district_forge_guard_m" text="Страж дома Оловянных ворот" />
+    <string id="fc_district_forge_house_a_4_f" text="Бывалая родовая арбалетчица Оловянных ворот" />
+    <string id="fc_district_forge_house_a_4_m" text="Бывалый родовой щитоносец Оловянных ворот" />
+    <string id="fc_district_forge_house_a_5_f" text="Матёрая родовая арбалетчица Оловянных ворот" />
+    <string id="fc_district_forge_house_a_5_m" text="Матёрый родовой щитоносец Оловянных ворот" />
+    <string id="fc_district_forge_house_a_6_f" text="Прославленная родовая арбалетчица Оловянных ворот" />
+    <string id="fc_district_forge_house_a_6_m" text="Прославленный родовой щитоносец Оловянных ворот" />
+    <string id="fc_district_forge_house_b_4_f" text="Бывалая родовая копейщица Оловянных ворот" />
+    <string id="fc_district_forge_house_b_4_m" text="Бывалый родовой проломщик Оловянных ворот" />
+    <string id="fc_district_forge_house_b_5_f" text="Матёрая родовая копейщица Оловянных ворот" />
+    <string id="fc_district_forge_house_b_5_m" text="Матёрый родовой проломщик Оловянных ворот" />
+    <string id="fc_district_forge_house_b_6_f" text="Прославленная родовая копейщица Оловянных ворот" />
+    <string id="fc_district_forge_house_b_6_m" text="Прославленный родовой проломщик Оловянных ворот" />
+    <string id="fc_district_forge_house_f" text="Дружинница Оловянных ворот" />
+    <string id="fc_district_forge_house_m" text="Дружинник Оловянных ворот" />
+    <string id="fc_district_forge_notable_artisan_m" text="Ремесленник Оловянных ворот" />
+    <string id="fc_district_forge_notable_gangleader_f" text="Предводительница Расколотой наковальни" />
+    <string id="fc_district_forge_notable_gangleader_m" text="Главарь Расколотой наковальни" />
+    <string id="fc_district_forge_notable_headman_m" text="Староста Оловянных ворот" />
+    <string id="fc_district_forge_notable_merchant_f" text="Купчиха Оловянных ворот" />
+    <string id="fc_district_forge_notable_merchant_m" text="Купец Оловянных ворот" />
+    <string id="fc_district_forge_notable_ruralnotable_m" text="Старейшина Оловянных ворот" />
+    <string id="fc_district_forge_oath_f" text="Претендентка Оловянных ворот" />
+    <string id="fc_district_forge_oath_guard_f" text="Присягнувшая стражница Оловянных ворот" />
+    <string id="fc_district_forge_oath_guard_m" text="Присягнувший страж Оловянных ворот" />
+    <string id="fc_district_forge_oath_keeper_f" text="Хранительница клятвы Оловянных ворот" />
+    <string id="fc_district_forge_oath_keeper_m" text="Хранитель клятвы Оловянных ворот" />
+    <string id="fc_district_forge_oath_m" text="Претендент Оловянных ворот" />
+    <string id="fc_district_forge_outlaw_2_f" text="Грабительница Расколотой наковальни" />
+    <string id="fc_district_forge_outlaw_2_m" text="Грабитель Расколотой наковальни" />
+    <string id="fc_district_forge_outlaw_3_f" text="Налётчица Расколотой наковальни" />
+    <string id="fc_district_forge_outlaw_3_m" text="Налётчик Расколотой наковальни" />
+    <string id="fc_district_forge_outlaw_4_f" text="Предводительница Расколотой наковальни" />
+    <string id="fc_district_forge_outlaw_4_m" text="Главарь Расколотой наковальни" />
+    <string id="fc_district_forge_recruit_f" text="Новобранка Оловянных ворот" />
+    <string id="fc_district_forge_recruit_m" text="Новобранец Оловянных ворот" />
+    <string id="fc_district_forge_thug_1_f" text="Дозорная Расколотой наковальни" />
+    <string id="fc_district_forge_thug_1_m" text="Дозорный Расколотой наковальни" />
+    <string id="fc_district_forge_thug_2_f" text="Громила Расколотой наковальни" />
+    <string id="fc_district_forge_thug_2_m" text="Громила Расколотой наковальни" />
+    <string id="fc_district_forge_thug_3_f" text="Старшина Расколотой наковальни" />
+    <string id="fc_district_forge_thug_3_m" text="Старшина Расколотой наковальни" />
+    <string id="fc_district_forge_townsfolk_f" text="Горожанка Оловянных ворот" />
+    <string id="fc_district_forge_townsfolk_m" text="Горожанин Оловянных ворот" />
+    <string id="fc_district_forge_villager_f" text="Селянка Оловянных ворот" />
+    <string id="fc_district_forge_villager_m" text="Селянин Оловянных ворот" />
+    <string id="fc_district_forge_watch_f" text="Дозорная Оловянных ворот" />
+    <string id="fc_district_forge_watch_m" text="Дозорный Оловянных ворот" />
+    <string id="fc_district_foundry_a_3_f" text="Арбалетчица Железного акведука" />
+    <string id="fc_district_foundry_a_3_m" text="Щитоносец Железного акведука" />
+    <string id="fc_district_foundry_a_4_f" text="Бывалая арбалетчица Железного акведука" />
+    <string id="fc_district_foundry_a_4_m" text="Бывалый щитоносец Железного акведука" />
+    <string id="fc_district_foundry_a_5_f" text="Матёрая арбалетчица Железного акведука" />
+    <string id="fc_district_foundry_a_5_m" text="Матёрый щитоносец Железного акведука" />
+    <string id="fc_district_foundry_b_3_f" text="Проломщица Железного акведука" />
+    <string id="fc_district_foundry_b_3_m" text="Копейщик Железного акведука" />
+    <string id="fc_district_foundry_b_4_f" text="Бывалая проломщица Железного акведука" />
+    <string id="fc_district_foundry_b_4_m" text="Бывалый копейщик Железного акведука" />
+    <string id="fc_district_foundry_b_5_f" text="Матёрая проломщица Железного акведука" />
+    <string id="fc_district_foundry_b_5_m" text="Матёрый копейщик Железного акведука" />
+    <string id="fc_district_foundry_escort_f" text="Караванная охранница Железного акведука" />
+    <string id="fc_district_foundry_escort_m" text="Караванный охранник Железного акведука" />
+    <string id="fc_district_foundry_escort_veteran_f" text="Караванная десятница Железного акведука" />
+    <string id="fc_district_foundry_escort_veteran_m" text="Караванный десятник Железного акведука" />
+    <string id="fc_district_foundry_guard_f" text="Стражница дома Железного акведука" />
+    <string id="fc_district_foundry_guard_m" text="Страж дома Железного акведука" />
+    <string id="fc_district_foundry_house_a_4_f" text="Бывалая родовая арбалетчица Железного акведука" />
+    <string id="fc_district_foundry_house_a_4_m" text="Бывалый родовой щитоносец Железного акведука" />
+    <string id="fc_district_foundry_house_a_5_f" text="Матёрая родовая арбалетчица Железного акведука" />
+    <string id="fc_district_foundry_house_a_5_m" text="Матёрый родовой щитоносец Железного акведука" />
+    <string id="fc_district_foundry_house_a_6_f" text="Прославленная родовая арбалетчица Железного акведука" />
+    <string id="fc_district_foundry_house_a_6_m" text="Прославленный родовой щитоносец Железного акведука" />
+    <string id="fc_district_foundry_house_b_4_f" text="Бывалая родовая проломщица Железного акведука" />
+    <string id="fc_district_foundry_house_b_4_m" text="Бывалый родовой копейщик Железного акведука" />
+    <string id="fc_district_foundry_house_b_5_f" text="Матёрая родовая проломщица Железного акведука" />
+    <string id="fc_district_foundry_house_b_5_m" text="Матёрый родовой копейщик Железного акведука" />
+    <string id="fc_district_foundry_house_b_6_f" text="Прославленная родовая проломщица Железного акведука" />
+    <string id="fc_district_foundry_house_b_6_m" text="Прославленный родовой копейщик Железного акведука" />
+    <string id="fc_district_foundry_house_f" text="Дружинница Железного акведука" />
+    <string id="fc_district_foundry_house_m" text="Дружинник Железного акведука" />
+    <string id="fc_district_foundry_notable_artisan_f" text="Ремесленница Железного акведука" />
+    <string id="fc_district_foundry_notable_artisan_m" text="Ремесленник Железного акведука" />
+    <string id="fc_district_foundry_notable_gangleader_f" text="Предводительница Чёрных клещей" />
+    <string id="fc_district_foundry_notable_gangleader_m" text="Главарь Чёрных клещей" />
+    <string id="fc_district_foundry_notable_headman_m" text="Староста Железного акведука" />
+    <string id="fc_district_foundry_notable_merchant_f" text="Купчиха Железного акведука" />
+    <string id="fc_district_foundry_notable_merchant_m" text="Купец Железного акведука" />
+    <string id="fc_district_foundry_notable_ruralnotable_m" text="Старейшина Железного акведука" />
+    <string id="fc_district_foundry_oath_f" text="Претендентка Железного акведука" />
+    <string id="fc_district_foundry_oath_guard_f" text="Присягнувшая стражница Железного акведука" />
+    <string id="fc_district_foundry_oath_guard_m" text="Присягнувший страж Железного акведука" />
+    <string id="fc_district_foundry_oath_keeper_f" text="Хранительница клятвы Железного акведука" />
+    <string id="fc_district_foundry_oath_keeper_m" text="Хранитель клятвы Железного акведука" />
+    <string id="fc_district_foundry_oath_m" text="Претендент Железного акведука" />
+    <string id="fc_district_foundry_outlaw_2_f" text="Грабительница Чёрных клещей" />
+    <string id="fc_district_foundry_outlaw_2_m" text="Грабитель Чёрных клещей" />
+    <string id="fc_district_foundry_outlaw_3_f" text="Налётчица Чёрных клещей" />
+    <string id="fc_district_foundry_outlaw_3_m" text="Налётчик Чёрных клещей" />
+    <string id="fc_district_foundry_outlaw_4_f" text="Предводительница Чёрных клещей" />
+    <string id="fc_district_foundry_outlaw_4_m" text="Главарь Чёрных клещей" />
+    <string id="fc_district_foundry_recruit_f" text="Новобранка Железного акведука" />
+    <string id="fc_district_foundry_recruit_m" text="Новобранец Железного акведука" />
+    <string id="fc_district_foundry_thug_1_f" text="Дозорная Чёрных клещей" />
+    <string id="fc_district_foundry_thug_1_m" text="Дозорный Чёрных клещей" />
+    <string id="fc_district_foundry_thug_2_f" text="Громила Чёрных клещей" />
+    <string id="fc_district_foundry_thug_2_m" text="Громила Чёрных клещей" />
+    <string id="fc_district_foundry_thug_3_f" text="Старшина Чёрных клещей" />
+    <string id="fc_district_foundry_thug_3_m" text="Старшина Чёрных клещей" />
+    <string id="fc_district_foundry_townsfolk_f" text="Горожанка Железного акведука" />
+    <string id="fc_district_foundry_townsfolk_m" text="Горожанин Железного акведука" />
+    <string id="fc_district_foundry_villager_f" text="Селянка Железного акведука" />
+    <string id="fc_district_foundry_villager_m" text="Селянин Железного акведука" />
+    <string id="fc_district_foundry_watch_f" text="Дозорная Железного акведука" />
+    <string id="fc_district_foundry_watch_m" text="Дозорный Железного акведука" />
+    <string id="fc_district_frost_a_3_f" text="Лучница Ледяного Паруса" />
+    <string id="fc_district_frost_a_3_m" text="Проломщик Ледяного Паруса" />
+    <string id="fc_district_frost_a_4_f" text="Бывалая лучница Ледяного Паруса" />
+    <string id="fc_district_frost_a_4_m" text="Бывалый проломщик Ледяного Паруса" />
+    <string id="fc_district_frost_a_5_f" text="Матёрая лучница Ледяного Паруса" />
+    <string id="fc_district_frost_a_5_m" text="Матёрый проломщик Ледяного Паруса" />
+    <string id="fc_district_frost_b_3_f" text="Щитоносица Ледяного Паруса" />
+    <string id="fc_district_frost_b_3_m" text="Застрельщик Ледяного Паруса" />
+    <string id="fc_district_frost_b_4_f" text="Бывалая щитоносица Ледяного Паруса" />
+    <string id="fc_district_frost_b_4_m" text="Бывалый застрельщик Ледяного Паруса" />
+    <string id="fc_district_frost_b_5_f" text="Матёрая щитоносица Ледяного Паруса" />
+    <string id="fc_district_frost_b_5_m" text="Матёрый застрельщик Ледяного Паруса" />
+    <string id="fc_district_frost_escort_f" text="Караванная охранница Ледяного Паруса" />
+    <string id="fc_district_frost_escort_m" text="Караванный охранник Ледяного Паруса" />
+    <string id="fc_district_frost_escort_veteran_f" text="Караванная десятница Ледяного Паруса" />
+    <string id="fc_district_frost_escort_veteran_m" text="Караванный десятник Ледяного Паруса" />
+    <string id="fc_district_frost_guard_f" text="Стражница дома Ледяного Паруса" />
+    <string id="fc_district_frost_guard_m" text="Страж дома Ледяного Паруса" />
+    <string id="fc_district_frost_house_a_4_f" text="Бывалая родовая лучница Ледяного Паруса" />
+    <string id="fc_district_frost_house_a_4_m" text="Бывалый родовой проломщик Ледяного Паруса" />
+    <string id="fc_district_frost_house_a_5_f" text="Матёрая родовая лучница Ледяного Паруса" />
+    <string id="fc_district_frost_house_a_5_m" text="Матёрый родовой проломщик Ледяного Паруса" />
+    <string id="fc_district_frost_house_a_6_f" text="Прославленная родовая лучница Ледяного Паруса" />
+    <string id="fc_district_frost_house_a_6_m" text="Прославленный родовой проломщик Ледяного Паруса" />
+    <string id="fc_district_frost_house_b_4_f" text="Бывалая родовая щитоносица Ледяного Паруса" />
+    <string id="fc_district_frost_house_b_4_m" text="Бывалый родовой застрельщик Ледяного Паруса" />
+    <string id="fc_district_frost_house_b_5_f" text="Матёрая родовая щитоносица Ледяного Паруса" />
+    <string id="fc_district_frost_house_b_5_m" text="Матёрый родовой застрельщик Ледяного Паруса" />
+    <string id="fc_district_frost_house_b_6_f" text="Прославленная родовая щитоносица Ледяного Паруса" />
+    <string id="fc_district_frost_house_b_6_m" text="Прославленный родовой застрельщик Ледяного Паруса" />
+    <string id="fc_district_frost_house_f" text="Дружинница Ледяного Паруса" />
+    <string id="fc_district_frost_house_m" text="Дружинник Ледяного Паруса" />
+    <string id="fc_district_frost_notable_artisan_m" text="Ремесленник Ледяного Паруса" />
+    <string id="fc_district_frost_notable_gangleader_f" text="Предводительница Расколотого киля" />
+    <string id="fc_district_frost_notable_gangleader_m" text="Главарь Расколотого киля" />
+    <string id="fc_district_frost_notable_headman_m" text="Староста Ледяного Паруса" />
+    <string id="fc_district_frost_notable_merchant_f" text="Купчиха Ледяного Паруса" />
+    <string id="fc_district_frost_notable_merchant_m" text="Купец Ледяного Паруса" />
+    <string id="fc_district_frost_notable_ruralnotable_m" text="Старейшина Ледяного Паруса" />
+    <string id="fc_district_frost_oath_f" text="Претендентка Ледяного Паруса" />
+    <string id="fc_district_frost_oath_guard_f" text="Присягнувшая стражница Ледяного Паруса" />
+    <string id="fc_district_frost_oath_guard_m" text="Присягнувший страж Ледяного Паруса" />
+    <string id="fc_district_frost_oath_keeper_f" text="Хранительница клятвы Ледяного Паруса" />
+    <string id="fc_district_frost_oath_keeper_m" text="Хранитель клятвы Ледяного Паруса" />
+    <string id="fc_district_frost_oath_m" text="Претендент Ледяного Паруса" />
+    <string id="fc_district_frost_outlaw_2_f" text="Грабительница Расколотого киля" />
+    <string id="fc_district_frost_outlaw_2_m" text="Грабитель Расколотого киля" />
+    <string id="fc_district_frost_outlaw_3_f" text="Налётчица Расколотого киля" />
+    <string id="fc_district_frost_outlaw_3_m" text="Налётчик Расколотого киля" />
+    <string id="fc_district_frost_outlaw_4_f" text="Предводительница Расколотого киля" />
+    <string id="fc_district_frost_outlaw_4_m" text="Главарь Расколотого киля" />
+    <string id="fc_district_frost_recruit_f" text="Новобранка Ледяного Паруса" />
+    <string id="fc_district_frost_recruit_m" text="Новобранец Ледяного Паруса" />
+    <string id="fc_district_frost_thug_1_f" text="Дозорная Расколотого киля" />
+    <string id="fc_district_frost_thug_1_m" text="Дозорный Расколотого киля" />
+    <string id="fc_district_frost_thug_2_f" text="Громила Расколотого киля" />
+    <string id="fc_district_frost_thug_2_m" text="Громила Расколотого киля" />
+    <string id="fc_district_frost_thug_3_f" text="Старшина Расколотого киля" />
+    <string id="fc_district_frost_thug_3_m" text="Старшина Расколотого киля" />
+    <string id="fc_district_frost_townsfolk_f" text="Горожанка Ледяного Паруса" />
+    <string id="fc_district_frost_townsfolk_m" text="Горожанин Ледяного Паруса" />
+    <string id="fc_district_frost_villager_f" text="Селянка Ледяного Паруса" />
+    <string id="fc_district_frost_villager_m" text="Селянин Ледяного Паруса" />
+    <string id="fc_district_frost_watch_f" text="Дозорная Ледяного Паруса" />
+    <string id="fc_district_frost_watch_m" text="Дозорный Ледяного Паруса" />
+    <string id="fc_district_ivory_a_3_f" text="Щитоносица Белокаменных причалов" />
+    <string id="fc_district_ivory_a_3_m" text="Копейщик Белокаменных причалов" />
+    <string id="fc_district_ivory_a_4_f" text="Бывалая щитоносица Белокаменных причалов" />
+    <string id="fc_district_ivory_a_4_m" text="Бывалый копейщик Белокаменных причалов" />
+    <string id="fc_district_ivory_a_5_f" text="Матёрая щитоносица Белокаменных причалов" />
+    <string id="fc_district_ivory_a_5_m" text="Матёрый копейщик Белокаменных причалов" />
+    <string id="fc_district_ivory_b_3_f" text="Лучница Белокаменных причалов" />
+    <string id="fc_district_ivory_b_3_m" text="Арбалетчик Белокаменных причалов" />
+    <string id="fc_district_ivory_b_4_f" text="Бывалая лучница Белокаменных причалов" />
+    <string id="fc_district_ivory_b_4_m" text="Бывалый арбалетчик Белокаменных причалов" />
+    <string id="fc_district_ivory_b_5_f" text="Матёрая лучница Белокаменных причалов" />
+    <string id="fc_district_ivory_b_5_m" text="Матёрый арбалетчик Белокаменных причалов" />
+    <string id="fc_district_ivory_escort_f" text="Караванная охранница Белокаменных причалов" />
+    <string id="fc_district_ivory_escort_m" text="Караванный охранник Белокаменных причалов" />
+    <string id="fc_district_ivory_escort_veteran_f" text="Караванная десятница Белокаменных причалов" />
+    <string id="fc_district_ivory_escort_veteran_m" text="Караванный десятник Белокаменных причалов" />
+    <string id="fc_district_ivory_guard_f" text="Стражница дома Белокаменных причалов" />
+    <string id="fc_district_ivory_guard_m" text="Страж дома Белокаменных причалов" />
+    <string id="fc_district_ivory_house_a_4_f" text="Бывалая родовая щитоносица Белокаменных причалов" />
+    <string id="fc_district_ivory_house_a_4_m" text="Бывалый родовой копейщик Белокаменных причалов" />
+    <string id="fc_district_ivory_house_a_5_f" text="Матёрая родовая щитоносица Белокаменных причалов" />
+    <string id="fc_district_ivory_house_a_5_m" text="Матёрый родовой копейщик Белокаменных причалов" />
+    <string id="fc_district_ivory_house_a_6_f" text="Прославленная родовая щитоносица Белокаменных причалов" />
+    <string id="fc_district_ivory_house_a_6_m" text="Прославленный родовой копейщик Белокаменных причалов" />
+    <string id="fc_district_ivory_house_b_4_f" text="Бывалая родовая лучница Белокаменных причалов" />
+    <string id="fc_district_ivory_house_b_4_m" text="Бывалый родовой арбалетчик Белокаменных причалов" />
+    <string id="fc_district_ivory_house_b_5_f" text="Матёрая родовая лучница Белокаменных причалов" />
+    <string id="fc_district_ivory_house_b_5_m" text="Матёрый родовой арбалетчик Белокаменных причалов" />
+    <string id="fc_district_ivory_house_b_6_f" text="Прославленная родовая лучница Белокаменных причалов" />
+    <string id="fc_district_ivory_house_b_6_m" text="Прославленный родовой арбалетчик Белокаменных причалов" />
+    <string id="fc_district_ivory_house_f" text="Дружинница Белокаменных причалов" />
+    <string id="fc_district_ivory_house_m" text="Дружинник Белокаменных причалов" />
+    <string id="fc_district_ivory_notable_artisan_m" text="Ремесленник Белокаменных причалов" />
+    <string id="fc_district_ivory_notable_gangleader_f" text="Предводительница Восковой печати" />
+    <string id="fc_district_ivory_notable_gangleader_m" text="Главарь Восковой печати" />
+    <string id="fc_district_ivory_notable_headman_m" text="Староста Белокаменных причалов" />
+    <string id="fc_district_ivory_notable_merchant_f" text="Купчиха Белокаменных причалов" />
+    <string id="fc_district_ivory_notable_merchant_m" text="Купец Белокаменных причалов" />
+    <string id="fc_district_ivory_notable_ruralnotable_m" text="Старейшина Белокаменных причалов" />
+    <string id="fc_district_ivory_oath_f" text="Претендентка Белокаменных причалов" />
+    <string id="fc_district_ivory_oath_guard_f" text="Присягнувшая стражница Белокаменных причалов" />
+    <string id="fc_district_ivory_oath_guard_m" text="Присягнувший страж Белокаменных причалов" />
+    <string id="fc_district_ivory_oath_keeper_f" text="Хранительница клятвы Белокаменных причалов" />
+    <string id="fc_district_ivory_oath_keeper_m" text="Хранитель клятвы Белокаменных причалов" />
+    <string id="fc_district_ivory_oath_m" text="Претендент Белокаменных причалов" />
+    <string id="fc_district_ivory_outlaw_2_f" text="Грабительница Восковой печати" />
+    <string id="fc_district_ivory_outlaw_2_m" text="Грабитель Восковой печати" />
+    <string id="fc_district_ivory_outlaw_3_f" text="Налётчица Восковой печати" />
+    <string id="fc_district_ivory_outlaw_3_m" text="Налётчик Восковой печати" />
+    <string id="fc_district_ivory_outlaw_4_f" text="Предводительница Восковой печати" />
+    <string id="fc_district_ivory_outlaw_4_m" text="Главарь Восковой печати" />
+    <string id="fc_district_ivory_recruit_f" text="Новобранка Белокаменных причалов" />
+    <string id="fc_district_ivory_recruit_m" text="Новобранец Белокаменных причалов" />
+    <string id="fc_district_ivory_thug_1_f" text="Дозорная Восковой печати" />
+    <string id="fc_district_ivory_thug_1_m" text="Дозорный Восковой печати" />
+    <string id="fc_district_ivory_thug_2_f" text="Громила Восковой печати" />
+    <string id="fc_district_ivory_thug_2_m" text="Громила Восковой печати" />
+    <string id="fc_district_ivory_thug_3_f" text="Старшина Восковой печати" />
+    <string id="fc_district_ivory_thug_3_m" text="Старшина Восковой печати" />
+    <string id="fc_district_ivory_townsfolk_f" text="Горожанка Белокаменных причалов" />
+    <string id="fc_district_ivory_townsfolk_m" text="Горожанин Белокаменных причалов" />
+    <string id="fc_district_ivory_villager_f" text="Селянка Белокаменных причалов" />
+    <string id="fc_district_ivory_villager_m" text="Селянин Белокаменных причалов" />
+    <string id="fc_district_ivory_watch_f" text="Дозорная Белокаменных причалов" />
+    <string id="fc_district_ivory_watch_m" text="Дозорный Белокаменных причалов" />
+    <string id="fc_district_legion_a_3_f" text="Застрельщица Бронзовой когорты" />
+    <string id="fc_district_legion_a_3_m" text="Копейщик Бронзовой когорты" />
+    <string id="fc_district_legion_a_4_f" text="Бывалая застрельщица Бронзовой когорты" />
+    <string id="fc_district_legion_a_4_m" text="Бывалый копейщик Бронзовой когорты" />
+    <string id="fc_district_legion_a_5_f" text="Матёрая застрельщица Бронзовой когорты" />
+    <string id="fc_district_legion_a_5_m" text="Матёрый копейщик Бронзовой когорты" />
+    <string id="fc_district_legion_b_3_f" text="Щитоносица Бронзовой когорты" />
+    <string id="fc_district_legion_b_3_m" text="Проломщик Бронзовой когорты" />
+    <string id="fc_district_legion_b_4_f" text="Бывалая щитоносица Бронзовой когорты" />
+    <string id="fc_district_legion_b_4_m" text="Бывалый проломщик Бронзовой когорты" />
+    <string id="fc_district_legion_b_5_f" text="Матёрая щитоносица Бронзовой когорты" />
+    <string id="fc_district_legion_b_5_m" text="Матёрый проломщик Бронзовой когорты" />
+    <string id="fc_district_legion_escort_f" text="Караванная охранница Бронзовой когорты" />
+    <string id="fc_district_legion_escort_m" text="Караванный охранник Бронзовой когорты" />
+    <string id="fc_district_legion_escort_veteran_f" text="Караванная десятница Бронзовой когорты" />
+    <string id="fc_district_legion_escort_veteran_m" text="Караванный десятник Бронзовой когорты" />
+    <string id="fc_district_legion_guard_f" text="Стражница дома Бронзовой когорты" />
+    <string id="fc_district_legion_guard_m" text="Страж дома Бронзовой когорты" />
+    <string id="fc_district_legion_house_a_4_f" text="Бывалая родовая застрельщица Бронзовой когорты" />
+    <string id="fc_district_legion_house_a_4_m" text="Бывалый родовой копейщик Бронзовой когорты" />
+    <string id="fc_district_legion_house_a_5_f" text="Матёрая родовая застрельщица Бронзовой когорты" />
+    <string id="fc_district_legion_house_a_5_m" text="Матёрый родовой копейщик Бронзовой когорты" />
+    <string id="fc_district_legion_house_a_6_f" text="Прославленная родовая застрельщица Бронзовой когорты" />
+    <string id="fc_district_legion_house_a_6_m" text="Прославленный родовой копейщик Бронзовой когорты" />
+    <string id="fc_district_legion_house_b_4_f" text="Бывалая родовая щитоносица Бронзовой когорты" />
+    <string id="fc_district_legion_house_b_4_m" text="Бывалый родовой проломщик Бронзовой когорты" />
+    <string id="fc_district_legion_house_b_5_f" text="Матёрая родовая щитоносица Бронзовой когорты" />
+    <string id="fc_district_legion_house_b_5_m" text="Матёрый родовой проломщик Бронзовой когорты" />
+    <string id="fc_district_legion_house_b_6_f" text="Прославленная родовая щитоносица Бронзовой когорты" />
+    <string id="fc_district_legion_house_b_6_m" text="Прославленный родовой проломщик Бронзовой когорты" />
+    <string id="fc_district_legion_house_f" text="Дружинница Бронзовой когорты" />
+    <string id="fc_district_legion_house_m" text="Дружинник Бронзовой когорты" />
+    <string id="fc_district_legion_notable_artisan_f" text="Ремесленница Бронзовой когорты" />
+    <string id="fc_district_legion_notable_artisan_m" text="Ремесленник Бронзовой когорты" />
+    <string id="fc_district_legion_notable_gangleader_f" text="Предводительница Ржавого знамени" />
+    <string id="fc_district_legion_notable_gangleader_m" text="Главарь Ржавого знамени" />
+    <string id="fc_district_legion_notable_headman_m" text="Староста Бронзовой когорты" />
+    <string id="fc_district_legion_notable_merchant_f" text="Купчиха Бронзовой когорты" />
+    <string id="fc_district_legion_notable_merchant_m" text="Купец Бронзовой когорты" />
+    <string id="fc_district_legion_notable_ruralnotable_m" text="Старейшина Бронзовой когорты" />
+    <string id="fc_district_legion_oath_f" text="Претендентка Бронзовой когорты" />
+    <string id="fc_district_legion_oath_guard_f" text="Присягнувшая стражница Бронзовой когорты" />
+    <string id="fc_district_legion_oath_guard_m" text="Присягнувший страж Бронзовой когорты" />
+    <string id="fc_district_legion_oath_keeper_f" text="Хранительница клятвы Бронзовой когорты" />
+    <string id="fc_district_legion_oath_keeper_m" text="Хранитель клятвы Бронзовой когорты" />
+    <string id="fc_district_legion_oath_m" text="Претендент Бронзовой когорты" />
+    <string id="fc_district_legion_outlaw_2_f" text="Грабительница Ржавого знамени" />
+    <string id="fc_district_legion_outlaw_2_m" text="Грабитель Ржавого знамени" />
+    <string id="fc_district_legion_outlaw_3_f" text="Налётчица Ржавого знамени" />
+    <string id="fc_district_legion_outlaw_3_m" text="Налётчик Ржавого знамени" />
+    <string id="fc_district_legion_outlaw_4_f" text="Предводительница Ржавого знамени" />
+    <string id="fc_district_legion_outlaw_4_m" text="Главарь Ржавого знамени" />
+    <string id="fc_district_legion_recruit_f" text="Новобранка Бронзовой когорты" />
+    <string id="fc_district_legion_recruit_m" text="Новобранец Бронзовой когорты" />
+    <string id="fc_district_legion_thug_1_f" text="Дозорная Ржавого знамени" />
+    <string id="fc_district_legion_thug_1_m" text="Дозорный Ржавого знамени" />
+    <string id="fc_district_legion_thug_2_f" text="Громила Ржавого знамени" />
+    <string id="fc_district_legion_thug_2_m" text="Громила Ржавого знамени" />
+    <string id="fc_district_legion_thug_3_f" text="Старшина Ржавого знамени" />
+    <string id="fc_district_legion_thug_3_m" text="Старшина Ржавого знамени" />
+    <string id="fc_district_legion_townsfolk_f" text="Горожанка Бронзовой когорты" />
+    <string id="fc_district_legion_townsfolk_m" text="Горожанин Бронзовой когорты" />
+    <string id="fc_district_legion_villager_f" text="Селянка Бронзовой когорты" />
+    <string id="fc_district_legion_villager_m" text="Селянин Бронзовой когорты" />
+    <string id="fc_district_legion_watch_f" text="Дозорная Бронзовой когорты" />
+    <string id="fc_district_legion_watch_m" text="Дозорный Бронзовой когорты" />
+    <string id="fc_district_nightcourt_a_3_f" text="Лучница Двора индиго" />
+    <string id="fc_district_nightcourt_a_3_m" text="Щитоносец Двора индиго" />
+    <string id="fc_district_nightcourt_a_4_f" text="Бывалая лучница Двора индиго" />
+    <string id="fc_district_nightcourt_a_4_m" text="Бывалый щитоносец Двора индиго" />
+    <string id="fc_district_nightcourt_a_5_f" text="Матёрая лучница Двора индиго" />
+    <string id="fc_district_nightcourt_a_5_m" text="Матёрый щитоносец Двора индиго" />
+    <string id="fc_district_nightcourt_b_3_f" text="Застрельщица Двора индиго" />
+    <string id="fc_district_nightcourt_b_3_m" text="Арбалетчик Двора индиго" />
+    <string id="fc_district_nightcourt_b_4_f" text="Бывалая застрельщица Двора индиго" />
+    <string id="fc_district_nightcourt_b_4_m" text="Бывалый арбалетчик Двора индиго" />
+    <string id="fc_district_nightcourt_b_5_f" text="Матёрая застрельщица Двора индиго" />
+    <string id="fc_district_nightcourt_b_5_m" text="Матёрый арбалетчик Двора индиго" />
+    <string id="fc_district_nightcourt_escort_f" text="Караванная охранница Двора индиго" />
+    <string id="fc_district_nightcourt_escort_m" text="Караванный охранник Двора индиго" />
+    <string id="fc_district_nightcourt_escort_veteran_f" text="Караванная десятница Двора индиго" />
+    <string id="fc_district_nightcourt_escort_veteran_m" text="Караванный десятник Двора индиго" />
+    <string id="fc_district_nightcourt_guard_f" text="Стражница дома Двора индиго" />
+    <string id="fc_district_nightcourt_guard_m" text="Страж дома Двора индиго" />
+    <string id="fc_district_nightcourt_house_a_4_f" text="Бывалая родовая лучница Двора индиго" />
+    <string id="fc_district_nightcourt_house_a_4_m" text="Бывалый родовой щитоносец Двора индиго" />
+    <string id="fc_district_nightcourt_house_a_5_f" text="Матёрая родовая лучница Двора индиго" />
+    <string id="fc_district_nightcourt_house_a_5_m" text="Матёрый родовой щитоносец Двора индиго" />
+    <string id="fc_district_nightcourt_house_a_6_f" text="Прославленная родовая лучница Двора индиго" />
+    <string id="fc_district_nightcourt_house_a_6_m" text="Прославленный родовой щитоносец Двора индиго" />
+    <string id="fc_district_nightcourt_house_b_4_f" text="Бывалая родовая застрельщица Двора индиго" />
+    <string id="fc_district_nightcourt_house_b_4_m" text="Бывалый родовой арбалетчик Двора индиго" />
+    <string id="fc_district_nightcourt_house_b_5_f" text="Матёрая родовая застрельщица Двора индиго" />
+    <string id="fc_district_nightcourt_house_b_5_m" text="Матёрый родовой арбалетчик Двора индиго" />
+    <string id="fc_district_nightcourt_house_b_6_f" text="Прославленная родовая застрельщица Двора индиго" />
+    <string id="fc_district_nightcourt_house_b_6_m" text="Прославленный родовой арбалетчик Двора индиго" />
+    <string id="fc_district_nightcourt_house_f" text="Дружинница Двора индиго" />
+    <string id="fc_district_nightcourt_house_m" text="Дружинник Двора индиго" />
+    <string id="fc_district_nightcourt_notable_artisan_f" text="Ремесленница Двора индиго" />
+    <string id="fc_district_nightcourt_notable_artisan_m" text="Ремесленник Двора индиго" />
+    <string id="fc_district_nightcourt_notable_gangleader_f" text="Предводительница Тёмного прохода" />
+    <string id="fc_district_nightcourt_notable_gangleader_m" text="Главарь Тёмного прохода" />
+    <string id="fc_district_nightcourt_notable_headman_m" text="Староста Двора индиго" />
+    <string id="fc_district_nightcourt_notable_merchant_f" text="Купчиха Двора индиго" />
+    <string id="fc_district_nightcourt_notable_merchant_m" text="Купец Двора индиго" />
+    <string id="fc_district_nightcourt_notable_ruralnotable_m" text="Старейшина Двора индиго" />
+    <string id="fc_district_nightcourt_oath_f" text="Претендентка Двора индиго" />
+    <string id="fc_district_nightcourt_oath_guard_f" text="Присягнувшая стражница Двора индиго" />
+    <string id="fc_district_nightcourt_oath_guard_m" text="Присягнувший страж Двора индиго" />
+    <string id="fc_district_nightcourt_oath_keeper_f" text="Хранительница клятвы Двора индиго" />
+    <string id="fc_district_nightcourt_oath_keeper_m" text="Хранитель клятвы Двора индиго" />
+    <string id="fc_district_nightcourt_oath_m" text="Претендент Двора индиго" />
+    <string id="fc_district_nightcourt_outlaw_2_f" text="Грабительница Тёмного прохода" />
+    <string id="fc_district_nightcourt_outlaw_2_m" text="Грабитель Тёмного прохода" />
+    <string id="fc_district_nightcourt_outlaw_3_f" text="Налётчица Тёмного прохода" />
+    <string id="fc_district_nightcourt_outlaw_3_m" text="Налётчик Тёмного прохода" />
+    <string id="fc_district_nightcourt_outlaw_4_f" text="Предводительница Тёмного прохода" />
+    <string id="fc_district_nightcourt_outlaw_4_m" text="Главарь Тёмного прохода" />
+    <string id="fc_district_nightcourt_recruit_f" text="Новобранка Двора индиго" />
+    <string id="fc_district_nightcourt_recruit_m" text="Новобранец Двора индиго" />
+    <string id="fc_district_nightcourt_thug_1_f" text="Дозорная Тёмного прохода" />
+    <string id="fc_district_nightcourt_thug_1_m" text="Дозорный Тёмного прохода" />
+    <string id="fc_district_nightcourt_thug_2_f" text="Громила Тёмного прохода" />
+    <string id="fc_district_nightcourt_thug_2_m" text="Громила Тёмного прохода" />
+    <string id="fc_district_nightcourt_thug_3_f" text="Старшина Тёмного прохода" />
+    <string id="fc_district_nightcourt_thug_3_m" text="Старшина Тёмного прохода" />
+    <string id="fc_district_nightcourt_townsfolk_f" text="Горожанка Двора индиго" />
+    <string id="fc_district_nightcourt_townsfolk_m" text="Горожанин Двора индиго" />
+    <string id="fc_district_nightcourt_villager_f" text="Селянка Двора индиго" />
+    <string id="fc_district_nightcourt_villager_m" text="Селянин Двора индиго" />
+    <string id="fc_district_nightcourt_watch_f" text="Дозорная Двора индиго" />
+    <string id="fc_district_nightcourt_watch_m" text="Дозорный Двора индиго" />
+    <string id="fc_district_oasis_a_3_f" text="Лучница Домов цистерн" />
+    <string id="fc_district_oasis_a_3_m" text="Копейщик Домов цистерн" />
+    <string id="fc_district_oasis_a_4_f" text="Бывалая лучница Домов цистерн" />
+    <string id="fc_district_oasis_a_4_m" text="Бывалый копейщик Домов цистерн" />
+    <string id="fc_district_oasis_a_5_f" text="Матёрая лучница Домов цистерн" />
+    <string id="fc_district_oasis_a_5_m" text="Матёрый копейщик Домов цистерн" />
+    <string id="fc_district_oasis_b_3_f" text="Застрельщица Домов цистерн" />
+    <string id="fc_district_oasis_b_3_m" text="Щитоносец Домов цистерн" />
+    <string id="fc_district_oasis_b_4_f" text="Бывалая застрельщица Домов цистерн" />
+    <string id="fc_district_oasis_b_4_m" text="Бывалый щитоносец Домов цистерн" />
+    <string id="fc_district_oasis_b_5_f" text="Матёрая застрельщица Домов цистерн" />
+    <string id="fc_district_oasis_b_5_m" text="Матёрый щитоносец Домов цистерн" />
+    <string id="fc_district_oasis_escort_f" text="Караванная охранница Домов цистерн" />
+    <string id="fc_district_oasis_escort_m" text="Караванный охранник Домов цистерн" />
+    <string id="fc_district_oasis_escort_veteran_f" text="Караванная десятница Домов цистерн" />
+    <string id="fc_district_oasis_escort_veteran_m" text="Караванный десятник Домов цистерн" />
+    <string id="fc_district_oasis_guard_f" text="Стражница дома Домов цистерн" />
+    <string id="fc_district_oasis_guard_m" text="Страж дома Домов цистерн" />
+    <string id="fc_district_oasis_house_a_4_f" text="Бывалая родовая лучница Домов цистерн" />
+    <string id="fc_district_oasis_house_a_4_m" text="Бывалый родовой копейщик Домов цистерн" />
+    <string id="fc_district_oasis_house_a_5_f" text="Матёрая родовая лучница Домов цистерн" />
+    <string id="fc_district_oasis_house_a_5_m" text="Матёрый родовой копейщик Домов цистерн" />
+    <string id="fc_district_oasis_house_a_6_f" text="Прославленная родовая лучница Домов цистерн" />
+    <string id="fc_district_oasis_house_a_6_m" text="Прославленный родовой копейщик Домов цистерн" />
+    <string id="fc_district_oasis_house_b_4_f" text="Бывалая родовая застрельщица Домов цистерн" />
+    <string id="fc_district_oasis_house_b_4_m" text="Бывалый родовой щитоносец Домов цистерн" />
+    <string id="fc_district_oasis_house_b_5_f" text="Матёрая родовая застрельщица Домов цистерн" />
+    <string id="fc_district_oasis_house_b_5_m" text="Матёрый родовой щитоносец Домов цистерн" />
+    <string id="fc_district_oasis_house_b_6_f" text="Прославленная родовая застрельщица Домов цистерн" />
+    <string id="fc_district_oasis_house_b_6_m" text="Прославленный родовой щитоносец Домов цистерн" />
+    <string id="fc_district_oasis_house_f" text="Дружинница Домов цистерн" />
+    <string id="fc_district_oasis_house_m" text="Дружинник Домов цистерн" />
+    <string id="fc_district_oasis_notable_artisan_m" text="Ремесленник Домов цистерн" />
+    <string id="fc_district_oasis_notable_gangleader_f" text="Предводительница Шакальих колодцев" />
+    <string id="fc_district_oasis_notable_gangleader_m" text="Главарь Шакальих колодцев" />
+    <string id="fc_district_oasis_notable_headman_m" text="Староста Домов цистерн" />
+    <string id="fc_district_oasis_notable_merchant_f" text="Купчиха Домов цистерн" />
+    <string id="fc_district_oasis_notable_merchant_m" text="Купец Домов цистерн" />
+    <string id="fc_district_oasis_notable_ruralnotable_m" text="Старейшина Домов цистерн" />
+    <string id="fc_district_oasis_oath_f" text="Претендентка Домов цистерн" />
+    <string id="fc_district_oasis_oath_guard_f" text="Присягнувшая стражница Домов цистерн" />
+    <string id="fc_district_oasis_oath_guard_m" text="Присягнувший страж Домов цистерн" />
+    <string id="fc_district_oasis_oath_keeper_f" text="Хранительница клятвы Домов цистерн" />
+    <string id="fc_district_oasis_oath_keeper_m" text="Хранитель клятвы Домов цистерн" />
+    <string id="fc_district_oasis_oath_m" text="Претендент Домов цистерн" />
+    <string id="fc_district_oasis_outlaw_2_f" text="Грабительница Шакальих колодцев" />
+    <string id="fc_district_oasis_outlaw_2_m" text="Грабитель Шакальих колодцев" />
+    <string id="fc_district_oasis_outlaw_3_f" text="Налётчица Шакальих колодцев" />
+    <string id="fc_district_oasis_outlaw_3_m" text="Налётчик Шакальих колодцев" />
+    <string id="fc_district_oasis_outlaw_4_f" text="Предводительница Шакальих колодцев" />
+    <string id="fc_district_oasis_outlaw_4_m" text="Главарь Шакальих колодцев" />
+    <string id="fc_district_oasis_recruit_f" text="Новобранка Домов цистерн" />
+    <string id="fc_district_oasis_recruit_m" text="Новобранец Домов цистерн" />
+    <string id="fc_district_oasis_thug_1_f" text="Дозорная Шакальих колодцев" />
+    <string id="fc_district_oasis_thug_1_m" text="Дозорный Шакальих колодцев" />
+    <string id="fc_district_oasis_thug_2_f" text="Громила Шакальих колодцев" />
+    <string id="fc_district_oasis_thug_2_m" text="Громила Шакальих колодцев" />
+    <string id="fc_district_oasis_thug_3_f" text="Старшина Шакальих колодцев" />
+    <string id="fc_district_oasis_thug_3_m" text="Старшина Шакальих колодцев" />
+    <string id="fc_district_oasis_townsfolk_f" text="Горожанка Домов цистерн" />
+    <string id="fc_district_oasis_townsfolk_m" text="Горожанин Домов цистерн" />
+    <string id="fc_district_oasis_villager_f" text="Селянка Домов цистерн" />
+    <string id="fc_district_oasis_villager_m" text="Селянин Домов цистерн" />
+    <string id="fc_district_oasis_watch_f" text="Дозорная Домов цистерн" />
+    <string id="fc_district_oasis_watch_m" text="Дозорный Домов цистерн" />
+    <string id="fc_district_shoal_a_3_f" text="Щитоносица Зелёных отмелей" />
+    <string id="fc_district_shoal_a_3_m" text="Копейщик Зелёных отмелей" />
+    <string id="fc_district_shoal_a_4_f" text="Бывалая щитоносица Зелёных отмелей" />
+    <string id="fc_district_shoal_a_4_m" text="Бывалый копейщик Зелёных отмелей" />
+    <string id="fc_district_shoal_a_5_f" text="Матёрая щитоносица Зелёных отмелей" />
+    <string id="fc_district_shoal_a_5_m" text="Матёрый копейщик Зелёных отмелей" />
+    <string id="fc_district_shoal_b_3_f" text="Лучница Зелёных отмелей" />
+    <string id="fc_district_shoal_b_3_m" text="Застрельщик Зелёных отмелей" />
+    <string id="fc_district_shoal_b_4_f" text="Бывалая лучница Зелёных отмелей" />
+    <string id="fc_district_shoal_b_4_m" text="Бывалый застрельщик Зелёных отмелей" />
+    <string id="fc_district_shoal_b_5_f" text="Матёрая лучница Зелёных отмелей" />
+    <string id="fc_district_shoal_b_5_m" text="Матёрый застрельщик Зелёных отмелей" />
+    <string id="fc_district_shoal_escort_f" text="Караванная охранница Зелёных отмелей" />
+    <string id="fc_district_shoal_escort_m" text="Караванный охранник Зелёных отмелей" />
+    <string id="fc_district_shoal_escort_veteran_f" text="Караванная десятница Зелёных отмелей" />
+    <string id="fc_district_shoal_escort_veteran_m" text="Караванный десятник Зелёных отмелей" />
+    <string id="fc_district_shoal_guard_f" text="Стражница дома Зелёных отмелей" />
+    <string id="fc_district_shoal_guard_m" text="Страж дома Зелёных отмелей" />
+    <string id="fc_district_shoal_house_a_4_f" text="Бывалая родовая щитоносица Зелёных отмелей" />
+    <string id="fc_district_shoal_house_a_4_m" text="Бывалый родовой копейщик Зелёных отмелей" />
+    <string id="fc_district_shoal_house_a_5_f" text="Матёрая родовая щитоносица Зелёных отмелей" />
+    <string id="fc_district_shoal_house_a_5_m" text="Матёрый родовой копейщик Зелёных отмелей" />
+    <string id="fc_district_shoal_house_a_6_f" text="Прославленная родовая щитоносица Зелёных отмелей" />
+    <string id="fc_district_shoal_house_a_6_m" text="Прославленный родовой копейщик Зелёных отмелей" />
+    <string id="fc_district_shoal_house_b_4_f" text="Бывалая родовая лучница Зелёных отмелей" />
+    <string id="fc_district_shoal_house_b_4_m" text="Бывалый родовой застрельщик Зелёных отмелей" />
+    <string id="fc_district_shoal_house_b_5_f" text="Матёрая родовая лучница Зелёных отмелей" />
+    <string id="fc_district_shoal_house_b_5_m" text="Матёрый родовой застрельщик Зелёных отмелей" />
+    <string id="fc_district_shoal_house_b_6_f" text="Прославленная родовая лучница Зелёных отмелей" />
+    <string id="fc_district_shoal_house_b_6_m" text="Прославленный родовой застрельщик Зелёных отмелей" />
+    <string id="fc_district_shoal_house_f" text="Дружинница Зелёных отмелей" />
+    <string id="fc_district_shoal_house_m" text="Дружинник Зелёных отмелей" />
+    <string id="fc_district_shoal_notable_artisan_f" text="Ремесленница Зелёных отмелей" />
+    <string id="fc_district_shoal_notable_artisan_m" text="Ремесленник Зелёных отмелей" />
+    <string id="fc_district_shoal_notable_gangleader_f" text="Предводительница Обратной волны" />
+    <string id="fc_district_shoal_notable_gangleader_m" text="Главарь Обратной волны" />
+    <string id="fc_district_shoal_notable_headman_m" text="Староста Зелёных отмелей" />
+    <string id="fc_district_shoal_notable_merchant_f" text="Купчиха Зелёных отмелей" />
+    <string id="fc_district_shoal_notable_merchant_m" text="Купец Зелёных отмелей" />
+    <string id="fc_district_shoal_notable_ruralnotable_m" text="Старейшина Зелёных отмелей" />
+    <string id="fc_district_shoal_oath_f" text="Претендентка Зелёных отмелей" />
+    <string id="fc_district_shoal_oath_guard_f" text="Присягнувшая стражница Зелёных отмелей" />
+    <string id="fc_district_shoal_oath_guard_m" text="Присягнувший страж Зелёных отмелей" />
+    <string id="fc_district_shoal_oath_keeper_f" text="Хранительница клятвы Зелёных отмелей" />
+    <string id="fc_district_shoal_oath_keeper_m" text="Хранитель клятвы Зелёных отмелей" />
+    <string id="fc_district_shoal_oath_m" text="Претендент Зелёных отмелей" />
+    <string id="fc_district_shoal_outlaw_2_f" text="Грабительница Обратной волны" />
+    <string id="fc_district_shoal_outlaw_2_m" text="Грабитель Обратной волны" />
+    <string id="fc_district_shoal_outlaw_3_f" text="Налётчица Обратной волны" />
+    <string id="fc_district_shoal_outlaw_3_m" text="Налётчик Обратной волны" />
+    <string id="fc_district_shoal_outlaw_4_f" text="Предводительница Обратной волны" />
+    <string id="fc_district_shoal_outlaw_4_m" text="Главарь Обратной волны" />
+    <string id="fc_district_shoal_recruit_f" text="Новобранка Зелёных отмелей" />
+    <string id="fc_district_shoal_recruit_m" text="Новобранец Зелёных отмелей" />
+    <string id="fc_district_shoal_thug_1_f" text="Дозорная Обратной волны" />
+    <string id="fc_district_shoal_thug_1_m" text="Дозорный Обратной волны" />
+    <string id="fc_district_shoal_thug_2_f" text="Громила Обратной волны" />
+    <string id="fc_district_shoal_thug_2_m" text="Громила Обратной волны" />
+    <string id="fc_district_shoal_thug_3_f" text="Старшина Обратной волны" />
+    <string id="fc_district_shoal_thug_3_m" text="Старшина Обратной волны" />
+    <string id="fc_district_shoal_townsfolk_f" text="Горожанка Зелёных отмелей" />
+    <string id="fc_district_shoal_townsfolk_m" text="Горожанин Зелёных отмелей" />
+    <string id="fc_district_shoal_villager_f" text="Селянка Зелёных отмелей" />
+    <string id="fc_district_shoal_villager_m" text="Селянин Зелёных отмелей" />
+    <string id="fc_district_shoal_watch_f" text="Дозорная Зелёных отмелей" />
+    <string id="fc_district_shoal_watch_m" text="Дозорный Зелёных отмелей" />
+    <string id="fc_district_steppe_a_3_f" text="Лучница Камышовых знамён" />
+    <string id="fc_district_steppe_a_3_m" text="Копейщик Камышовых знамён" />
+    <string id="fc_district_steppe_a_4_f" text="Бывалая лучница Камышовых знамён" />
+    <string id="fc_district_steppe_a_4_m" text="Бывалый копейщик Камышовых знамён" />
+    <string id="fc_district_steppe_a_5_f" text="Матёрая лучница Камышовых знамён" />
+    <string id="fc_district_steppe_a_5_m" text="Матёрый копейщик Камышовых знамён" />
+    <string id="fc_district_steppe_b_3_f" text="Щитоносица Камышовых знамён" />
+    <string id="fc_district_steppe_b_3_m" text="Застрельщик Камышовых знамён" />
+    <string id="fc_district_steppe_b_4_f" text="Бывалая щитоносица Камышовых знамён" />
+    <string id="fc_district_steppe_b_4_m" text="Бывалый застрельщик Камышовых знамён" />
+    <string id="fc_district_steppe_b_5_f" text="Матёрая щитоносица Камышовых знамён" />
+    <string id="fc_district_steppe_b_5_m" text="Матёрый застрельщик Камышовых знамён" />
+    <string id="fc_district_steppe_escort_f" text="Караванная охранница Камышовых знамён" />
+    <string id="fc_district_steppe_escort_m" text="Караванный охранник Камышовых знамён" />
+    <string id="fc_district_steppe_escort_veteran_f" text="Караванная десятница Камышовых знамён" />
+    <string id="fc_district_steppe_escort_veteran_m" text="Караванный десятник Камышовых знамён" />
+    <string id="fc_district_steppe_guard_f" text="Стражница дома Камышовых знамён" />
+    <string id="fc_district_steppe_guard_m" text="Страж дома Камышовых знамён" />
+    <string id="fc_district_steppe_house_a_4_f" text="Бывалая родовая лучница Камышовых знамён" />
+    <string id="fc_district_steppe_house_a_4_m" text="Бывалый родовой копейщик Камышовых знамён" />
+    <string id="fc_district_steppe_house_a_5_f" text="Матёрая родовая лучница Камышовых знамён" />
+    <string id="fc_district_steppe_house_a_5_m" text="Матёрый родовой копейщик Камышовых знамён" />
+    <string id="fc_district_steppe_house_a_6_f" text="Прославленная родовая лучница Камышовых знамён" />
+    <string id="fc_district_steppe_house_a_6_m" text="Прославленный родовой копейщик Камышовых знамён" />
+    <string id="fc_district_steppe_house_b_4_f" text="Бывалая родовая щитоносица Камышовых знамён" />
+    <string id="fc_district_steppe_house_b_4_m" text="Бывалый родовой застрельщик Камышовых знамён" />
+    <string id="fc_district_steppe_house_b_5_f" text="Матёрая родовая щитоносица Камышовых знамён" />
+    <string id="fc_district_steppe_house_b_5_m" text="Матёрый родовой застрельщик Камышовых знамён" />
+    <string id="fc_district_steppe_house_b_6_f" text="Прославленная родовая щитоносица Камышовых знамён" />
+    <string id="fc_district_steppe_house_b_6_m" text="Прославленный родовой застрельщик Камышовых знамён" />
+    <string id="fc_district_steppe_house_f" text="Дружинница Камышовых знамён" />
+    <string id="fc_district_steppe_house_m" text="Дружинник Камышовых знамён" />
+    <string id="fc_district_steppe_notable_artisan_m" text="Ремесленник Камышовых знамён" />
+    <string id="fc_district_steppe_notable_gangleader_f" text="Предводительница Пустого табуна" />
+    <string id="fc_district_steppe_notable_gangleader_m" text="Главарь Пустого табуна" />
+    <string id="fc_district_steppe_notable_headman_m" text="Староста Камышовых знамён" />
+    <string id="fc_district_steppe_notable_merchant_f" text="Купчиха Камышовых знамён" />
+    <string id="fc_district_steppe_notable_merchant_m" text="Купец Камышовых знамён" />
+    <string id="fc_district_steppe_notable_ruralnotable_m" text="Старейшина Камышовых знамён" />
+    <string id="fc_district_steppe_oath_f" text="Претендентка Камышовых знамён" />
+    <string id="fc_district_steppe_oath_guard_f" text="Присягнувшая стражница Камышовых знамён" />
+    <string id="fc_district_steppe_oath_guard_m" text="Присягнувший страж Камышовых знамён" />
+    <string id="fc_district_steppe_oath_keeper_f" text="Хранительница клятвы Камышовых знамён" />
+    <string id="fc_district_steppe_oath_keeper_m" text="Хранитель клятвы Камышовых знамён" />
+    <string id="fc_district_steppe_oath_m" text="Претендент Камышовых знамён" />
+    <string id="fc_district_steppe_outlaw_2_f" text="Грабительница Пустого табуна" />
+    <string id="fc_district_steppe_outlaw_2_m" text="Грабитель Пустого табуна" />
+    <string id="fc_district_steppe_outlaw_3_f" text="Налётчица Пустого табуна" />
+    <string id="fc_district_steppe_outlaw_3_m" text="Налётчик Пустого табуна" />
+    <string id="fc_district_steppe_outlaw_4_f" text="Предводительница Пустого табуна" />
+    <string id="fc_district_steppe_outlaw_4_m" text="Главарь Пустого табуна" />
+    <string id="fc_district_steppe_recruit_f" text="Новобранка Камышовых знамён" />
+    <string id="fc_district_steppe_recruit_m" text="Новобранец Камышовых знамён" />
+    <string id="fc_district_steppe_thug_1_f" text="Дозорная Пустого табуна" />
+    <string id="fc_district_steppe_thug_1_m" text="Дозорный Пустого табуна" />
+    <string id="fc_district_steppe_thug_2_f" text="Громила Пустого табуна" />
+    <string id="fc_district_steppe_thug_2_m" text="Громила Пустого табуна" />
+    <string id="fc_district_steppe_thug_3_f" text="Старшина Пустого табуна" />
+    <string id="fc_district_steppe_thug_3_m" text="Старшина Пустого табуна" />
+    <string id="fc_district_steppe_townsfolk_f" text="Горожанка Камышовых знамён" />
+    <string id="fc_district_steppe_townsfolk_m" text="Горожанин Камышовых знамён" />
+    <string id="fc_district_steppe_villager_f" text="Селянка Камышовых знамён" />
+    <string id="fc_district_steppe_villager_m" text="Селянин Камышовых знамён" />
+    <string id="fc_district_steppe_watch_f" text="Дозорная Камышовых знамён" />
+    <string id="fc_district_steppe_watch_m" text="Дозорный Камышовых знамён" />
+    <string id="fc_district_woodland_notable_artisan_f" text="Ремесленница Лесного Завета" />
+    <string id="fc_district_woodland_notable_artisan_m" text="Ремесленник Лесного Завета" />
+    <string id="fc_district_woodland_notable_gangleader_f" text="Предводительница Терновой шайки" />
+    <string id="fc_district_woodland_notable_gangleader_m" text="Главарь Терновой шайки" />
+    <string id="fc_district_woodland_notable_headman_m" text="Староста Лесного Завета" />
+    <string id="fc_district_woodland_notable_merchant_f" text="Купчиха Лесного Завета" />
+    <string id="fc_district_woodland_notable_merchant_m" text="Купец Лесного Завета" />
+    <string id="fc_district_woodland_notable_ruralnotable_m" text="Старейшина Лесного Завета" />
+    <string id="fc_district_woodland_thug_1_f" text="Дозорная Терновой шайки" />
+    <string id="fc_district_woodland_thug_1_m" text="Дозорный Терновой шайки" />
+    <string id="fc_district_woodland_thug_2_f" text="Громила Терновой шайки" />
+    <string id="fc_district_woodland_thug_2_m" text="Громила Терновой шайки" />
+    <string id="fc_district_woodland_thug_3_f" text="Старшина Терновой шайки" />
+    <string id="fc_district_woodland_thug_3_m" text="Старшина Терновой шайки" />
+    <string id="fc_free_alder_arrow" text="Свободная дружина · Меткая стрела долин" />
+    <string id="fc_free_alder_arrow_champion" text="Ветеранка свободной дружины (Меткая стрела долин)" />
+    <string id="fc_free_alder_veteran" text="Свободная дружина · Ветеран Ольховых долин" />
+    <string id="fc_free_alder_veteran_champion" text="Ветеран свободной дружины (Ветеран Ольховых долин)" />
+    <string id="fc_free_aster_shield" text="Свободная дружина · Щитоносец Астера" />
+    <string id="fc_free_civil_amberroad_f" text="Горожанка Янтарной дороги" />
+    <string id="fc_free_civil_amberroad_m" text="Горожанин Янтарной дороги" />
+    <string id="fc_free_civil_eastlight_f" text="Горожанка Дворов рассвета" />
+    <string id="fc_free_civil_eastlight_m" text="Горожанин Дворов рассвета" />
+    <string id="fc_free_civil_forge_f" text="Горожанка Оловянных ворот" />
+    <string id="fc_free_civil_forge_m" text="Горожанин Оловянных ворот" />
+    <string id="fc_free_civil_foundry_f" text="Горожанка Железного акведука" />
+    <string id="fc_free_civil_foundry_m" text="Горожанин Железного акведука" />
+    <string id="fc_free_civil_frost_f" text="Горожанка Ледяного Паруса" />
+    <string id="fc_free_civil_frost_m" text="Горожанин Ледяного Паруса" />
+    <string id="fc_free_civil_ivory_f" text="Горожанка Белокаменных причалов" />
+    <string id="fc_free_civil_ivory_m" text="Горожанин Белокаменных причалов" />
+    <string id="fc_free_civil_legion_f" text="Горожанка Бронзовой когорты" />
+    <string id="fc_free_civil_legion_m" text="Горожанин Бронзовой когорты" />
+    <string id="fc_free_civil_nightcourt_f" text="Горожанка Двора индиго" />
+    <string id="fc_free_civil_nightcourt_m" text="Горожанин Двора индиго" />
+    <string id="fc_free_civil_oasis_f" text="Горожанка Домов цистерн" />
+    <string id="fc_free_civil_oasis_m" text="Горожанин Домов цистерн" />
+    <string id="fc_free_civil_shoal_f" text="Горожанка Зелёных отмелей" />
+    <string id="fc_free_civil_shoal_m" text="Горожанин Зелёных отмелей" />
+    <string id="fc_free_civil_steppe_f" text="Горожанка Камышовых знамён" />
+    <string id="fc_free_civil_steppe_m" text="Горожанин Камышовых знамён" />
+    <string id="fc_free_civil_woodland_f" text="Эльфийская горожанка" />
+    <string id="fc_free_civil_woodland_m" text="Эльфийский горожанин" />
+    <string id="fc_free_district_amberroad_a_3_f" text="Свободная дружина · Лучница Янтарной дороги" />
+    <string id="fc_free_district_amberroad_a_3_m" text="Свободная дружина · Щитоносец Янтарной дороги" />
+    <string id="fc_free_district_amberroad_a_4_f" text="Свободная дружина · Бывалая лучница Янтарной дороги" />
+    <string id="fc_free_district_amberroad_a_4_m" text="Свободная дружина · Бывалый щитоносец Янтарной дороги" />
+    <string id="fc_free_district_amberroad_a_5_f" text="Свободная дружина · Матёрая лучница Янтарной дороги" />
+    <string id="fc_free_district_amberroad_a_5_f_champion" text="Ветеранка свободной дружины (Матёрая лучница Янтарной дороги)" />
+    <string id="fc_free_district_amberroad_a_5_m" text="Свободная дружина · Матёрый щитоносец Янтарной дороги" />
+    <string id="fc_free_district_amberroad_a_5_m_champion" text="Ветеран свободной дружины (Матёрый щитоносец Янтарной дороги)" />
+    <string id="fc_free_district_amberroad_b_3_f" text="Свободная дружина · Копейщица Янтарной дороги" />
+    <string id="fc_free_district_amberroad_b_3_m" text="Свободная дружина · Застрельщик Янтарной дороги" />
+    <string id="fc_free_district_amberroad_b_4_f" text="Свободная дружина · Бывалая копейщица Янтарной дороги" />
+    <string id="fc_free_district_amberroad_b_4_m" text="Свободная дружина · Бывалый застрельщик Янтарной дороги" />
+    <string id="fc_free_district_amberroad_b_5_f" text="Свободная дружина · Матёрая копейщица Янтарной дороги" />
+    <string id="fc_free_district_amberroad_b_5_f_champion" text="Ветеранка свободной дружины (Матёрая копейщица Янтарной дороги)" />
+    <string id="fc_free_district_amberroad_b_5_m" text="Свободная дружина · Матёрый застрельщик Янтарной дороги" />
+    <string id="fc_free_district_amberroad_b_5_m_champion" text="Ветеран свободной дружины (Матёрый застрельщик Янтарной дороги)" />
+    <string id="fc_free_district_amberroad_recruit_f" text="Свободная дружина · Новобранка Янтарной дороги" />
+    <string id="fc_free_district_amberroad_recruit_m" text="Свободная дружина · Новобранец Янтарной дороги" />
+    <string id="fc_free_district_amberroad_watch_f" text="Свободная дружина · Дозорная Янтарной дороги" />
+    <string id="fc_free_district_amberroad_watch_m" text="Свободная дружина · Дозорный Янтарной дороги" />
+    <string id="fc_free_district_eastlight_a_3_f" text="Свободная дружина · Арбалетчица Дворов рассвета" />
+    <string id="fc_free_district_eastlight_a_3_m" text="Свободная дружина · Копейщик Дворов рассвета" />
+    <string id="fc_free_district_eastlight_a_4_f" text="Свободная дружина · Бывалая арбалетчица Дворов рассвета" />
+    <string id="fc_free_district_eastlight_a_4_m" text="Свободная дружина · Бывалый копейщик Дворов рассвета" />
+    <string id="fc_free_district_eastlight_a_5_f" text="Свободная дружина · Матёрая арбалетчица Дворов рассвета" />
+    <string id="fc_free_district_eastlight_a_5_f_champion" text="Ветеранка свободной дружины (Матёрая арбалетчица Дворов рассвета)" />
+    <string id="fc_free_district_eastlight_a_5_m" text="Свободная дружина · Матёрый копейщик Дворов рассвета" />
+    <string id="fc_free_district_eastlight_a_5_m_champion" text="Ветеран свободной дружины (Матёрый копейщик Дворов рассвета)" />
+    <string id="fc_free_district_eastlight_b_3_f" text="Свободная дружина · Щитоносица Дворов рассвета" />
+    <string id="fc_free_district_eastlight_b_3_m" text="Свободная дружина · Лучник Дворов рассвета" />
+    <string id="fc_free_district_eastlight_b_4_f" text="Свободная дружина · Бывалая щитоносица Дворов рассвета" />
+    <string id="fc_free_district_eastlight_b_4_m" text="Свободная дружина · Бывалый лучник Дворов рассвета" />
+    <string id="fc_free_district_eastlight_b_5_f" text="Свободная дружина · Матёрая щитоносица Дворов рассвета" />
+    <string id="fc_free_district_eastlight_b_5_f_champion" text="Ветеранка свободной дружины (Матёрая щитоносица Дворов рассвета)" />
+    <string id="fc_free_district_eastlight_b_5_m" text="Свободная дружина · Матёрый лучник Дворов рассвета" />
+    <string id="fc_free_district_eastlight_b_5_m_champion" text="Ветеран свободной дружины (Матёрый лучник Дворов рассвета)" />
+    <string id="fc_free_district_eastlight_recruit_f" text="Свободная дружина · Новобранка Дворов рассвета" />
+    <string id="fc_free_district_eastlight_recruit_m" text="Свободная дружина · Новобранец Дворов рассвета" />
+    <string id="fc_free_district_eastlight_watch_f" text="Свободная дружина · Дозорная Дворов рассвета" />
+    <string id="fc_free_district_eastlight_watch_m" text="Свободная дружина · Дозорный Дворов рассвета" />
+    <string id="fc_free_district_forge_a_3_f" text="Свободная дружина · Арбалетчица Оловянных ворот" />
+    <string id="fc_free_district_forge_a_3_m" text="Свободная дружина · Щитоносец Оловянных ворот" />
+    <string id="fc_free_district_forge_a_4_f" text="Свободная дружина · Бывалая арбалетчица Оловянных ворот" />
+    <string id="fc_free_district_forge_a_4_m" text="Свободная дружина · Бывалый щитоносец Оловянных ворот" />
+    <string id="fc_free_district_forge_a_5_f" text="Свободная дружина · Матёрая арбалетчица Оловянных ворот" />
+    <string id="fc_free_district_forge_a_5_f_champion" text="Ветеранка свободной дружины (Матёрая арбалетчица Оловянных ворот)" />
+    <string id="fc_free_district_forge_a_5_m" text="Свободная дружина · Матёрый щитоносец Оловянных ворот" />
+    <string id="fc_free_district_forge_a_5_m_champion" text="Ветеран свободной дружины (Матёрый щитоносец Оловянных ворот)" />
+    <string id="fc_free_district_forge_b_3_f" text="Свободная дружина · Копейщица Оловянных ворот" />
+    <string id="fc_free_district_forge_b_3_m" text="Свободная дружина · Проломщик Оловянных ворот" />
+    <string id="fc_free_district_forge_b_4_f" text="Свободная дружина · Бывалая копейщица Оловянных ворот" />
+    <string id="fc_free_district_forge_b_4_m" text="Свободная дружина · Бывалый проломщик Оловянных ворот" />
+    <string id="fc_free_district_forge_b_5_f" text="Свободная дружина · Матёрая копейщица Оловянных ворот" />
+    <string id="fc_free_district_forge_b_5_f_champion" text="Ветеранка свободной дружины (Матёрая копейщица Оловянных ворот)" />
+    <string id="fc_free_district_forge_b_5_m" text="Свободная дружина · Матёрый проломщик Оловянных ворот" />
+    <string id="fc_free_district_forge_b_5_m_champion" text="Ветеран свободной дружины (Матёрый проломщик Оловянных ворот)" />
+    <string id="fc_free_district_forge_recruit_f" text="Свободная дружина · Новобранка Оловянных ворот" />
+    <string id="fc_free_district_forge_recruit_m" text="Свободная дружина · Новобранец Оловянных ворот" />
+    <string id="fc_free_district_forge_watch_f" text="Свободная дружина · Дозорная Оловянных ворот" />
+    <string id="fc_free_district_forge_watch_m" text="Свободная дружина · Дозорный Оловянных ворот" />
+    <string id="fc_free_district_foundry_a_3_f" text="Свободная дружина · Арбалетчица Железного акведука" />
+    <string id="fc_free_district_foundry_a_3_m" text="Свободная дружина · Щитоносец Железного акведука" />
+    <string id="fc_free_district_foundry_a_4_f" text="Свободная дружина · Бывалая арбалетчица Железного акведука" />
+    <string id="fc_free_district_foundry_a_4_m" text="Свободная дружина · Бывалый щитоносец Железного акведука" />
+    <string id="fc_free_district_foundry_a_5_f" text="Свободная дружина · Матёрая арбалетчица Железного акведука" />
+    <string id="fc_free_district_foundry_a_5_f_champion" text="Ветеранка свободной дружины (Матёрая арбалетчица Железного акведука)" />
+    <string id="fc_free_district_foundry_a_5_m" text="Свободная дружина · Матёрый щитоносец Железного акведука" />
+    <string id="fc_free_district_foundry_a_5_m_champion" text="Ветеран свободной дружины (Матёрый щитоносец Железного акведука)" />
+    <string id="fc_free_district_foundry_b_3_f" text="Свободная дружина · Проломщица Железного акведука" />
+    <string id="fc_free_district_foundry_b_3_m" text="Свободная дружина · Копейщик Железного акведука" />
+    <string id="fc_free_district_foundry_b_4_f" text="Свободная дружина · Бывалая проломщица Железного акведука" />
+    <string id="fc_free_district_foundry_b_4_m" text="Свободная дружина · Бывалый копейщик Железного акведука" />
+    <string id="fc_free_district_foundry_b_5_f" text="Свободная дружина · Матёрая проломщица Железного акведука" />
+    <string id="fc_free_district_foundry_b_5_f_champion" text="Ветеранка свободной дружины (Матёрая проломщица Железного акведука)" />
+    <string id="fc_free_district_foundry_b_5_m" text="Свободная дружина · Матёрый копейщик Железного акведука" />
+    <string id="fc_free_district_foundry_b_5_m_champion" text="Ветеран свободной дружины (Матёрый копейщик Железного акведука)" />
+    <string id="fc_free_district_foundry_recruit_f" text="Свободная дружина · Новобранка Железного акведука" />
+    <string id="fc_free_district_foundry_recruit_m" text="Свободная дружина · Новобранец Железного акведука" />
+    <string id="fc_free_district_foundry_watch_f" text="Свободная дружина · Дозорная Железного акведука" />
+    <string id="fc_free_district_foundry_watch_m" text="Свободная дружина · Дозорный Железного акведука" />
+    <string id="fc_free_district_frost_a_3_f" text="Свободная дружина · Лучница Ледяного Паруса" />
+    <string id="fc_free_district_frost_a_3_m" text="Свободная дружина · Проломщик Ледяного Паруса" />
+    <string id="fc_free_district_frost_a_4_f" text="Свободная дружина · Бывалая лучница Ледяного Паруса" />
+    <string id="fc_free_district_frost_a_4_m" text="Свободная дружина · Бывалый проломщик Ледяного Паруса" />
+    <string id="fc_free_district_frost_a_5_f" text="Свободная дружина · Матёрая лучница Ледяного Паруса" />
+    <string id="fc_free_district_frost_a_5_f_champion" text="Ветеранка свободной дружины (Матёрая лучница Ледяного Паруса)" />
+    <string id="fc_free_district_frost_a_5_m" text="Свободная дружина · Матёрый проломщик Ледяного Паруса" />
+    <string id="fc_free_district_frost_a_5_m_champion" text="Ветеран свободной дружины (Матёрый проломщик Ледяного Паруса)" />
+    <string id="fc_free_district_frost_b_3_f" text="Свободная дружина · Щитоносица Ледяного Паруса" />
+    <string id="fc_free_district_frost_b_3_m" text="Свободная дружина · Застрельщик Ледяного Паруса" />
+    <string id="fc_free_district_frost_b_4_f" text="Свободная дружина · Бывалая щитоносица Ледяного Паруса" />
+    <string id="fc_free_district_frost_b_4_m" text="Свободная дружина · Бывалый застрельщик Ледяного Паруса" />
+    <string id="fc_free_district_frost_b_5_f" text="Свободная дружина · Матёрая щитоносица Ледяного Паруса" />
+    <string id="fc_free_district_frost_b_5_f_champion" text="Ветеранка свободной дружины (Матёрая щитоносица Ледяного Паруса)" />
+    <string id="fc_free_district_frost_b_5_m" text="Свободная дружина · Матёрый застрельщик Ледяного Паруса" />
+    <string id="fc_free_district_frost_b_5_m_champion" text="Ветеран свободной дружины (Матёрый застрельщик Ледяного Паруса)" />
+    <string id="fc_free_district_frost_recruit_f" text="Свободная дружина · Новобранка Ледяного Паруса" />
+    <string id="fc_free_district_frost_recruit_m" text="Свободная дружина · Новобранец Ледяного Паруса" />
+    <string id="fc_free_district_frost_watch_f" text="Свободная дружина · Дозорная Ледяного Паруса" />
+    <string id="fc_free_district_frost_watch_m" text="Свободная дружина · Дозорный Ледяного Паруса" />
+    <string id="fc_free_district_ivory_a_3_f" text="Свободная дружина · Щитоносица Белокаменных причалов" />
+    <string id="fc_free_district_ivory_a_3_m" text="Свободная дружина · Копейщик Белокаменных причалов" />
+    <string id="fc_free_district_ivory_a_4_f" text="Свободная дружина · Бывалая щитоносица Белокаменных причалов" />
+    <string id="fc_free_district_ivory_a_4_m" text="Свободная дружина · Бывалый копейщик Белокаменных причалов" />
+    <string id="fc_free_district_ivory_a_5_f" text="Свободная дружина · Матёрая щитоносица Белокаменных причалов" />
+    <string id="fc_free_district_ivory_a_5_f_champion" text="Ветеранка свободной дружины (Матёрая щитоносица Белокаменных причалов)" />
+    <string id="fc_free_district_ivory_a_5_m" text="Свободная дружина · Матёрый копейщик Белокаменных причалов" />
+    <string id="fc_free_district_ivory_a_5_m_champion" text="Ветеран свободной дружины (Матёрый копейщик Белокаменных причалов)" />
+    <string id="fc_free_district_ivory_b_3_f" text="Свободная дружина · Лучница Белокаменных причалов" />
+    <string id="fc_free_district_ivory_b_3_m" text="Свободная дружина · Арбалетчик Белокаменных причалов" />
+    <string id="fc_free_district_ivory_b_4_f" text="Свободная дружина · Бывалая лучница Белокаменных причалов" />
+    <string id="fc_free_district_ivory_b_4_m" text="Свободная дружина · Бывалый арбалетчик Белокаменных причалов" />
+    <string id="fc_free_district_ivory_b_5_f" text="Свободная дружина · Матёрая лучница Белокаменных причалов" />
+    <string id="fc_free_district_ivory_b_5_f_champion" text="Ветеранка свободной дружины (Матёрая лучница Белокаменных причалов)" />
+    <string id="fc_free_district_ivory_b_5_m" text="Свободная дружина · Матёрый арбалетчик Белокаменных причалов" />
+    <string id="fc_free_district_ivory_b_5_m_champion" text="Ветеран свободной дружины (Матёрый арбалетчик Белокаменных причалов)" />
+    <string id="fc_free_district_ivory_recruit_f" text="Свободная дружина · Новобранка Белокаменных причалов" />
+    <string id="fc_free_district_ivory_recruit_m" text="Свободная дружина · Новобранец Белокаменных причалов" />
+    <string id="fc_free_district_ivory_watch_f" text="Свободная дружина · Дозорная Белокаменных причалов" />
+    <string id="fc_free_district_ivory_watch_m" text="Свободная дружина · Дозорный Белокаменных причалов" />
+    <string id="fc_free_district_legion_a_3_f" text="Свободная дружина · Застрельщица Бронзовой когорты" />
+    <string id="fc_free_district_legion_a_3_m" text="Свободная дружина · Копейщик Бронзовой когорты" />
+    <string id="fc_free_district_legion_a_4_f" text="Свободная дружина · Бывалая застрельщица Бронзовой когорты" />
+    <string id="fc_free_district_legion_a_4_m" text="Свободная дружина · Бывалый копейщик Бронзовой когорты" />
+    <string id="fc_free_district_legion_a_5_f" text="Свободная дружина · Матёрая застрельщица Бронзовой когорты" />
+    <string id="fc_free_district_legion_a_5_f_champion" text="Ветеранка свободной дружины (Матёрая застрельщица Бронзовой когорты)" />
+    <string id="fc_free_district_legion_a_5_m" text="Свободная дружина · Матёрый копейщик Бронзовой когорты" />
+    <string id="fc_free_district_legion_a_5_m_champion" text="Ветеран свободной дружины (Матёрый копейщик Бронзовой когорты)" />
+    <string id="fc_free_district_legion_b_3_f" text="Свободная дружина · Щитоносица Бронзовой когорты" />
+    <string id="fc_free_district_legion_b_3_m" text="Свободная дружина · Проломщик Бронзовой когорты" />
+    <string id="fc_free_district_legion_b_4_f" text="Свободная дружина · Бывалая щитоносица Бронзовой когорты" />
+    <string id="fc_free_district_legion_b_4_m" text="Свободная дружина · Бывалый проломщик Бронзовой когорты" />
+    <string id="fc_free_district_legion_b_5_f" text="Свободная дружина · Матёрая щитоносица Бронзовой когорты" />
+    <string id="fc_free_district_legion_b_5_f_champion" text="Ветеранка свободной дружины (Матёрая щитоносица Бронзовой когорты)" />
+    <string id="fc_free_district_legion_b_5_m" text="Свободная дружина · Матёрый проломщик Бронзовой когорты" />
+    <string id="fc_free_district_legion_b_5_m_champion" text="Ветеран свободной дружины (Матёрый проломщик Бронзовой когорты)" />
+    <string id="fc_free_district_legion_recruit_f" text="Свободная дружина · Новобранка Бронзовой когорты" />
+    <string id="fc_free_district_legion_recruit_m" text="Свободная дружина · Новобранец Бронзовой когорты" />
+    <string id="fc_free_district_legion_watch_f" text="Свободная дружина · Дозорная Бронзовой когорты" />
+    <string id="fc_free_district_legion_watch_m" text="Свободная дружина · Дозорный Бронзовой когорты" />
+    <string id="fc_free_district_nightcourt_a_3_f" text="Свободная дружина · Лучница Двора индиго" />
+    <string id="fc_free_district_nightcourt_a_3_m" text="Свободная дружина · Щитоносец Двора индиго" />
+    <string id="fc_free_district_nightcourt_a_4_f" text="Свободная дружина · Бывалая лучница Двора индиго" />
+    <string id="fc_free_district_nightcourt_a_4_m" text="Свободная дружина · Бывалый щитоносец Двора индиго" />
+    <string id="fc_free_district_nightcourt_a_5_f" text="Свободная дружина · Матёрая лучница Двора индиго" />
+    <string id="fc_free_district_nightcourt_a_5_f_champion" text="Ветеранка свободной дружины (Матёрая лучница Двора индиго)" />
+    <string id="fc_free_district_nightcourt_a_5_m" text="Свободная дружина · Матёрый щитоносец Двора индиго" />
+    <string id="fc_free_district_nightcourt_a_5_m_champion" text="Ветеран свободной дружины (Матёрый щитоносец Двора индиго)" />
+    <string id="fc_free_district_nightcourt_b_3_f" text="Свободная дружина · Застрельщица Двора индиго" />
+    <string id="fc_free_district_nightcourt_b_3_m" text="Свободная дружина · Арбалетчик Двора индиго" />
+    <string id="fc_free_district_nightcourt_b_4_f" text="Свободная дружина · Бывалая застрельщица Двора индиго" />
+    <string id="fc_free_district_nightcourt_b_4_m" text="Свободная дружина · Бывалый арбалетчик Двора индиго" />
+    <string id="fc_free_district_nightcourt_b_5_f" text="Свободная дружина · Матёрая застрельщица Двора индиго" />
+    <string id="fc_free_district_nightcourt_b_5_f_champion" text="Ветеранка свободной дружины (Матёрая застрельщица Двора индиго)" />
+    <string id="fc_free_district_nightcourt_b_5_m" text="Свободная дружина · Матёрый арбалетчик Двора индиго" />
+    <string id="fc_free_district_nightcourt_b_5_m_champion" text="Ветеран свободной дружины (Матёрый арбалетчик Двора индиго)" />
+    <string id="fc_free_district_nightcourt_recruit_f" text="Свободная дружина · Новобранка Двора индиго" />
+    <string id="fc_free_district_nightcourt_recruit_m" text="Свободная дружина · Новобранец Двора индиго" />
+    <string id="fc_free_district_nightcourt_watch_f" text="Свободная дружина · Дозорная Двора индиго" />
+    <string id="fc_free_district_nightcourt_watch_m" text="Свободная дружина · Дозорный Двора индиго" />
+    <string id="fc_free_district_oasis_a_3_f" text="Свободная дружина · Лучница Домов цистерн" />
+    <string id="fc_free_district_oasis_a_3_m" text="Свободная дружина · Копейщик Домов цистерн" />
+    <string id="fc_free_district_oasis_a_4_f" text="Свободная дружина · Бывалая лучница Домов цистерн" />
+    <string id="fc_free_district_oasis_a_4_m" text="Свободная дружина · Бывалый копейщик Домов цистерн" />
+    <string id="fc_free_district_oasis_a_5_f" text="Свободная дружина · Матёрая лучница Домов цистерн" />
+    <string id="fc_free_district_oasis_a_5_f_champion" text="Ветеранка свободной дружины (Матёрая лучница Домов цистерн)" />
+    <string id="fc_free_district_oasis_a_5_m" text="Свободная дружина · Матёрый копейщик Домов цистерн" />
+    <string id="fc_free_district_oasis_a_5_m_champion" text="Ветеран свободной дружины (Матёрый копейщик Домов цистерн)" />
+    <string id="fc_free_district_oasis_b_3_f" text="Свободная дружина · Застрельщица Домов цистерн" />
+    <string id="fc_free_district_oasis_b_3_m" text="Свободная дружина · Щитоносец Домов цистерн" />
+    <string id="fc_free_district_oasis_b_4_f" text="Свободная дружина · Бывалая застрельщица Домов цистерн" />
+    <string id="fc_free_district_oasis_b_4_m" text="Свободная дружина · Бывалый щитоносец Домов цистерн" />
+    <string id="fc_free_district_oasis_b_5_f" text="Свободная дружина · Матёрая застрельщица Домов цистерн" />
+    <string id="fc_free_district_oasis_b_5_f_champion" text="Ветеранка свободной дружины (Матёрая застрельщица Домов цистерн)" />
+    <string id="fc_free_district_oasis_b_5_m" text="Свободная дружина · Матёрый щитоносец Домов цистерн" />
+    <string id="fc_free_district_oasis_b_5_m_champion" text="Ветеран свободной дружины (Матёрый щитоносец Домов цистерн)" />
+    <string id="fc_free_district_oasis_recruit_f" text="Свободная дружина · Новобранка Домов цистерн" />
+    <string id="fc_free_district_oasis_recruit_m" text="Свободная дружина · Новобранец Домов цистерн" />
+    <string id="fc_free_district_oasis_watch_f" text="Свободная дружина · Дозорная Домов цистерн" />
+    <string id="fc_free_district_oasis_watch_m" text="Свободная дружина · Дозорный Домов цистерн" />
+    <string id="fc_free_district_shoal_a_3_f" text="Свободная дружина · Щитоносица Зелёных отмелей" />
+    <string id="fc_free_district_shoal_a_3_m" text="Свободная дружина · Копейщик Зелёных отмелей" />
+    <string id="fc_free_district_shoal_a_4_f" text="Свободная дружина · Бывалая щитоносица Зелёных отмелей" />
+    <string id="fc_free_district_shoal_a_4_m" text="Свободная дружина · Бывалый копейщик Зелёных отмелей" />
+    <string id="fc_free_district_shoal_a_5_f" text="Свободная дружина · Матёрая щитоносица Зелёных отмелей" />
+    <string id="fc_free_district_shoal_a_5_f_champion" text="Ветеранка свободной дружины (Матёрая щитоносица Зелёных отмелей)" />
+    <string id="fc_free_district_shoal_a_5_m" text="Свободная дружина · Матёрый копейщик Зелёных отмелей" />
+    <string id="fc_free_district_shoal_a_5_m_champion" text="Ветеран свободной дружины (Матёрый копейщик Зелёных отмелей)" />
+    <string id="fc_free_district_shoal_b_3_f" text="Свободная дружина · Лучница Зелёных отмелей" />
+    <string id="fc_free_district_shoal_b_3_m" text="Свободная дружина · Застрельщик Зелёных отмелей" />
+    <string id="fc_free_district_shoal_b_4_f" text="Свободная дружина · Бывалая лучница Зелёных отмелей" />
+    <string id="fc_free_district_shoal_b_4_m" text="Свободная дружина · Бывалый застрельщик Зелёных отмелей" />
+    <string id="fc_free_district_shoal_b_5_f" text="Свободная дружина · Матёрая лучница Зелёных отмелей" />
+    <string id="fc_free_district_shoal_b_5_f_champion" text="Ветеранка свободной дружины (Матёрая лучница Зелёных отмелей)" />
+    <string id="fc_free_district_shoal_b_5_m" text="Свободная дружина · Матёрый застрельщик Зелёных отмелей" />
+    <string id="fc_free_district_shoal_b_5_m_champion" text="Ветеран свободной дружины (Матёрый застрельщик Зелёных отмелей)" />
+    <string id="fc_free_district_shoal_recruit_f" text="Свободная дружина · Новобранка Зелёных отмелей" />
+    <string id="fc_free_district_shoal_recruit_m" text="Свободная дружина · Новобранец Зелёных отмелей" />
+    <string id="fc_free_district_shoal_watch_f" text="Свободная дружина · Дозорная Зелёных отмелей" />
+    <string id="fc_free_district_shoal_watch_m" text="Свободная дружина · Дозорный Зелёных отмелей" />
+    <string id="fc_free_district_steppe_a_3_f" text="Свободная дружина · Лучница Камышовых знамён" />
+    <string id="fc_free_district_steppe_a_3_m" text="Свободная дружина · Копейщик Камышовых знамён" />
+    <string id="fc_free_district_steppe_a_4_f" text="Свободная дружина · Бывалая лучница Камышовых знамён" />
+    <string id="fc_free_district_steppe_a_4_m" text="Свободная дружина · Бывалый копейщик Камышовых знамён" />
+    <string id="fc_free_district_steppe_a_5_f" text="Свободная дружина · Матёрая лучница Камышовых знамён" />
+    <string id="fc_free_district_steppe_a_5_f_champion" text="Ветеранка свободной дружины (Матёрая лучница Камышовых знамён)" />
+    <string id="fc_free_district_steppe_a_5_m" text="Свободная дружина · Матёрый копейщик Камышовых знамён" />
+    <string id="fc_free_district_steppe_a_5_m_champion" text="Ветеран свободной дружины (Матёрый копейщик Камышовых знамён)" />
+    <string id="fc_free_district_steppe_b_3_f" text="Свободная дружина · Щитоносица Камышовых знамён" />
+    <string id="fc_free_district_steppe_b_3_m" text="Свободная дружина · Застрельщик Камышовых знамён" />
+    <string id="fc_free_district_steppe_b_4_f" text="Свободная дружина · Бывалая щитоносица Камышовых знамён" />
+    <string id="fc_free_district_steppe_b_4_m" text="Свободная дружина · Бывалый застрельщик Камышовых знамён" />
+    <string id="fc_free_district_steppe_b_5_f" text="Свободная дружина · Матёрая щитоносица Камышовых знамён" />
+    <string id="fc_free_district_steppe_b_5_f_champion" text="Ветеранка свободной дружины (Матёрая щитоносица Камышовых знамён)" />
+    <string id="fc_free_district_steppe_b_5_m" text="Свободная дружина · Матёрый застрельщик Камышовых знамён" />
+    <string id="fc_free_district_steppe_b_5_m_champion" text="Ветеран свободной дружины (Матёрый застрельщик Камышовых знамён)" />
+    <string id="fc_free_district_steppe_recruit_f" text="Свободная дружина · Новобранка Камышовых знамён" />
+    <string id="fc_free_district_steppe_recruit_m" text="Свободная дружина · Новобранец Камышовых знамён" />
+    <string id="fc_free_district_steppe_watch_f" text="Свободная дружина · Дозорная Камышовых знамён" />
+    <string id="fc_free_district_steppe_watch_m" text="Свободная дружина · Дозорный Камышовых знамён" />
+    <string id="fc_free_glanys_large_shield" text="Свободная дружина · Мечник с широким щитом" />
+    <string id="fc_free_glanys_swordsman" text="Свободная дружина · Мечник Гланиса" />
+    <string id="fc_free_lithrig_blade" text="Свободная дружина · Клинок Литриг" />
+    <string id="fc_free_lithrig_blade_champion" text="Ветеранка свободной дружины (Клинок Литриг)" />
+    <string id="fc_free_lithrig_sword" text="Свободная дружина · Фехтовальщица Литриг" />
+    <string id="fc_free_path_patrol" text="Свободная дружина · Дозорная перевалов" />
+    <string id="fc_free_spear" text="Свободная дружина · Копейщик долин" />
+    <string id="fc_free_stone_path_guard" text="Свободная дружина · Страж Каменных троп" />
+    <string id="fc_free_stone_path_guard_champion" text="Ветеран свободной дружины (Страж Каменных троп)" />
+    <string id="fc_free_thicket_bow" text="Свободная дружина · Лучница Рощи Литриг" />
+    <string id="fc_free_trail_sentry" text="Свободная дружина · Дозорная троп" />
+    <string id="fc_free_tywal_pathfinder" text="Свободная дружина · Следопытница Тивала" />
+    <string id="fc_free_tywal_skirmisher" text="Свободная дружина · Боевая дозорная Тивала" />
+    <string id="fc_free_tywal_thrower" text="Свободная дружина · Метательница Тивала" />
+    <string id="fc_free_tywal_veteran" text="Свободная дружина · Застрельщица Тивала" />
+    <string id="fc_free_tywal_veteran_champion" text="Ветеранка свободной дружины (Застрельщица Тивала)" />
+    <string id="fc_free_vale_huntress" text="Свободная дружина · Охотница долин" />
+    <string id="fc_free_vale_pikeman" text="Свободная дружина · Пикейщик троп" />
+    <string id="fc_free_vale_retainer" text="Свободная дружина · Дружинник долин" />
+    <string id="fc_free_volunteer" text="Свободная дружина · Доброволец Ольховых долин" />
+    <string id="fc_free_volunteer_female" text="Свободная дружина · Доброволица Ольховых долин" />
+    <string id="fc_hafsvar_deckhand" text="Матрос Хафсвара" />
+    <string id="fc_hafsvar_dock_worker" text="Грузчик Хафсвара" />
+    <string id="fc_hafsvar_dock_worker_female" text="Канатчица Хафсвара" />
+    <string id="fc_hafsvar_escort" text="Охранник груза фьордов" />
+    <string id="fc_hafsvar_escort_veteran" text="Ветеран охраны груза" />
+    <string id="fc_hafsvar_fjord_bow" text="Лучница фьордов" />
+    <string id="fc_hafsvar_fjord_eye" text="Меткая лучница фьордов" />
+    <string id="fc_hafsvar_house_axe" text="Топорник Ледяного Паруса" />
+    <string id="fc_hafsvar_house_boarder" text="Абордажник Ледяного Паруса" />
+    <string id="fc_hafsvar_house_breaker" text="Проломщик Ледяного Паруса" />
+    <string id="fc_hafsvar_house_pledge" text="Оруженосец Ледяного Паруса" />
+    <string id="fc_hafsvar_house_shield" text="Щит Ледяного Паруса" />
+    <string id="fc_hafsvar_house_vanguard" text="Авангард Ледяных Парусов" />
+    <string id="fc_hafsvar_house_wall" text="Стена Ледяных Парусов" />
+    <string id="fc_hafsvar_house_warden" text="Дозорный Ледяного Паруса" />
+    <string id="fc_hafsvar_oar_guard" text="Щитоносец гребной скамьи" />
+    <string id="fc_hafsvar_ship_anchor" text="Опора ладьи" />
+    <string id="fc_hafsvar_ship_veteran" text="Ветеран ладьи" />
+    <string id="fc_hafsvar_ship_watch" text="Страж ладей Хафсвара" />
+    <string id="fc_hafsvar_shore_bow" text="Лучница побережья" />
+    <string id="fc_hafsvar_shore_runner" text="Посыльная побережья" />
+    <string id="fc_hafsvar_shore_spear" text="Копейщица побережья" />
+    <string id="fc_hafsvar_shore_thrower" text="Метатель топоров прибрежья" />
+    <string id="fc_hafsvar_shore_veteran" text="Ветеран фьордовых троп" />
+    <string id="fc_hafsvar_shore_warden" text="Хранитель побережья" />
+    <string id="fc_hafsvar_shore_worker" text="Работник прибрежной общины" />
+    <string id="fc_hafsvar_shore_worker_female" text="Вязальщица сетей" />
+    <string id="fc_hafsvar_storm_candidate" text="Претендентка Штормовой клятвы" />
+    <string id="fc_hafsvar_storm_guard" text="Стражница Штормовой клятвы" />
+    <string id="fc_hafsvar_storm_master" text="Мастер Штормовой клятвы" />
+    <string id="fc_high_elf_title" text="Высший эльф" />
+    <string id="fc_lizard_tide_recruit" text="Новобранец роты прилива" />
+    <string id="fc_lizard_tide_spear" text="Ветеран копья прилива" />
+    <string id="fc_lizard_tide_watch" text="Дозорный прилива" />
+    <string id="fc_new_race_beastman_spear_trial" text="Копейщик сухих земель" />
+    <string id="fc_new_race_beastman_trial" text="Разведчица сухих земель" />
+    <string id="fc_new_race_lizard_trial" text="Ящеролюд (тест)" />
+    <string id="fc_northern_orc_title" text="Северный орк" />
+    <string id="fc_race_oath_amberroad_0" text="Нанять бойца по контракту «Клятва янтарного угля» ({FC_RACE_OATH_PRICE} ден.)" />
+    <string id="fc_race_oath_amberroad_1" text="Нанять бойца по контракту «Клятва янтарного угля» ({FC_RACE_OATH_PRICE} ден.)" />
+    <string id="fc_race_oath_eastlight_0" text="Нанять бойца по контракту «Клятва дворов рассвета» ({FC_RACE_OATH_PRICE} ден.)" />
+    <string id="fc_race_oath_eastlight_1" text="Нанять бойца по контракту «Клятва дворов рассвета» ({FC_RACE_OATH_PRICE} ден.)" />
+    <string id="fc_race_oath_forge_1" text="Нанять бойца по контракту «Клятва глубоких кузен» ({FC_RACE_OATH_PRICE} ден.)" />
+    <string id="fc_race_oath_foundry_0" text="Нанять бойца по контракту «Клятва Железного акведука» ({FC_RACE_OATH_PRICE} ден.)" />
+    <string id="fc_race_oath_foundry_1" text="Нанять бойца по контракту «Клятва Железного акведука» ({FC_RACE_OATH_PRICE} ден.)" />
+    <string id="fc_race_oath_frost_1" text="Нанять бойца по контракту «Штормовая клятва» ({FC_RACE_OATH_PRICE} ден.)" />
+    <string id="fc_race_oath_ivory_0" text="Нанять бойца по контракту «Клятва светлого фонаря» ({FC_RACE_OATH_PRICE} ден.)" />
+    <string id="fc_race_oath_ivory_1" text="Нанять бойца по контракту «Клятва светлого фонаря» ({FC_RACE_OATH_PRICE} ден.)" />
+    <string id="fc_race_oath_legion_0" text="Нанять бойца по контракту «Клятва бронзового знамени» ({FC_RACE_OATH_PRICE} ден.)" />
+    <string id="fc_race_oath_legion_1" text="Нанять бойца по контракту «Клятва бронзового знамени» ({FC_RACE_OATH_PRICE} ден.)" />
+    <string id="fc_race_oath_nightcourt_0" text="Нанять бойца по контракту «Клятва покрова индиго» ({FC_RACE_OATH_PRICE} ден.)" />
+    <string id="fc_race_oath_nightcourt_1" text="Нанять бойца по контракту «Клятва покрова индиго» ({FC_RACE_OATH_PRICE} ден.)" />
+    <string id="fc_race_oath_oasis_1" text="Нанять бойца по контракту «Клятва миража» ({FC_RACE_OATH_PRICE} ден.)" />
+    <string id="fc_race_oath_shoal_0" text="Нанять бойца по контракту «Клятва Зелёных отмелей» ({FC_RACE_OATH_PRICE} ден.)" />
+    <string id="fc_race_oath_shoal_1" text="Нанять бойца по контракту «Клятва Зелёных отмелей» ({FC_RACE_OATH_PRICE} ден.)" />
+    <string id="fc_race_oath_steppe_0" text="Нанять бойца по контракту «Клятва степного ветра» ({FC_RACE_OATH_PRICE} ден.)" />
+    <string id="fc_race_oath_steppe_1" text="Нанять бойца по контракту «Клятва степного ветра» ({FC_RACE_OATH_PRICE} ден.)" />
+    <string id="fc_secession_displaced_house" text="Исторический род лишился города" />
+    <string id="fc_tyal_artisan_female" text="Мастерица Тьяла" />
+    <string id="fc_tyal_escort" text="Страж Оловянного тракта" />
+    <string id="fc_tyal_escort_veteran" text="Ветеран кузнечных обозов" />
+    <string id="fc_tyal_forge_hand" text="Ученик кузни Тьяла" />
+    <string id="fc_tyal_forge_markswoman" text="Ветеран дротика Оловянного перевала" />
+    <string id="fc_tyal_forge_runner" text="Посыльная кузен" />
+    <string id="fc_tyal_forge_skirmisher" text="Застрельщица кузен" />
+    <string id="fc_tyal_forge_slinger" text="Кузнечная метательница дротиков" />
+    <string id="fc_tyal_forge_watch" text="Дозорная кузен" />
+    <string id="fc_tyal_gate_senior" text="Старший щит Оловянных ворот" />
+    <string id="fc_tyal_gate_shield" text="Щитоносец Оловянных ворот" />
+    <string id="fc_tyal_gate_wall" text="Оплот Оловянных ворот" />
+    <string id="fc_tyal_hammer_guard" text="Страж кузен Тьяла" />
+    <string id="fc_tyal_house_anvil" text="Железная наковальня" />
+    <string id="fc_tyal_house_axe" text="Топорник кузнечного дома" />
+    <string id="fc_tyal_house_bastion" text="Бастион кузен" />
+    <string id="fc_tyal_house_breaker" text="Проломщик кузнечного дома" />
+    <string id="fc_tyal_house_hammer" text="Молот кузнечного дома" />
+    <string id="fc_tyal_house_pledge" text="Оруженосец кузнечного дома" />
+    <string id="fc_tyal_house_sentinel" text="Дозорный кузнечного дома" />
+    <string id="fc_tyal_house_shield" text="Щит кузнечного дома" />
+    <string id="fc_tyal_oath_candidate" text="Претендентка Клятвы глубоких кузен" />
+    <string id="fc_tyal_oath_guard" text="Стражница глубоких кузен" />
+    <string id="fc_tyal_oath_master" text="Мастер Клятвы глубоких кузен" />
+    <string id="fc_tyal_pass_guard" text="Сторож перевала" />
+    <string id="fc_tyal_pass_thrower" text="Застрельщик перевала" />
+    <string id="fc_tyal_pass_veteran" text="Ветеран высокого перевала" />
+    <string id="fc_tyal_smith" text="Кузнец Тьяла" />
+  </strings>
+</base>

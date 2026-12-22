@@ -1,0 +1,77 @@
+{
+  "face_keys": ["face_width", "face_ratio", "eye_size", "nose_width", "cheeks", "chin_width", "jaw_width"],
+  "body_keys": ["build", "weight", "TorsoX", "TorsoY", "TorsoBelly", "TorsoHips", "TorsoButt", "ThoraxX", "ThoraxY", "Thigh", "Calf", "Neck", "Shoulders", "UpperarmSize", "ForearmSize"],
+  "banner_slide": {
+    "body_keys": ["bs_archetype", "bs_breast_size", "bs_waist_taper", "bs_hip_glute_curve", "bs_shoulder_arm_trim", "bs_leg_calf_slim"],
+    "body_factor": 0.55,
+    "default_weights": [62, 12, 21, 5, 0, 0],
+    "martial_weights": [51, 9, 36, 4, 0, 0],
+    "noble_weights": [65, 12, 15, 8, 0, 0],
+    "soft_body_physics": false,
+    "physics_in_menus": false
+  },
+  "reference_finish": {
+    "human": {
+      "morphs": {"nose_bump": [0.85, -0.035], "eye_outer_corner_height": [0.84, 0.0], "lip_thickness": [0.86, -0.025]},
+      "palettes": {}
+    },
+    "elf": {
+      "morphs": {"face_width": [0.78, -0.07], "face_ratio": [0.80, -0.05], "eye_size": [0.76, 0.08], "nose_width": [0.78, -0.06], "cheekbone_height": [0.80, 0.07], "eye_outer_corner_height": [0.82, 0.04], "face_sharpness": [0.82, 0.04], "nose_bump": [0.80, -0.05], "lip_thickness": [0.86, -0.02]},
+      "palettes": {"skin": ["F6E0D0", "E4C2A8", "C49A78", "8F6A50", "5C4334"], "eye": ["8FA86A", "6E8A4E", "4F6B3A", "8A7348", "3E4A32"], "hair": ["C4A07A", "8B5A32", "6B3E24", "4A2C1A", "2C1A12"]}
+    },
+    "fc_high_elf": {
+      "morphs": {"face_width": [0.74, -0.09], "face_ratio": [0.76, -0.07], "eye_size": [0.74, 0.09], "nose_width": [0.74, -0.08], "cheekbone_height": [0.76, 0.09], "nose_bump": [0.74, -0.09], "eye_outer_corner_height": [0.76, 0.05], "lip_thickness": [0.84, -0.03]},
+      "palettes": {"skin": ["F9F0EA", "DBC9C0", "B49F98", "806B68", "664E4C"], "eye": ["A0B0B9", "748892", "64727C", "64726A", "383C46"], "hair": ["B8A898", "82746B", "534946", "342C2B", "201D20"]}
+    },
+    "fc_dark_elf": {
+      "morphs": {"face_width": [0.78, -0.06], "face_ratio": [0.80, -0.05], "eye_size": [0.76, 0.08], "cheekbone_height": [0.76, 0.09], "nose_bump": [0.78, -0.07], "eye_outer_corner_height": [0.78, 0.07], "face_sharpness": [0.78, 0.08]},
+      "palettes": {"skin": ["B7AAC6", "9688A8", "796C8E", "625672", "493E56"], "eye": ["A294AA", "827491", "675970", "765B73", "382E42"], "hair": ["979095", "665E69", "463C49", "302633", "1D171F"]}
+    },
+    "dwarf": {
+      "morphs": {"face_width": [0.86, 0.03], "nose_bump": [0.84, 0.03], "cheekbone_height": [0.82, 0.04], "eye_size": [0.84, 0.04], "eye_outer_corner_height": [0.80, 0.0], "lip_thickness": [0.82, -0.04]},
+      "palettes": {"eye": ["8E9798", "687E75", "69765B", "866743", "483828"], "hair": ["C5B598", "966A47", "75482E", "503521", "30241E"]}
+    },
+    "goblin": {
+      "morphs": {"face_width": [0.80, -0.04], "face_ratio": [0.80, -0.06], "eye_size": [0.76, 0.08], "cheekbone_height": [0.80, 0.05], "eye_outer_corner_height": [0.78, 0.04], "nose_bump": [0.78, -0.07]},
+      "palettes": {"eye": ["AA925D", "9A814B", "6F724B", "76593D", "453727"], "hair": ["A99A86", "7A6B53", "554936", "352D26", "241D19"]}
+    },
+    "orc": {
+      "morphs": {"jaw_line": [0.84, 0.04], "face_width": [0.86, 0.02], "cheekbone_height": [0.82, 0.06], "eye_size": [0.84, 0.03], "eye_outer_corner_height": [0.80, 0.0], "lip_thickness": [0.82, -0.04]},
+      "palettes": {"eye": ["AE9365", "8A7952", "726D48", "65523A", "3D3227"], "hair": ["A29785", "6F5E50", "503F32", "362D28", "221C19"]}
+    },
+    "fc_northern_orc": {
+      "morphs": {"jaw_line": [0.82, 0.02], "face_width": [0.84, -0.02], "cheekbone_height": [0.80, 0.05], "eye_size": [0.82, 0.04], "eye_outer_corner_height": [0.78, -0.02], "lip_thickness": [0.84, -0.03]},
+      "palettes": {"eye": ["A3B4BD", "81939E", "677B7F", "647169", "424951"], "hair": ["B4AFAB", "807979", "5A5050", "3A3232", "231F23"]}
+    },
+    "beastman": {
+      "morphs": {"eye_size": [0.80, 0.06], "eye_outer_corner_height": [0.80, 0.05], "eye_depth": [0.84, 0.0]},
+      "palettes": {"eye": ["C5A973", "A6894A", "887337", "79664C", "57422D"]}
+    },
+    "lizard": {
+      "morphs": {"eye_size": [0.82, 0.05], "eye_outer_corner_height": [0.82, 0.02], "eye_depth": [0.84, 0.0]},
+      "palettes": {"eye": ["C1A359", "A78937", "887F45", "766437", "59452B"]}
+    },
+    "demon": {
+      "morphs": {"face_width": [0.80, -0.05], "eye_size": [0.78, 0.07], "face_sharpness": [0.78, 0.08], "cheekbone_height": [0.80, 0.06], "nose_bump": [0.78, -0.05], "lip_thickness": [0.82, -0.04]},
+      "palettes": {"skin": ["F4BF9E", "D69978", "B97D5B", "9A5F45", "704632"], "eye": ["B4A78C", "9F865D", "8D654C", "74705F", "4A3833"], "hair": ["A79182", "785D4D", "533F34", "392B27", "251D1B"]}
+    },
+    "fc_amber_demon": {
+      "morphs": {"face_width": [0.80, -0.04], "eye_size": [0.78, 0.06], "face_sharpness": [0.78, 0.06], "cheekbone_height": [0.80, 0.05], "nose_bump": [0.76, -0.06], "lip_thickness": [0.84, -0.03]},
+      "palettes": {"skin": ["FFDFAC", "EABE83", "CB9A5D", "A87B47", "795639"], "eye": ["C4AA75", "AB8D52", "8F743F", "796346", "4F3A2D"], "hair": ["B29672", "83644B", "593F32", "3C2D26", "271E1B"]}
+    }
+  },
+  "races": {
+    "human":           {"scale": [1.07, 1.06], "body_factor": [0.85, 0.8],  "curve_factor": 0.68, "face_factor": 0.90},
+    "elf":             {"scale": [1.11, 1.08], "body_factor": [0.68, 0.64], "curve_factor": 0.55, "face_factor": 1.00},
+    "fc_high_elf":     {"scale": [1.13, 1.10], "body_factor": [0.68, 0.64], "curve_factor": 0.55, "face_factor": 0.84},
+    "fc_dark_elf":     {"scale": [1.10, 1.07], "body_factor": [0.72, 0.68], "curve_factor": 0.58, "face_factor": 0.86},
+    "dwarf":           {"scale": [0.87, 0.85], "body_factor": [0.82, 0.8],  "curve_factor": 0.67, "face_factor": 0.92},
+    "goblin":          {"scale": [0.83, 0.81], "body_factor": [0.68, 0.67], "curve_factor": 0.60, "face_factor": 0.91},
+    "orc":             {"scale": [1.20, 1.16], "body_factor": [0.72, 0.72], "curve_factor": 0.64, "face_factor": 0.93},
+    "fc_northern_orc": {"scale": [1.17, 1.14], "body_factor": [0.70, 0.70], "curve_factor": 0.63, "face_factor": 0.92},
+    "beastman":        {"scale": [1.06, 1.04], "body_factor": [0.76, 0.72], "curve_factor": 0.62, "face_factor": 0.90},
+    "lizard":          {"scale": [1.09, 1.06], "body_factor": [0.77, 0.72], "curve_factor": 0.62, "face_factor": 0.90},
+    "demon":           {"scale": [1.17, 1.14], "body_factor": [0.72, 0.68], "curve_factor": 0.56, "face_factor": 0.88},
+    "fc_amber_demon":  {"scale": [1.15, 1.12], "body_factor": [0.74, 0.70], "curve_factor": 0.58, "face_factor": 0.88}
+  }
+}

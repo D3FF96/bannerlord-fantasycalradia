@@ -1,0 +1,7 @@
+numpy==2.4.6
+Pillow==13.0.0
+shapely==2.1.2
+triangle==20250106
+lz4==4.4.5
+lxml==6.2.1
+Jinja2==3.1.6
