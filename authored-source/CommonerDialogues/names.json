@@ -1,0 +1,46 @@
+{
+  "elf:battania": {
+    "male": [["Aelren", "Аэльрен"], ["Torvail", "Торвэйл"], ["Lethan", "Летан"], ["Orrind", "Орринд"], ["Vaedric", "Ваэдрик"]],
+    "female": [["Ilyra", "Илира"], ["Nethiel", "Нетиэль"], ["Tavrenna", "Тавренна"], ["Merilin", "Мерилин"], ["Olarien", "Олариэн"]]
+  },
+  "elf:vlandia": {
+    "male": [["Alverin", "Альверен"], ["Dorevain", "Доревайн"], ["Lorienel", "Лориэнель"], ["Ostrel", "Острель"], ["Sevrien", "Севриэн"]],
+    "female": [["Avelisse", "Авелисс"], ["Orselle", "Орсель"], ["Naerine", "Наэрин"], ["Elvare", "Эльваре"], ["Vessalie", "Вессали"]]
+  },
+  "elf:empire": {
+    "male": [["Marivon", "Маривон"], ["Aurelien", "Аурелиэн"], ["Varil", "Варил"], ["Tirenor", "Тиренор"], ["Nerathes", "Нератес"]],
+    "female": [["Mirathia", "Миратия"], ["Thesariel", "Тесариэль"], ["Verenna", "Веренна"], ["Lysiane", "Лисиана"], ["Elaria", "Элария"]]
+  },
+  "orc:nord": {
+    "male": [["Hragven", "Храгвен"], ["Skarn", "Скарн"], ["Torgrim", "Торгрим"], ["Varghelm", "Варгхельм"], ["Krold", "Крольд"]],
+    "female": [["Hrolda", "Хрольда"], ["Skavna", "Скавна"], ["Bryvgard", "Брювгард"], ["Torgva", "Торгва"], ["Eirga", "Эйрга"]]
+  },
+  "orc:empire": {
+    "male": [["Bragoras", "Брагорас"], ["Dravus", "Дравус"], ["Kordian", "Кордиан"], ["Grathon", "Гратон"], ["Varkon", "Варкон"]],
+    "female": [["Bravia", "Бравия"], ["Drustia", "Друстия"], ["Kordena", "Кордена"], ["Vargessa", "Варгесса"], ["Skaritia", "Скарития"]]
+  },
+  "dwarf:sturgia": {
+    "male": [["Radomir", "Радомир"], ["Kresten", "Крестен"], ["Gromar", "Громар"], ["Brannik", "Бранник"], ["Tverdin", "Твердин"]],
+    "female": [["Zlata", "Злата"], ["Hedrika", "Хедрика"], ["Dobrena", "Добрена"], ["Goranka", "Горанка"], ["Mirosla", "Миросла"]]
+  },
+  "dwarf:empire": {
+    "male": [["Mettor", "Меттор"], ["Brontes", "Бронтес"], ["Damaric", "Дамарик"], ["Petron", "Петрон"], ["Kaston", "Кастон"]],
+    "female": [["Damatia", "Даматия"], ["Istrena", "Истрена"], ["Petra", "Петра"], ["Kassida", "Кассида"], ["Mettara", "Меттара"]]
+  },
+  "beastman:aserai": {
+    "male": [["Rasham", "Рашам"], ["Qadirash", "Кадираш"], ["Zuharr", "Зухарр"], ["Samrak", "Самрак"], ["Nairuq", "Найрук"]],
+    "female": [["Amzira", "Амзира"], ["Ruhama", "Рухама"], ["Salqira", "Салкира"], ["Najra", "Наджра"], ["Zairash", "Зайраш"]]
+  },
+  "goblin:khuzait": {
+    "male": [["Aragchin", "Арагчин"], ["Bektur", "Бектур"], ["Kereg", "Кэрэг"], ["Sorkut", "Соркут"], ["Tolog", "Толог"]],
+    "female": [["Arunaq", "Арунак"], ["Burkha", "Бурха"], ["Keresh", "Кереш"], ["Sorkha", "Сорха"], ["Toguna", "Тогуна"]]
+  },
+  "lizard": {
+    "male": [["Issavar", "Иссавар"], ["Serrek", "Серрек"], ["Taalis", "Таалис"], ["Vessaq", "Вессак"], ["Zahesh", "Захеш"]],
+    "female": [["Issara", "Иссара"], ["Leshai", "Лешай"], ["Saaleth", "Саалет"], ["Veshti", "Вешти"], ["Zahessa", "Захесса"]]
+  },
+  "demon": {
+    "male": [["Avarren", "Аваррен"], ["Belshar", "Белшар"], ["Irsan", "Ирсан"], ["Serekh", "Серех"], ["Vardeh", "Вардех"]],
+    "female": [["Ashara", "Ашара"], ["Belesha", "Белеша"], ["Iverra", "Иверра"], ["Nerissa", "Нерисса"], ["Vardani", "Вардани"]]
+  }
+}
